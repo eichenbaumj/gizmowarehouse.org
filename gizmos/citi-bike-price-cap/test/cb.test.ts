@@ -136,10 +136,10 @@ describe("prose", () => {
     expect(c.population_share_served).toBeGreaterThan(0.55);
     expect(c.population_share_served).toBeLessThan(0.6);
     expect(content.includes("Nearly six in ten New Yorkers now live within a quarter mile of a station")).toBe(true);
-    // "20,000 to 50,000 members ride that much": the range must contain every scenario's count, the stress cases
-    // (far more concentrated riding, a smaller rides-per-member average) included. "That much" points back to the
-    // average member's ~290 rides, so the rides needed to clear $100 must sit within 15% of that average.
-    expect(content.includes("By my estimate, 20,000 to 50,000 members ride that much and will save more than $100 a year.")).toBe(true);
+    // "that's 20,000 to 50,000 members saving more than $100": the range must contain every scenario's count, the
+    // stress cases (far more concentrated riding, a smaller rides-per-member average) included. "That's" points back to
+    // the average member's ~290 rides, so the rides needed to clear $100 must sit within 15% of that average.
+    expect(content.includes("By my estimate, that's 20,000 to 50,000 members saving more than $100 a year.")).toBe(true);
     expect(c.members_saving_over_100.stress_low).toBeGreaterThanOrEqual(20_000);
     expect(c.members_saving_over_100.stress_high).toBeLessThanOrEqual(50_000);
     expect(Math.abs(c.members_saving_over_100.rides_needed / durations.totals.ridesPerMember - 1)).toBeLessThan(0.15);
