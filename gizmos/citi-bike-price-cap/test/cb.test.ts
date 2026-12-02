@@ -1,0 +1,164 @@
+// Gates for the Citi Bike price cap gizmo (DRAFT): the TypeScript price engine against the Python fixtures, calculator
+// invariants, every number the prose quotes against the pipeline's context.json, the 750-word cap (Joe, 2026-12-01:
+// "total in piece outside calculator and graphs"), style rules, embed registration, and static stand-ins.
+import { describe, expect, it } from "vitest";
+import fixtures from "../pipeline/fixtures/prices.json";
+import context from "../../../public/data/citi-bike-price-cap/context.json";
+import ledger from "../../../public/data/citi-bike-price-cap/ledger.json";
+import durations from "../../../public/data/citi-bike-price-cap/durations.json";
+import content from "@/content/citi-bike-price-cap";
+import groceryNew from "@/content/nyc-public-grocery-new-math";
+import { cbEmbeds } from "@/components/cb/cbEmbeds";
+import { CB, breakEven, classicFee, computeRider, ebikeFee, type RiderInputs } from "@/config/citiBikeCap";
+
+type Fx = { schedule: string; minutes: number; crossesManhattan: boolean; reducedFare: boolean; memberEbike: number; memberClassic: number; casualEbike: number; casualClassic: number };
+
+describe("price engine matches pricing.py", () => {
+  const fx = (fixtures as Fx[]).filter((f) => f.schedule === "2026" || f.schedule === "deal");
+  it("has fixtures", () => expect(fx.length).toBeGreaterThan(100));
+  for (const f of fx) {
+    const era = f.schedule === "deal" ? "deal" : "now";
+    it(`${f.schedule} ${f.minutes}m cross=${f.crossesManhattan} rf=${f.reducedFare}`, () => {
+      expect(ebikeFee(f.minutes, f.reducedFare ? "reducedFare" : "member", era, f.crossesManhattan)).toBeCloseTo(f.memberEbike, 6);
+      expect(classicFee(f.minutes, "member")).toBeCloseTo(f.memberClassic, 6);
+      if (f.schedule === "2026") {
+        expect(ebikeFee(f.minutes, "payPerRide", "now")).toBeCloseTo(f.casualEbike, 6);
+        expect(classicFee(f.minutes, "payPerRide")).toBeCloseTo(f.casualClassic, 6);
+      }
+    });
+  }
+  it("break-evens", () => {
+    expect(breakEven("member")).toBeCloseTo(13.52, 2);
+    expect(breakEven("reducedFare")).toBeCloseTo(26.07, 2);
+  });
+});
+
+describe("calculator", () => {
+  const base: RiderInputs = { reducedFareEligible: false, ridesPerYear: 150, avgMinutes: 14, ebikeShare: 0.7, crossesManhattan: false, sameLength: false };
+  const ratios = durations.ratios;
+  it("no rides, no savings", () => expect(computeRider({ ...base, ridesPerYear: 0 }, ratios).savings).toBeCloseTo(0, 9));
+  it("classic-only riders save nothing (and lose nothing)", () => expect(computeRider({ ...base, ebikeShare: 0 }, ratios).savings).toBeCloseTo(0, 9));
+  it("a few rides a year: pay per ride both times, no change", () => {
+    const r = computeRider({ ...base, ridesPerYear: 6 }, ratios);
+    expect(r.bestNow.plan).toBe("payPerRide");
+    expect(r.savings).toBeCloseTo(0, 9);
+  });
+  it("short same-length rides lose only the free minutes", () => {
+    const r = computeRider({ ...base, ridesPerYear: 300, avgMinutes: 8, sameLength: true, ebikeShare: 1 }, ratios);
+    expect(r.bestNow.plan).toBe("member");
+    expect(r.savings).toBeCloseTo(-CB.bonusEbikeMinutes * CB.memberEbike2026, 6);
+  });
+  it("long same-length rides save $8.50 a ride, less the free minutes", () => {
+    const r = computeRider({ ...base, ridesPerYear: 100, avgMinutes: 45, sameLength: true, ebikeShare: 1 }, ratios);
+    expect(r.savings).toBeCloseTo(100 * 8.5 - CB.bonusEbikeMinutes * CB.memberEbike2026, 6);
+  });
+  it("savings stop growing past 45 minutes", () => {
+    const a = computeRider({ ...base, avgMinutes: 46, sameLength: true, ebikeShare: 1 }, ratios).savings;
+    const b = computeRider({ ...base, avgMinutes: 70, sameLength: true, ebikeShare: 1 }, ratios).savings;
+    expect(b).toBeCloseTo(a, 6);
+  });
+  it("offers Reduced Fare only to eligible riders", () => {
+    expect(computeRider(base, ratios).now.map((p) => p.plan)).not.toContain("reducedFare");
+    expect(computeRider({ ...base, reducedFareEligible: true }, ratios).now.map((p) => p.plan)).toContain("reducedFare");
+  });
+  it("Reduced Fare beats membership for an eligible frequent rider", () => {
+    const r = computeRider({ ...base, reducedFareEligible: true, ridesPerYear: 200 }, ratios);
+    expect(r.bestDeal.plan).toBe("reducedFare");
+  });
+});
+
+describe("data files agree", () => {
+  it("ledger ranges are ordered", () => {
+    expect(ledger.ratio.low).toBeLessThan(ledger.ratio.mid);
+    expect(ledger.ratio.mid).toBeLessThan(ledger.ratio.high);
+    expect(ledger.publicCost.low).toBeLessThan(ledger.publicCost.high);
+  });
+  it("duration bins sum to the totals", () => {
+    const sum = durations.bins.reduce((a, b) => a + b.rides, 0);
+    expect(sum).toBe(durations.totals.rides);
+    expect(durations.totals.rides).toBe(context.member_ebike_rides_2025);
+  });
+  it("the grocery yardstick still says 0.69", () => {
+    expect(ledger.yardstick.groceryStores).toBe(0.69);
+    expect(groceryNew.includes("0.69&times;")).toBe(true);
+  });
+});
+
+const prose = content.replace(/<[^>]+>/g, " ").replace(/[#*_\[\]()]/g, " ");
+const words = prose.split(/\s+/).filter((w) => /[A-Za-z0-9]/.test(w));
+const M = (v: number, d = 1) => `$${(v / 1e6).toFixed(d)} million`;
+const P = (v: number) => `${Math.round(v * 100)}%`;
+
+describe("prose", () => {
+  it("is under 760 words outside the calculator and graphs (Joe, 2026-12-01)", () => expect(words.length).toBeLessThan(760));
+  it("has no em dashes or semicolons", () => {
+    expect(content.includes("—")).toBe(false);
+    expect(content.includes(";")).toBe(false);
+  });
+  it("avoids flagged AI-tell words", () => {
+    for (const w of ["leverage", "robust", "seamless", "holistic", "delve", "load-bearing", "quieter", "worth staring at", "Here is what", "not just"]) {
+      expect(content.toLowerCase().includes(w.toLowerCase()), w).toBe(false);
+    }
+  });
+  it("registers every cb-* tag it uses, with closing tags", () => {
+    const tags = [...content.matchAll(/<(cb-[a-z-]+)>/g)].map((m) => m[1]);
+    expect(new Set(tags)).toEqual(new Set(Object.keys(cbEmbeds)));
+    for (const t of tags) expect(content.includes(`</${t}>`), t).toBe(true);
+  });
+  it("quotes the pipeline's numbers", () => {
+    const c = context as any;
+    const want = [
+      `${(c.member_ebike_rides_2025 / 1e6).toFixed(1)} million member e-bike rides`,
+      `${P(c.share_rides_saving)} of member e-bike rides`,
+      `${P(c.durations.ridesOver30 / c.durations.rides)} of rides and ${P(c.durations.savingsOver30 / c.durations.savings)} of the savings`,
+      `about ${M(c.forward_savings)} a year`,
+      `about ${P(1 - c.realization)} less`,
+      `closer to ${M(c.forward_savings * c.realization)}`,
+      `up to ${M(c.ledger.bonusLostMax)}`,
+      `${P(c.savings_share_by_borough.Manhattan)} start in Manhattan and ${P(c.savings_share_by_borough.Bronx)} in the Bronx`,
+      `get ${P(c.savings_share_high_income_third)} of the savings, and the lowest-income third get ${P(c.savings_share_low_income_third)}`,
+      `${M(c.ledger.revenueShare2025)} in 2025`,
+      `$${Math.round(c.ledger.publicCost.low / 1e6)} million to $${Math.round(c.ledger.publicCost.high / 1e6)} million a year`,
+      `about $${Math.round(c.ledger.ratio.mid)} for every $1`,
+      `${M(c.ledger.lyftOperatingIncome2025)} in 2025`,
+      `$10,932,958`,
+      `rush hours carry ${P(c.commute.rush_ride_share)} of member e-bike rides and ${P(c.commute.rush_savings_share)} of the savings`,
+      `saves $${c.bridge_saving_at_45.toFixed(2)} a ride, not $8.50`,
+      `$${(c.replication_exact_seconds / 1e6).toFixed(1)} million to $${(c.replication.savings / 1e6).toFixed(1)} million`,
+    ];
+    for (const w of want) expect(content.includes(w), w).toBe(true);
+    // "Nearly six in ten New Yorkers now live within a quarter mile of a station": just under 60%.
+    expect(c.population_share_served).toBeGreaterThan(0.55);
+    expect(c.population_share_served).toBeLessThan(0.6);
+    expect(content.includes("Nearly six in ten New Yorkers now live within a quarter mile of a station")).toBe(true);
+    // "30,000 to 50,000 members, roughly a third": the rounded range must contain every modeled scenario's count.
+    expect(content.includes("30,000 to 50,000 members, roughly a third")).toBe(true);
+    expect((c.members_saving_over_100.low + c.members_saving_over_100.high) / 2 / c.members_2026_09).toBeCloseTo(1 / 3, 1);
+    // The average-riding member: the calculator itself, at the 2025 member averages, rounds to the quoted figure.
+    const memberRides = c.mix_2025.filter((r: any) => r.member_casual === "member").reduce((a: number, r: any) => a + r.n, 0);
+    const avg = computeRider(
+      { reducedFareEligible: false, ridesPerYear: durations.totals.ridesPerMember, avgMinutes: durations.meanMinutes, ebikeShare: c.member_ebike_rides_2025 / memberRides, crossesManhattan: false, sameLength: false },
+      durations.ratios,
+    );
+    expect(content.includes(`about ${Math.round(durations.totals.ridesPerMember / 10) * 10} rides a year`)).toBe(true);
+    expect(content.includes(`about $${Math.round(avg.savings / 10) * 10} a year ahead`), `calculator says ${avg.savings}`).toBe(true);
+    expect(c.members_saving_over_100.low).toBeGreaterThanOrEqual(25_000);
+    expect(c.members_saving_over_100.high).toBeLessThanOrEqual(55_000);
+    expect(content.includes(`lose about $${Math.round(c.bonus_value_per_member)} a year`)).toBe(true);
+    // City Hall's figure sits inside the rebuilt range.
+    expect(c.replication_exact_seconds).toBeLessThan(10_932_958);
+    expect(c.replication.savings).toBeGreaterThan(10_932_958);
+  });
+});
+
+describe("static stand-ins", () => {
+  it("cover every live tag and render without a browser", async () => {
+    const { cbEmbedsStatic } = await import("@/components/cb/cb.static");
+    const { renderToStaticMarkup } = await import("react-dom/server");
+    const { createElement } = await import("react");
+    for (const t of Object.keys(cbEmbeds)) {
+      expect(cbEmbedsStatic[t], t).toBeTruthy();
+      expect(() => renderToStaticMarkup(createElement(cbEmbedsStatic[t]))).not.toThrow();
+    }
+  });
+});

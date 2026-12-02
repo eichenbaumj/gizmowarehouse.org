@@ -1,5 +1,7 @@
 {
   "/": "2026-11-23",
+  "/gizmo/citi-bike-price-cap": "2026-12-01",
+  "citi-bike-price-cap": "2026-12-01",
   "/gizmo/data-center-utility-bills": "2026-11-24",
   "data-center-utility-bills": "2026-11-24",
   "/gizmo/hoyt-schermerhorn-crime-analysis": "2026-11-05",

@@ -1,0 +1,125 @@
+{
+  "members_saving_over_100": {
+    "low": 31185,
+    "high": 49263,
+    "scenarios": [
+      42219,
+      37009,
+      46506,
+      40134,
+      49263,
+      42097,
+      35479,
+      31185,
+      37534,
+      32780,
+      38178,
+      33619
+    ],
+    "mean_rides_per_member": 286.19414971354615
+  },
+  "members_saving_over_250": {
+    "low": 5802,
+    "high": 16521,
+    "scenarios": [
+      16521,
+      15322,
+      13919,
+      14287,
+      10604,
+      12847,
+      11832,
+      11558,
+      8883,
+      10279,
+      5802,
+      8549
+    ],
+    "mean_rides_per_member": 286.19414971354615
+  },
+  "deal_years": 2.349075975359343,
+  "forward_scenario": "forward_2025",
+  "annual_members_2026_09": 139447,
+  "realization_factor": 0.8202575965085306,
+  "savings": {
+    "list_price": 14405157.469904715,
+    "realized": 11815939.843590947
+  },
+  "bonus_minutes_value_all_members": 2259041.4000000004,
+  "benefit": {
+    "low": 9556898.443590946,
+    "mid": 11416267.60674783,
+    "high": 13275636.769904714
+  },
+  "revenue_share": {
+    "2024": 4074915,
+    "2025": 4210873,
+    "growth_used": 0.0737608010078632,
+    "projection": {
+      "2026": {
+        "ridership_revenue_cash": 207706088.137319,
+        "share_old_terms": 4496235.762746381,
+        "threshold": 5250000.0,
+        "city_receives_new_terms": 0.0,
+        "forgone": 4496235.762746381
+      },
+      "2027": {
+        "ridership_revenue_cash": 223026655.57253745,
+        "share_old_terms": 4802647.1114507485,
+        "threshold": 5250000.0,
+        "city_receives_new_terms": 0.0,
+        "forgone": 4802647.1114507485
+      },
+      "2028": {
+        "ridership_revenue_cash": 239477280.33367264,
+        "share_old_terms": 5131659.606673453,
+        "threshold": 5407500.0,
+        "city_receives_new_terms": 0.0,
+        "forgone": 5131659.606673453
+      },
+      "2029": {
+        "ridership_revenue_cash": 257141316.35426897,
+        "share_old_terms": 5484940.3270853795,
+        "threshold": 5569725.0,
+        "city_receives_new_terms": 0.0,
+        "forgone": 5484940.3270853795
+      }
+    },
+    "forgone_per_year": 4967153.359062101
+  },
+  "public_cost": {
+    "low": 4967153.359062101,
+    "mid": 5467153.359062101,
+    "high": 5967153.359062101,
+    "parking_by_contract": 1000000,
+    "unpriced": [
+      "station-panel advertising from Jan 1 2027",
+      "city help installing 130+ charging stations"
+    ]
+  },
+  "ratio": {
+    "low": 1.6015841840359657,
+    "mid": 2.0881557287623465,
+    "high": 2.672685099541888
+  },
+  "yardstick": {
+    "cash": 1.0,
+    "grocery_stores": 0.69
+  },
+  "freeze_value_over_deal": {
+    "contract_ceiling_cpi_plus_2": 15030853.140457198,
+    "historical_pace_2022_2026": 20005818.161497705
+  },
+  "lyft": {
+    "operating_income_2025": 24692000,
+    "operating_income_2024": 6841000,
+    "net_cost_per_year": {
+      "low": 5848786.484528846,
+      "high": 9438004.110842615
+    }
+  },
+  "over_deal_life": {
+    "benefit_mid": 26817679.963284433,
+    "public_cost_mid": 12842758.609377913
+  }
+}

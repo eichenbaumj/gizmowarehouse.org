@@ -14,6 +14,7 @@ import dafYomi from "./daf-yomi";
 import selfInsuranceCost from "./self-insurance-cost";
 import hoytSchermerhornCrimeAnalysis from "./hoyt-schermerhorn-crime-analysis";
 import dataCenterUtilityBills from "./data-center-utility-bills";
+import citiBikePriceCap from "./citi-bike-price-cap";
 
 export const gizmoContent: Record<string, string> = {
   "data-center-restriction-cost": dataCenterRestrictionCost,
@@ -32,6 +33,7 @@ export const gizmoContent: Record<string, string> = {
   "self-insurance-cost": selfInsuranceCost,
   "hoyt-schermerhorn-crime-analysis": hoytSchermerhornCrimeAnalysis,
   "data-center-utility-bills": dataCenterUtilityBills,
+  "citi-bike-price-cap": citiBikePriceCap,
 };
 
 // Optional short-form ("BLUF") variants, keyed by the same slug. A gizmo has a

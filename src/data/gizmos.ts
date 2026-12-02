@@ -46,6 +46,23 @@ export function categoryFromSlug(slug: string): Category | undefined {
 
 export const gizmos: Gizmo[] = [
   {
+    slug: "citi-bike-price-cap",
+    title: "The Math on the Citi Bike Cap",
+    categories: ["City Government", "NYC"],
+    date: "2026-12",
+    summary:
+      "Mayor Mamdani's deal with Lyft caps member e-bike rides at $3.65. I rebuilt City Hall's $10.9M savings figure from every 2025 ride, priced what the city gave up, and built a calculator for your own riding.",
+    seoTitle: "Citi Bike's $3.65 E-Bike Cap: Who Saves and What NYC Gave Up",
+    metaDescription:
+      "NYC's $3.65 Citi Bike e-bike cap, checked against every 2025 ride: who saves, what the city gave up, and a calculator for your own riding.",
+    links: [
+      {
+        label: "Methodology and sources (.md)",
+        url: "/assets/citi-bike-price-cap-methodology.md",
+      },
+    ],
+  },
+  {
     slug: "data-center-utility-bills",
     title: "Do Data Centers Raise Your Electric Bill?",
     categories: ["State Government", "City Government"],

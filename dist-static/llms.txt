@@ -17,6 +17,7 @@ Joe is a partner at 17A, a consulting firm serving state and local government. M
 
 ## Gizmos
 
+- [The Math on the Citi Bike Cap](/gizmo/citi-bike-price-cap) (2026-12): NYC's $3.65 Citi Bike e-bike cap, checked against every 2025 ride: who saves, what the city gave up, and a calculator for your own riding.
 - [Do Data Centers Raise Your Electric Bill?](/gizmo/data-center-utility-bills) (2026-11): Probably not by more than 5%, and very unlikely by more than 10%. A test of household electricity prices at utilities that took on data centers. Code, plan and results (GitHub): https://github.com/eichenbaumj/gizmowarehouse.org/tree/main/gizmos/data-center-utility-bills
 - [The Trouble With Hoyt-Schermerhorn](/gizmo/hoyt-schermerhorn-crime-analysis) (2026-11): Downtown Brooklyn's Hoyt-Schermerhorn ranks second in NYC for violent complaints. A courthouse and a mall explain most of it. Street robbery never rose.
 - [The Price of Insuring Yourself](/gizmo/self-insurance-cost) (2026-10): Self-insured New York governments may spend a fifth more on liability, and their bills swing nearly twice as much. 135 governments read, 2015 to 2024. Code and data pipeline (GitHub): https://github.com/eichenbaumj/gizmowarehouse.org/tree/main/gizmos/self-insurance-cost

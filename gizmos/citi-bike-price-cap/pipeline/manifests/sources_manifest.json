@@ -1,0 +1,296 @@
+{
+  "citibike_memberebikecap.html": {
+    "url": "https://citibikenyc.com/memberebikecap",
+    "fetched_at": "2026-12-02T03:48:43+00:00",
+    "bytes": 153180,
+    "sha256": "4af74de0947e7d577b37795dee6346e12f98b95fe97a3ae97c21b6f17ca0cbf2"
+  },
+  "citibike_pricechange2026.html": {
+    "url": "https://citibikenyc.com/pricechange2026",
+    "fetched_at": "2026-12-02T03:48:51+00:00",
+    "bytes": 133032,
+    "sha256": "690d9be3cf31fca7bc0109fc8d68bc1f34ce1e32428048855f82aa823d25bf18"
+  },
+  "citibike_pricing.html": {
+    "url": "https://citibikenyc.com/pricing",
+    "fetched_at": "2026-12-02T03:48:45+00:00",
+    "bytes": 259019,
+    "sha256": "03756fb4283f8760d9a6aa013c01a38ca328cc9a75b41ff02816f08dfd9278b7"
+  },
+  "citibike_pricing_annual.html": {
+    "url": "https://citibikenyc.com/pricing/annual",
+    "fetched_at": "2026-12-02T03:48:47+00:00",
+    "bytes": 151736,
+    "sha256": "fc75f62b3e5460dbf2f705ff0ac99814c4c1c4635f26de95bbf02dfbfeadae53"
+  },
+  "citibike_pricing_single.html": {
+    "url": "https://citibikenyc.com/pricing/single-ride",
+    "fetched_at": "2026-12-02T03:48:49+00:00",
+    "bytes": 149297,
+    "sha256": "7b2a158485616b176e541dc0fd3f3a38cc1588ae16492996013397c45c45e9a9"
+  },
+  "citibike_rfbs.html": {
+    "url": "https://citibikenyc.com/RFBS",
+    "fetched_at": "2026-12-02T03:48:53+00:00",
+    "bytes": 177483,
+    "sha256": "2e0dece57e38727e4b7e629b3bb7989512d47fab36ccdc5c15d8434eb02e6da3"
+  },
+  "council_committee_report_2026-12-02.html": {
+    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16170516&GUID=B8645AD3-3C8D-44CB-90ED-89150445B947",
+    "fetched_at": "2026-12-02T03:49:02+00:00",
+    "bytes": 148337,
+    "sha256": "028cc0e6190f0bbcfcb508ebb7444ad2f53cb94679f6ef6f8b839bf7a32bda67"
+  },
+  "council_int656_fis_2026-11-24.html": {
+    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174557&GUID=2976B40D-3B8E-4DE9-8C29-1B70FA4B3492",
+    "fetched_at": "2026-12-02T03:49:04+00:00",
+    "bytes": 48494,
+    "sha256": "db3547c6a845da8a7dd7b62a72b86b385be17234f9040efba41a3476fa15b32a"
+  },
+  "dot_bikeshare_financials_2024.pdf": {
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/2024-report-bike-share-financial-data.pdf",
+    "fetched_at": "2026-12-02T03:48:58+00:00",
+    "bytes": 302915,
+    "sha256": "266efca96b7f9bfc52fc05c03c747eb3dde4a4dc16c2e49d9124708416d403b7"
+  },
+  "dot_bikeshare_financials_2025.pdf": {
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/2025-report-bike-share-financial-data.pdf",
+    "fetched_at": "2026-12-02T03:48:56+00:00",
+    "bytes": 298455,
+    "sha256": "21957a29c4c0fe01745093b85c61f14a6067efcbe3e426fc20a515a9093d306d"
+  },
+  "fair_fares_200pct_2026-11-30.html": {
+    "url": "https://council.nyc.gov/press/2026/11/30/3374/",
+    "fetched_at": "2026-12-02T03:49:07+00:00",
+    "bytes": 92578,
+    "sha256": "a44a33a2ae484deab94c655903c66217a5338e08bb42178f7cc2e99895b98bc5"
+  },
+  "hhs_poverty_guidelines_2026.html": {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
+    "fetched_at": "2026-12-02T03:49:06+00:00",
+    "bytes": 11666,
+    "sha256": "09f7505d96084a8505ba983733b863341a7d7efd73e9ebed956f80379f313a9b"
+  },
+  "ibo_citibike_2025-11.pdf": {
+    "url": "https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/infrastructure/2025/2025-november-citi-bike-lessons-for-the-future-of-nycs-bike-share.pdf",
+    "fetched_at": "2026-12-01T00:00:00+00:00",
+    "bytes": 2942717,
+    "sha256": "c9747c2ca27643093ff9a14e5f3871456f7ed29fed694d4568465079d74ac0a1"
+  },
+  "mayor_release_2023-11-03_60min.html": {
+    "url": "https://www.nyc.gov/mayors-office/news/2023/11/mayor-adams-dot-commissioner-rodriguez-lyft-expansion-improvements-citi-bike-system",
+    "fetched_at": "2026-12-02T03:48:55+00:00",
+    "bytes": 518707,
+    "sha256": "435b8b890482d33b52b9d82c3f16220986d8fe39abc90754ab3ab15c5b83d5e6"
+  },
+  "mayor_release_2026-11-23.html": {
+    "url": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-and-lyft-cap-citi-bike-member-e-bike-fares-at--3-6",
+    "fetched_at": "2026-12-02T03:48:40+00:00",
+    "bytes": 507524,
+    "sha256": "d298907725dc7f74dce3e510cd8269183e067b3914abbdadca3bfb3e9f48de32"
+  },
+  "mayor_transcript_2026-11-23.html": {
+    "url": "https://www.nyc.gov/mayors-office/news/2026/11/transcript--mayor-mamdani-and-lyft-cap-citi-bike-member-e-bike-f",
+    "fetched_at": "2026-12-02T03:48:42+00:00",
+    "bytes": 567067,
+    "sha256": "43913f83b29655745120c97ceb736ba8e697a3b9a7c5c3be3d2794f36965af5b"
+  },
+  "operating-reports/operating_report_2024-01.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/January-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:34+00:00",
+    "bytes": 11352270,
+    "sha256": "75637a3d74c031f75edcdb49f1d87d1052c9d0e62f5f30bb95cc377b9f1eaeec"
+  },
+  "operating-reports/operating_report_2024-02.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/February-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:40+00:00",
+    "bytes": 22421787,
+    "sha256": "2c3c4dd44a0b6f1b395b723d1a19254bdfe180dc4107668601a4b55fd6988aa7"
+  },
+  "operating-reports/operating_report_2024-03.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/March-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:42+00:00",
+    "bytes": 1705897,
+    "sha256": "52825c0f0180838ea4d97a7460d56bf342b5e6a3ef7fedcfa8ed3713c623b6be"
+  },
+  "operating-reports/operating_report_2024-04.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/April-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:43+00:00",
+    "bytes": 1710142,
+    "sha256": "5ebffe0f65f5aa10cdbf1be48993a4f7734ebc5a716654c5fe260f339030f9f5"
+  },
+  "operating-reports/operating_report_2024-05.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/May-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:44+00:00",
+    "bytes": 1708387,
+    "sha256": "d7bca4e6e0b6513dafef7967f74adacab4e3b3427a011101412432da15edaf1e"
+  },
+  "operating-reports/operating_report_2024-06.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/June-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:45+00:00",
+    "bytes": 1708892,
+    "sha256": "1ba568b6299456ee0b0c88f1b53af5c4f575743c8531c568d60bcd95485fac0b"
+  },
+  "operating-reports/operating_report_2024-07.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/July-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:46+00:00",
+    "bytes": 1715066,
+    "sha256": "92616f76210599a1533733daead025ac162cb175e43c7263ead4a2df9f82b04a"
+  },
+  "operating-reports/operating_report_2024-08.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/August-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:47+00:00",
+    "bytes": 1715768,
+    "sha256": "e933c81d5553e105cbe75e86597e52e54091ebbc6d707b231565c204fc87ae5a"
+  },
+  "operating-reports/operating_report_2024-09.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.amazonaws.com/nyc/September-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:48+00:00",
+    "bytes": 1742611,
+    "sha256": "9eeeded9446505f67a22e445eb0dfbfc0bcbfce8fe0e4e15bbc4e1df5ab4570b"
+  },
+  "operating-reports/operating_report_2024-10.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/October-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:48+00:00",
+    "bytes": 1724038,
+    "sha256": "47e79b3ad37bd5e45b270239f0424adede08461058a154fb29d3ac5d4fac47a3"
+  },
+  "operating-reports/operating_report_2024-11.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/November-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:49+00:00",
+    "bytes": 1730061,
+    "sha256": "a4c49511b03ef862e83f0edbecf62c865bc3121416c462151efe3eef2a31a518"
+  },
+  "operating-reports/operating_report_2024-12.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/December-2024-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:49+00:00",
+    "bytes": 1794863,
+    "sha256": "9153196a5b68b190b0093c0b89069a3f9ced2baef86bb9d4b492e94281dee7f1"
+  },
+  "operating-reports/operating_report_2025-01.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/JAN-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:51+00:00",
+    "bytes": 1662653,
+    "sha256": "2478d1689c0601dc888de93dfbbba4f36e95c0d8c33d5d846a625a4feb80d1d2"
+  },
+  "operating-reports/operating_report_2025-02.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/February-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:51+00:00",
+    "bytes": 1781412,
+    "sha256": "facf98d2a1b880c9f190c7c739adef5da698d20efffa2b0c4b601ca2db73d07e"
+  },
+  "operating-reports/operating_report_2025-03.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/March-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:53+00:00",
+    "bytes": 1850689,
+    "sha256": "94dff2082fa896c6b72ee02697e23d21a2219c88320883cc065812bf87217133"
+  },
+  "operating-reports/operating_report_2025-04.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/April-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:53+00:00",
+    "bytes": 1725584,
+    "sha256": "7c98e71c2dd4c83321c3db6aa86c4514f118ff9afbfe2275abed1862c0eebcbd"
+  },
+  "operating-reports/operating_report_2025-05.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/May-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:54+00:00",
+    "bytes": 1852677,
+    "sha256": "09310d5ba0f4dd9a50eb95898bdfc4e1db2f86b484c0069322f938e55d474b55"
+  },
+  "operating-reports/operating_report_2025-06.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/June-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:55+00:00",
+    "bytes": 1871989,
+    "sha256": "f61d0f88bc49edb0836d113ae259d64c9b097feb7eb5dd846e5aeaaf96e0c25a"
+  },
+  "operating-reports/operating_report_2025-07.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/July-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:58+00:00",
+    "bytes": 3410933,
+    "sha256": "9f7d5e1b1fc757240288b6bf32a645d0ff99696fa00e8bc00b66c9eb67f54206"
+  },
+  "operating-reports/operating_report_2025-08.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/August-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:50:59+00:00",
+    "bytes": 1878586,
+    "sha256": "72a5bf0c5b54854b5edb86021fe95931311c81681f9a09de3b6d0e7abf937639"
+  },
+  "operating-reports/operating_report_2025-09.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/September-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:00+00:00",
+    "bytes": 1881552,
+    "sha256": "5065efa6886026269d65fc3bee9552c0ac21d8dc88f87fa260aa43b0217a30b6"
+  },
+  "operating-reports/operating_report_2025-10.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/October-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:00+00:00",
+    "bytes": 1869071,
+    "sha256": "c45e2ef14ffc8011a77d43b6c457433d6069de984f98d0a94cf683d82abc8d83"
+  },
+  "operating-reports/operating_report_2025-11.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/November-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:01+00:00",
+    "bytes": 1915230,
+    "sha256": "f13f489289c1f3936881797703bc6ca515af74bbb98801370a04443748f8a297"
+  },
+  "operating-reports/operating_report_2025-12.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/December-2025-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:01+00:00",
+    "bytes": 1868939,
+    "sha256": "e1ce3109d679e1500ceb3697eb6a0c2a2f5dd6e7bfbddb3e40b39b2d9d2c391e"
+  },
+  "operating-reports/operating_report_2026-01.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/January-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:04+00:00",
+    "bytes": 3745554,
+    "sha256": "13ee48f5fc9761f00206f76c69904e200e4d5b78e6acecd2653b32b4fd96f461"
+  },
+  "operating-reports/operating_report_2026-02.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/February-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:04+00:00",
+    "bytes": 1799637,
+    "sha256": "49573371957652c5d088bfca3dde594149e1f956dcfd329c390da40a2baafe6d"
+  },
+  "operating-reports/operating_report_2026-03.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/March-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:05+00:00",
+    "bytes": 1634775,
+    "sha256": "38747cd3ed6b128a45205b1d72585b03369661b77781d099de3f5532381e0fe0"
+  },
+  "operating-reports/operating_report_2026-04.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/April-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:05+00:00",
+    "bytes": 1634922,
+    "sha256": "44147c99be4e05e3c0c9bad11df8632254782dc29d5240f2b11a0e2ebc0657e8"
+  },
+  "operating-reports/operating_report_2026-06.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/June-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:06+00:00",
+    "bytes": 1634830,
+    "sha256": "9c09c95c44cf8311c4003e4c1e5eb100e2135164c5a6c1de48a2782538a6ad2e"
+  },
+  "operating-reports/operating_report_2026-07.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/July-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:06+00:00",
+    "bytes": 1634845,
+    "sha256": "fefb29dcf13981a3d364011afb4791c6db094c6cb11c0e9a63cc22d053d4904b"
+  },
+  "operating-reports/operating_report_2026-08.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/August-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:08+00:00",
+    "bytes": 1635007,
+    "sha256": "d808fc3f80d823afce079d60709635d9872ceb0296ee649efad0beb0a62f7578"
+  },
+  "operating-reports/operating_report_2026-09.pdf": {
+    "url": "https://mot-marketing-whitelabel-prod.s3.us-east-1.amazonaws.com/nyc/September-2026-Citi-Bike-Monthly-Report.pdf",
+    "fetched_at": "2026-12-02T03:51:09+00:00",
+    "bytes": 1634975,
+    "sha256": "395578e780a718b14d657b968a6477a2b692e60e87d1a3907daa7b9252ae765d"
+  },
+  "osc_audit_2025-12-24.html": {
+    "url": "https://www.osc.ny.gov/state-agencies/audits/2025/12/24/new-york-city-bike-share-program-oversight-revenue-collection-and-monitoring",
+    "fetched_at": "2026-12-02T03:49:00+00:00",
+    "bytes": 110759,
+    "sha256": "2e10bd9111bbbf9b5d41ae713251664664f108b2e1a1a98c69ebfca5ae1c87d9"
+  }
+}
