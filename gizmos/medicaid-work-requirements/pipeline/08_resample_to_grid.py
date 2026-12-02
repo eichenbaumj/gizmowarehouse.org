@@ -28,7 +28,7 @@ nearest_place_name / nearest_place_state (legacy popup fallback), and
 county_geoid (lib/render_maps.py + lib/state_brief_context.py filter on it).
 
 AK + HI render at the state level only (the NPE mesh is CONUS-only), so grid/hex
-projected loss sums to the CONUS share (~5.36M) of the 5.42M national total. See
+projected loss sums to the CONUS share (~5.40M) of the 5.46M national total. See
 METHODOLOGY.md §4.5.
 
 Output:

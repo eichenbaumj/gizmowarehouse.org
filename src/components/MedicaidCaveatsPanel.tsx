@@ -34,7 +34,7 @@ const CAVEATS: Caveat[] = [
     headline:
       "The Sankey is bottom-up and converges with the CBO's 5.2M.",
     body:
-      "Each state's loss is computed per-(subgroup) as subject pool × eligibility rate × failure rate, then summed and scaled by a cross-cycle compounding factor (×1.15) to translate single-renewal-cycle snapshots into a cumulative 2034 figure. The within-bucket proportions and the compliant/exempt/non-compliant split emerge from the math, not from an editorial target. The bottom-up national total currently lands at 5.42M, just above CBO's 5.2M baseline. A fallback calibration multiplier is wired in for honesty (would scale to the CBO + Urban midpoint of 6.4M if the bottom-up total ever fell outside [4.5M, 11M]), but it currently evaluates to 1.0, so no calibration is applied. Whether a multiplier is in effect is always disclosed in the loss-breakdown JSON's national_targets field.",
+      "Each state's loss is computed per-(subgroup) as subject pool × eligibility rate × failure rate, then summed and scaled by a cross-cycle compounding factor (×1.15) to translate single-renewal-cycle snapshots into a cumulative 2034 figure. The within-bucket proportions and the compliant/exempt/non-compliant split emerge from the math, not from an editorial target. The bottom-up national total currently lands at 5.46M, just above CBO's 5.2M baseline. A fallback calibration multiplier is wired in for honesty (would scale to the CBO + Urban midpoint of 6.4M if the bottom-up total ever fell outside [4.5M, 11M]), but it currently evaluates to 1.0, so no calibration is applied. Whether a multiplier is in effect is always disclosed in the loss-breakdown JSON's national_targets field.",
     methodologyAnchor: "#section-3-4-loss-breakdown-estimation",
   },
   {
@@ -48,13 +48,25 @@ const CAVEATS: Caveat[] = [
   {
     id: "hhs-rule-published",
     headline:
-      "HHS interim final rule issued June 1, 2026; it narrows the medical-frailty exemption.",
+      "The June 2026 federal rule is in force; its narrower medical-frailty test was struck in court and may return on appeal.",
     body:
-      "CMS issued the interim final rule (CMS-2454-IFC) on June 1, 2026. It ties the medical-frailty exemption to a health condition that impairs the ability to meet the 80-hour requirement, and bars states from categorically exempting people by diagnosis — a narrower test than a condition count. Our medically-frail proxy is built from ACS PUMS functional-difficulty flags: a disability indicator (DIS) plus two or more of self-care (DDRS), ambulatory (DPHY), independent-living (DOUT), and cognitive (DREM) difficulty. Against the rule's work-ability test that proxy likely overstates some physical disabilities while understating intellectual, mental-health, and substance-use conditions that ACS doesn't register as a functional difficulty. We expect this to modestly affect projections and will refine the proxy as states operationalize the rule.",
+      "CMS issued the interim final rule (CMS-2454-IFC) on June 1, 2026 (Federal Register June 3). Among other things, it limited the medical-frailty exemption to conditions that \"significantly impair\" the ability to meet the 80-hour requirement. On October 29, 2026, the U.S. District Court in Massachusetts vacated that clause (Massachusetts v. Oz, No. 1:26-cv-12962), and CMS's November 13 letter to state Medicaid directors (SMD #26-006) says states need not implement it. The rest of the rule stands, including the requirement that states first try to verify frailty from the prior 12 months of claims and encounter data. CMS is widely expected to appeal, an appeals court could reinstate the narrower test, some states have reportedly kept it for now, and a separate challenge is pending in Maryland (Taylor v. Kennedy). We have therefore not re-estimated frailty losses for the ruling; if no appeal is filed by the deadline (around December 28, 2026), we will. Our medically-frail proxy follows the statute, not the struck test. It counts a disability indicator (DIS) plus two or more of self-care (DDRS), ambulatory (DPHY), independent-living (DOUT), and cognitive (DREM) difficulty in ACS PUMS. If the narrower test returns, that proxy likely overstates some physical disabilities and understates intellectual, mental-health, and substance-use conditions ACS does not register as a functional difficulty.",
     methodologyAnchor: "#section-3-5-per-state-exemption-eligibility-rate-derivation",
     sourceLink: {
-      label: "Read the IFR (CMS)",
-      url: "https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms",
+      label: "Read the court's order",
+      url: "https://beckers-cs-assets.s3.us-east-1.amazonaws.com/cs/lawsuits/massachusetts-v-oz-medicaid-work-requirements-order-of-vacatur-and-enjoinment-2026-10-29.pdf",
+    },
+  },
+  {
+    id: "start-date-hold-harmless",
+    headline:
+      "The 2034 figure barely depends on the start date; when losses begin does.",
+    body:
+      "The requirement starts January 1, 2027 by statute. CMS's November 13, 2026 letter (SMD #26-006) lets each state pause denials and terminations for noncompliance through June 30, 2027 while it keeps assessing everyone, and states may ask for a good-faith delay; KFF's tracker (Table 1) lists which states are taking each option. Our headline counts people off coverage in 2034, built from one renewal cycle scaled by a compounding factor whose math settles within about three cycles, so a six-month pause or a longer delay moves it by well under 1%. It does move when the first drop-offs happen, and the map and briefs don't model state-by-state timing. A pause also doesn't stop the chilling effect on people who think the rules already apply to them, which we don't quantify.",
+    methodologyAnchor: "#section-3-4-loss-breakdown-estimation",
+    sourceLink: {
+      label: "KFF tracker, Table 1",
+      url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/",
     },
   },
   {

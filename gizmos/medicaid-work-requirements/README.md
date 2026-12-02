@@ -22,7 +22,7 @@ gizmos/medicaid-work-requirements/
 
 ## Quick orientation
 
-- **Effective date:** December 31, 2026. States must notify enrollees by September 30, 2026. HHS interim final rule (CMS-2454-IFC) issued June 1, 2026 (Federal Register June 3); figures here do not yet reflect it.
+- **Effective date:** December 31, 2026. States must notify enrollees by September 30, 2026. HHS interim final rule (CMS-2454-IFC) issued June 1, 2026 (Federal Register June 3). Its frailty "significantly impairs" clause was vacated October 29, 2026 (*Massachusetts v. Oz*, D. Mass.); frailty estimates are held at pre-ruling values until the appeal window closes (~2026-12-28). CMS's SMD #26-006 (November 13, 2026) offers an optional hold-harmless period through June 30, 2027. See METHODOLOGY.md, 2026-12-02 changelog.
 - **Target population:** Adults 19-64 enrolled through ACA Medicaid expansion (eligibility category VIII), excluding those categorically exempt under OBBBA.
 - **Federal mandatory exemptions:** parents/caretakers of children ≤13, medically frail (blind, disabled, SUD, disabling mental disorder, serious/complex medical conditions), pregnant or postpartum, recent incarceration, compliance with SNAP/TANF work requirements.
 - **State-discretion levers:** short-term hardship exceptions (case-by-case), high-unemployment hardship exception (counties with unemployment ≥8% or ≥1.5× national average — state must request).
@@ -40,6 +40,12 @@ cd gizmos/medicaid-work-requirements/pipeline
 ```
 
 See METHODOLOGY.md for everything the build is actually doing.
+
+## December 2026 refresh
+
+- Observed ex parte rates are rebuilt by `03b_build_observed_ex_parte.py` from CMS's renewal CSV (bump `RELEASE_URL` for each new release, then `./build.sh --from 04d --skip-grid --skip-tiles`). Losses don't depend on the composite, so this refresh changed scores and bands only.
+- A frailty claims-capture re-estimate is parked on the branch `claude/medicaid-frailty-remodel-parked`, to become the update if no appeal of *Massachusetts v. Oz* is filed by the deadline.
+- Stage 12 needs `BRAND_ROOT` (17A brand-assets dir) and `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib`; stage 08 needs `NPE_DIR`.
 
 ## Exports
 

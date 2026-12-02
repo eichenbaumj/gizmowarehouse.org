@@ -646,12 +646,12 @@ def main() -> None:
     ))
 
     payload = {
-        "version": "v8.0-2026-05-30",
+        "version": "v8.1-2026-12-02",
         "vintage": {
             "acs_pums": "5-Year 2020-2024 (full-PUMS mode; cache schema v6 — Section 1931 + non-citizen subject-pool refinement, AI/AN + combination-of-activities counts)",
             "kff_survey": "May 2026 implementation survey",
             "cbo": "June 2025 OBBBA scoring",
-            "ex_parte_scoring": "v8 observed-rate-led (observed ex parte 50% + data sources 35% + historical 15%); core capability shown as context only. Observed rate = CMS eligibility-processing data 2023-03 to 2026-02. Source weights within data-sources score 50/30/20",
+            "ex_parte_scoring": "v8 observed-rate-led (observed ex parte 50% + data sources 35% + historical 15%); core capability shown as context only. Observed rate = CMS eligibility-processing data 2023-03 to 2026-06 (September 2026 release). Source weights within data-sources score 50/30/20",
             "subject_pool_refinement": "v8 (Esty review 2): Section 1931 parents (below state 1931 % FPL limit) removed as non-expansion/not-subject; recent non-citizens (CIT=5 within 5-year bar) removed; both fix composition while the national level stays raked to CBO 18.5M",
             "exemption_subgroup_params": "v7: medical frailty prior 0.25→0.28; students moved to compliant bucket; v8: AI/AN split into its own PUMS-derived (RACAIAN) line out of the other-categorical bundle",
             "compounding": "v7: CYCLE_COMPOUNDING_FACTOR=1.15 applied to documentation-failure buckets to scale single-cycle bottom-up to cumulative 2034 figure (14 six-month renewal cycles)",

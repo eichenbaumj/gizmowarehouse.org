@@ -174,9 +174,8 @@ def main() -> None:
     # PUMS-derived per-state exemption rates measure statutory eligibility
     # (who *could* claim an exemption under §1902(xx)). CBO's published 18.5M
     # subject reflects who they assume *will* be in the verification cohort
-    # after the HHS interim final rule (CMS-2454-IFC, published 2026-06-01)
-    # narrows operational eligibility and after enrollee uptake of exemption
-    # claiming. The two
+    # after operational narrowing of eligibility and enrollee uptake of
+    # exemption claiming (CBO scored in July 2025, before the June 2026 IFR). The two
     # numbers diverge because PUMS captures statutory eligibility broadly.
     # We rake the per-tract subject share by a uniform national multiplier so
     # the national headline matches CBO's empirical control total while

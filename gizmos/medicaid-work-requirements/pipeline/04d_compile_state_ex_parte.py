@@ -246,7 +246,7 @@ def load_observed_ex_parte() -> dict:
     """Returns {fips: observed_ex_parte_rate (0-1)} from state_current_ex_parte.json.
 
     Source: CMS State Medicaid & CHIP Eligibility Processing Data, the share of
-    completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-02.
+    completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-06.
     """
     if not CURRENT_EX_PARTE_JSON.exists():
         print(f"WARNING: {CURRENT_EX_PARTE_JSON.name} missing; using national "
@@ -332,11 +332,11 @@ def main() -> None:
     observed_map = load_observed_ex_parte()   # v8: CMS observed ex parte renewal rates
 
     # Update _meta with v8 formula description (single source of truth).
-    payload["_meta"]["version"] = "v9.0-2026-06-02"
+    payload["_meta"]["version"] = "v9.1-2026-12-01"
     payload["_meta"]["scoring_formula"] = (
         "Observed-rate-led composite. Score A (OBSERVED ex parte, 0-100): the "
         "state's actual share of Medicaid renewals completed ex parte, from CMS eligibility-processing "
-        "data (2023-03 to 2026-02), × 100. This is the dominant factor — a realized measure of "
+        "data (2023-03 to 2026-06), × 100. This is the dominant factor — a realized measure of "
         "auto-renewal capability, not a proxy. Score B (data sources, 0-100): wage 30pts (ui_wage 30; income-verification "
         "tools — credit-agency, consent-based — are not scored, see §3.5) + frailty 30pts (medicaid_claims 20 + behavioral_health_mco 10) + other 20pts "
         "(snap_tanf 5 + vital_records 4 + workforce_dev 4 + corrections 4 + child_welfare 3) — the "
@@ -356,7 +356,7 @@ def main() -> None:
     )
     payload["_meta"]["observed_ex_parte_source"] = (
         "CMS State Medicaid & CHIP Eligibility Processing Data (data.medicaid.gov 5abea2e0), share of "
-        "completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-02. National ~66.6%."
+        "completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-06. National ~66.5% (Sept 2026 CMS release)."
     )
 
     rows = []

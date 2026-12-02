@@ -297,7 +297,7 @@ export const MODE_EXPLAINERS: Record<MedicaidMapMode, {
   loss_exposure: {
     what: "Estimated coverage loss when the rule takes effect — not because people are ineligible, but because they can't keep up with the six-month renewal paperwork.",
     extreme: "Los Angeles County leads at ~247,000 projected losses — by itself larger than the entire projected loss of 38 of the 41 expansion states + DC.",
-    calc: "Each state's bottom-up projected loss — the per-(state, subgroup) model summed to ~5.42M nationally, just above CBO's 5.2M baseline — apportioned to its counties by subject share. The per-state rate varies with ex parte capability: low-capability states (Indiana, Idaho) lose a larger share than high-capability ones (California). Most losses are paperwork failures — missed letters, portal outages, wrong addresses, forms that require paystubs gig workers can't produce.",
+    calc: "Each state's bottom-up projected loss — the per-(state, subgroup) model summed to ~5.46M nationally, just above CBO's 5.2M baseline — apportioned to its counties by subject share. The per-state rate varies with ex parte capability: low-capability states (Indiana, Idaho) lose a larger share than high-capability ones (California). Most losses are paperwork failures — missed letters, portal outages, wrong addresses, forms that require paystubs gig workers can't produce.",
   },
 };
 

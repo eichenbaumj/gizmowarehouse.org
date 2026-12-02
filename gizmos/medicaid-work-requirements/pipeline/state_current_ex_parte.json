@@ -1,369 +1,370 @@
 {
   "_meta": {
-    "description": "Observed share of completed Medicaid/CHIP renewals conducted on an ex parte (automatic) basis, by state. Volume-weighted across all reporting periods: rate = sum(renewed_ex_parte) / sum(renewed_total). 'Updated' records preferred over 'Original' per (state, reporting_period).",
-    "source": "CMS State Medicaid and CHIP Eligibility Processing Data (data.medicaid.gov dataset 5abea2e0-3f8e-4b49-a50d-d63d5fd9103c), reporting periods 2023-03 through 2026-02. Validates against KFF/MACPAC published anchors (NC ~99%, RI/AZ ~90%+, PA/TX <20%, national ~61-68%).",
-    "interpretation": "This measures realized auto-renewal capability for income/eligibility verification during and after the unwinding. It is the best available empirical proxy for whether a state can clear an enrollee without forcing them to act. It is necessary but not sufficient for OBBBA work-requirement verification, which also needs hours/exemption data feeds (captured separately in the data_sources score).",
-    "national_rate": 0.6662,
-    "period": "2023-03 to 2026-02",
-    "retrieved": "2026-05-30"
+    "description": "Observed share of completed Medicaid/CHIP renewals conducted on an ex parte (automatic) basis, by state. Volume-weighted across all reporting periods: rate = sum(renewed_ex_parte) / sum(renewed_total). 'Updated' records preferred over 'Original' per (state, reporting_period). Built by 03b_build_observed_ex_parte.py.",
+    "source": "CMS State Medicaid and CHIP Eligibility Processing Data (data.medicaid.gov dataset 5abea2e0-3f8e-4b49-a50d-d63d5fd9103c), September 2026 release, reporting periods 2023-03 to 2026-06.",
+    "source_url": "https://download.medicaid.gov/data/renewal-dataset-september-2026-release.csv",
+    "interpretation": "This measures realized auto-renewal capability for income/eligibility verification during and after the unwinding. It is the best available empirical proxy for whether a state can clear an enrollee without forcing them to act. It is necessary but not sufficient for OBBBA work-requirement verification, which also needs hours/exemption data feeds (captured separately in the data_sources score). CMS notes some states undercount ex parte renewals.",
+    "national_rate": 0.6646,
+    "period": "2023-03 to 2026-06",
+    "retrieved": "2026-12-01"
   },
   "states": {
-    "02": {
-      "abbr": "AK",
-      "observed_ex_parte_rate": 0.5984,
-      "renewed_total": 304467,
-      "renewed_ex_parte": 182198,
-      "months_reported": 34
-    },
     "01": {
       "abbr": "AL",
-      "observed_ex_parte_rate": 0.5197,
-      "renewed_total": 2584540,
-      "renewed_ex_parte": 1343238,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.5061,
+      "renewed_total": 2961254,
+      "renewed_ex_parte": 1498705,
+      "months_reported": 37
     },
-    "05": {
-      "abbr": "AR",
-      "observed_ex_parte_rate": 0.7946,
-      "renewed_total": 1565785,
-      "renewed_ex_parte": 1244111,
-      "months_reported": 35
+    "02": {
+      "abbr": "AK",
+      "observed_ex_parte_rate": 0.592,
+      "renewed_total": 338641,
+      "renewed_ex_parte": 200459,
+      "months_reported": 38
     },
     "04": {
       "abbr": "AZ",
-      "observed_ex_parte_rate": 0.8839,
-      "renewed_total": 4775967,
-      "renewed_ex_parte": 4221410,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.882,
+      "renewed_total": 5267107,
+      "renewed_ex_parte": 4645830,
+      "months_reported": 39
+    },
+    "05": {
+      "abbr": "AR",
+      "observed_ex_parte_rate": 0.8021,
+      "renewed_total": 1749249,
+      "renewed_ex_parte": 1403071,
+      "months_reported": 39
     },
     "06": {
       "abbr": "CA",
-      "observed_ex_parte_rate": 0.7566,
-      "renewed_total": 24152617,
-      "renewed_ex_parte": 18273944,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.7461,
+      "renewed_total": 26775203,
+      "renewed_ex_parte": 19975917,
+      "months_reported": 37
     },
     "08": {
       "abbr": "CO",
-      "observed_ex_parte_rate": 0.628,
-      "renewed_total": 2357375,
-      "renewed_ex_parte": 1480399,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.6394,
+      "renewed_total": 2643306,
+      "renewed_ex_parte": 1690018,
+      "months_reported": 38
     },
     "09": {
       "abbr": "CT",
-      "observed_ex_parte_rate": 0.8762,
-      "renewed_total": 2793974,
-      "renewed_ex_parte": 2448067,
-      "months_reported": 35
-    },
-    "11": {
-      "abbr": "DC",
-      "observed_ex_parte_rate": 0.8699,
-      "renewed_total": 629168,
-      "renewed_ex_parte": 547305,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.8807,
+      "renewed_total": 3108147,
+      "renewed_ex_parte": 2737349,
+      "months_reported": 39
     },
     "10": {
       "abbr": "DE",
-      "observed_ex_parte_rate": 0.5283,
-      "renewed_total": 474252,
-      "renewed_ex_parte": 250545,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.5285,
+      "renewed_total": 543159,
+      "renewed_ex_parte": 287050,
+      "months_reported": 38
+    },
+    "11": {
+      "abbr": "DC",
+      "observed_ex_parte_rate": 0.8718,
+      "renewed_total": 681080,
+      "renewed_ex_parte": 593743,
+      "months_reported": 38
     },
     "12": {
       "abbr": "FL",
-      "observed_ex_parte_rate": 0.3592,
-      "renewed_total": 6086588,
-      "renewed_ex_parte": 2186080,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.3522,
+      "renewed_total": 6643756,
+      "renewed_ex_parte": 2339758,
+      "months_reported": 39
     },
     "13": {
       "abbr": "GA",
-      "observed_ex_parte_rate": 0.7433,
-      "renewed_total": 4182119,
-      "renewed_ex_parte": 3108520,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.742,
+      "renewed_total": 4791047,
+      "renewed_ex_parte": 3554748,
+      "months_reported": 38
     },
     "15": {
       "abbr": "HI",
-      "observed_ex_parte_rate": 0.7868,
-      "renewed_total": 923562,
-      "renewed_ex_parte": 726641,
-      "months_reported": 34
-    },
-    "19": {
-      "abbr": "IA",
-      "observed_ex_parte_rate": 0.5913,
-      "renewed_total": 1568371,
-      "renewed_ex_parte": 927450,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.7891,
+      "renewed_total": 1032492,
+      "renewed_ex_parte": 814760,
+      "months_reported": 38
     },
     "16": {
       "abbr": "ID",
-      "observed_ex_parte_rate": 0.6547,
-      "renewed_total": 521073,
-      "renewed_ex_parte": 341136,
-      "months_reported": 36
+      "observed_ex_parte_rate": 0.649,
+      "renewed_total": 591197,
+      "renewed_ex_parte": 383704,
+      "months_reported": 40
     },
     "17": {
       "abbr": "IL",
-      "observed_ex_parte_rate": 0.791,
-      "renewed_total": 6285532,
-      "renewed_ex_parte": 4971931,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.7922,
+      "renewed_total": 6972837,
+      "renewed_ex_parte": 5523988,
+      "months_reported": 37
     },
     "18": {
       "abbr": "IN",
-      "observed_ex_parte_rate": 0.744,
-      "renewed_total": 2858601,
-      "renewed_ex_parte": 2126664,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.7267,
+      "renewed_total": 2970918,
+      "renewed_ex_parte": 2159078,
+      "months_reported": 39
+    },
+    "19": {
+      "abbr": "IA",
+      "observed_ex_parte_rate": 0.5995,
+      "renewed_total": 1742409,
+      "renewed_ex_parte": 1044592,
+      "months_reported": 39
     },
     "20": {
       "abbr": "KS",
-      "observed_ex_parte_rate": 0.5142,
-      "renewed_total": 845689,
-      "renewed_ex_parte": 434871,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.5221,
+      "renewed_total": 966065,
+      "renewed_ex_parte": 504423,
+      "months_reported": 39
     },
     "21": {
       "abbr": "KY",
-      "observed_ex_parte_rate": 0.8792,
-      "renewed_total": 1917638,
-      "renewed_ex_parte": 1686051,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.8816,
+      "renewed_total": 2320300,
+      "renewed_ex_parte": 2045660,
+      "months_reported": 38
     },
     "22": {
       "abbr": "LA",
-      "observed_ex_parte_rate": 0.7825,
-      "renewed_total": 3010352,
-      "renewed_ex_parte": 2355523,
-      "months_reported": 33
-    },
-    "25": {
-      "abbr": "MA",
-      "observed_ex_parte_rate": 0.7215,
-      "renewed_total": 2445230,
-      "renewed_ex_parte": 1764337,
-      "months_reported": 34
-    },
-    "24": {
-      "abbr": "MD",
-      "observed_ex_parte_rate": 0.7299,
-      "renewed_total": 2782839,
-      "renewed_ex_parte": 2031303,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.7693,
+      "renewed_total": 3299935,
+      "renewed_ex_parte": 2538804,
+      "months_reported": 37
     },
     "23": {
       "abbr": "ME",
-      "observed_ex_parte_rate": 0.6277,
-      "renewed_total": 979174,
-      "renewed_ex_parte": 614601,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.6466,
+      "renewed_total": 1084529,
+      "renewed_ex_parte": 701251,
+      "months_reported": 38
+    },
+    "24": {
+      "abbr": "MD",
+      "observed_ex_parte_rate": 0.7294,
+      "renewed_total": 3049175,
+      "renewed_ex_parte": 2224137,
+      "months_reported": 38
+    },
+    "25": {
+      "abbr": "MA",
+      "observed_ex_parte_rate": 0.7318,
+      "renewed_total": 2950617,
+      "renewed_ex_parte": 2159408,
+      "months_reported": 38
     },
     "26": {
       "abbr": "MI",
-      "observed_ex_parte_rate": 0.6733,
-      "renewed_total": 4978941,
-      "renewed_ex_parte": 3352202,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.6761,
+      "renewed_total": 5547792,
+      "renewed_ex_parte": 3750882,
+      "months_reported": 37
     },
     "27": {
       "abbr": "MN",
-      "observed_ex_parte_rate": 0.7594,
-      "renewed_total": 2531337,
-      "renewed_ex_parte": 1922379,
-      "months_reported": 33
-    },
-    "29": {
-      "abbr": "MO",
-      "observed_ex_parte_rate": 0.8439,
-      "renewed_total": 2010792,
-      "renewed_ex_parte": 1696931,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.7697,
+      "renewed_total": 2822570,
+      "renewed_ex_parte": 2172525,
+      "months_reported": 37
     },
     "28": {
       "abbr": "MS",
-      "observed_ex_parte_rate": 0.4347,
-      "renewed_total": 1246252,
-      "renewed_ex_parte": 541806,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.4385,
+      "renewed_total": 1402423,
+      "renewed_ex_parte": 614979,
+      "months_reported": 37
+    },
+    "29": {
+      "abbr": "MO",
+      "observed_ex_parte_rate": 0.8407,
+      "renewed_total": 2299887,
+      "renewed_ex_parte": 1933620,
+      "months_reported": 37
     },
     "30": {
       "abbr": "MT",
-      "observed_ex_parte_rate": 0.5461,
-      "renewed_total": 303109,
-      "renewed_ex_parte": 165520,
-      "months_reported": 34
-    },
-    "37": {
-      "abbr": "NC",
-      "observed_ex_parte_rate": 0.9947,
-      "renewed_total": 5901096,
-      "renewed_ex_parte": 5869644,
-      "months_reported": 33
-    },
-    "38": {
-      "abbr": "ND",
-      "observed_ex_parte_rate": 0.4744,
-      "renewed_total": 215253,
-      "renewed_ex_parte": 102122,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.5581,
+      "renewed_total": 343781,
+      "renewed_ex_parte": 191871,
+      "months_reported": 38
     },
     "31": {
       "abbr": "NE",
-      "observed_ex_parte_rate": 0.6301,
-      "renewed_total": 675331,
-      "renewed_ex_parte": 425533,
-      "months_reported": 35
-    },
-    "33": {
-      "abbr": "NH",
-      "observed_ex_parte_rate": 0.7553,
-      "renewed_total": 339797,
-      "renewed_ex_parte": 256647,
-      "months_reported": 36
-    },
-    "34": {
-      "abbr": "NJ",
-      "observed_ex_parte_rate": 0.5401,
-      "renewed_total": 2316844,
-      "renewed_ex_parte": 1251224,
-      "months_reported": 33
-    },
-    "35": {
-      "abbr": "NM",
-      "observed_ex_parte_rate": 0.6331,
-      "renewed_total": 1179969,
-      "renewed_ex_parte": 747087,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.6537,
+      "renewed_total": 756018,
+      "renewed_ex_parte": 494212,
+      "months_reported": 39
     },
     "32": {
       "abbr": "NV",
-      "observed_ex_parte_rate": 0.8398,
-      "renewed_total": 1768771,
-      "renewed_ex_parte": 1485492,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.8521,
+      "renewed_total": 2005268,
+      "renewed_ex_parte": 1708615,
+      "months_reported": 38
+    },
+    "33": {
+      "abbr": "NH",
+      "observed_ex_parte_rate": 0.7318,
+      "renewed_total": 373207,
+      "renewed_ex_parte": 273115,
+      "months_reported": 40
+    },
+    "34": {
+      "abbr": "NJ",
+      "observed_ex_parte_rate": 0.561,
+      "renewed_total": 2625331,
+      "renewed_ex_parte": 1472763,
+      "months_reported": 37
+    },
+    "35": {
+      "abbr": "NM",
+      "observed_ex_parte_rate": 0.6423,
+      "renewed_total": 1311683,
+      "renewed_ex_parte": 842544,
+      "months_reported": 39
     },
     "36": {
       "abbr": "NY",
-      "observed_ex_parte_rate": 0.5512,
-      "renewed_total": 11417135,
-      "renewed_ex_parte": 6292796,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.5359,
+      "renewed_total": 12595298,
+      "renewed_ex_parte": 6750407,
+      "months_reported": 37
+    },
+    "37": {
+      "abbr": "NC",
+      "observed_ex_parte_rate": 0.9945,
+      "renewed_total": 6561659,
+      "renewed_ex_parte": 6525865,
+      "months_reported": 37
+    },
+    "38": {
+      "abbr": "ND",
+      "observed_ex_parte_rate": 0.4752,
+      "renewed_total": 243310,
+      "renewed_ex_parte": 115626,
+      "months_reported": 38
     },
     "39": {
       "abbr": "OH",
-      "observed_ex_parte_rate": 0.8011,
-      "renewed_total": 7281845,
-      "renewed_ex_parte": 5833823,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.7949,
+      "renewed_total": 7947324,
+      "renewed_ex_parte": 6317593,
+      "months_reported": 39
     },
     "40": {
       "abbr": "OK",
-      "observed_ex_parte_rate": 0.508,
-      "renewed_total": 1493769,
-      "renewed_ex_parte": 758903,
-      "months_reported": 36
+      "observed_ex_parte_rate": 0.5246,
+      "renewed_total": 1673104,
+      "renewed_ex_parte": 877756,
+      "months_reported": 40
     },
     "41": {
       "abbr": "OR",
-      "observed_ex_parte_rate": 0.7875,
-      "renewed_total": 1941000,
-      "renewed_ex_parte": 1528480,
-      "months_reported": 32
+      "observed_ex_parte_rate": 0.7943,
+      "renewed_total": 2193383,
+      "renewed_ex_parte": 1742143,
+      "months_reported": 36
     },
     "42": {
       "abbr": "PA",
-      "observed_ex_parte_rate": 0.16,
-      "renewed_total": 6008746,
-      "renewed_ex_parte": 961690,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.1662,
+      "renewed_total": 6753665,
+      "renewed_ex_parte": 1122678,
+      "months_reported": 39
     },
     "44": {
       "abbr": "RI",
-      "observed_ex_parte_rate": 0.9164,
-      "renewed_total": 507125,
-      "renewed_ex_parte": 464754,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.9149,
+      "renewed_total": 574285,
+      "renewed_ex_parte": 525385,
+      "months_reported": 38
     },
     "45": {
       "abbr": "SC",
-      "observed_ex_parte_rate": 0.7594,
-      "renewed_total": 1950074,
-      "renewed_ex_parte": 1480932,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.7756,
+      "renewed_total": 2171366,
+      "renewed_ex_parte": 1684185,
+      "months_reported": 37
     },
     "46": {
       "abbr": "SD",
-      "observed_ex_parte_rate": 0.4693,
-      "renewed_total": 175171,
-      "renewed_ex_parte": 82202,
-      "months_reported": 28
+      "observed_ex_parte_rate": 0.5168,
+      "renewed_total": 218048,
+      "renewed_ex_parte": 112679,
+      "months_reported": 32
     },
     "47": {
       "abbr": "TN",
-      "observed_ex_parte_rate": 0.7582,
-      "renewed_total": 2413631,
-      "renewed_ex_parte": 1830072,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.7596,
+      "renewed_total": 2742003,
+      "renewed_ex_parte": 2082958,
+      "months_reported": 37
     },
     "48": {
       "abbr": "TX",
-      "observed_ex_parte_rate": 0.1439,
-      "renewed_total": 6456245,
-      "renewed_ex_parte": 928952,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.1437,
+      "renewed_total": 7132948,
+      "renewed_ex_parte": 1024775,
+      "months_reported": 37
     },
     "49": {
       "abbr": "UT",
-      "observed_ex_parte_rate": 0.5625,
-      "renewed_total": 600465,
-      "renewed_ex_parte": 337762,
-      "months_reported": 35
-    },
-    "51": {
-      "abbr": "VA",
-      "observed_ex_parte_rate": 0.6118,
-      "renewed_total": 4313872,
-      "renewed_ex_parte": 2639124,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.5496,
+      "renewed_total": 679100,
+      "renewed_ex_parte": 373221,
+      "months_reported": 39
     },
     "50": {
       "abbr": "VT",
-      "observed_ex_parte_rate": 0.8178,
-      "renewed_total": 316190,
-      "renewed_ex_parte": 258579,
-      "months_reported": 34
+      "observed_ex_parte_rate": 0.8167,
+      "renewed_total": 354471,
+      "renewed_ex_parte": 289507,
+      "months_reported": 38
+    },
+    "51": {
+      "abbr": "VA",
+      "observed_ex_parte_rate": 0.6059,
+      "renewed_total": 4800170,
+      "renewed_ex_parte": 2908417,
+      "months_reported": 38
     },
     "53": {
       "abbr": "WA",
-      "observed_ex_parte_rate": 0.9114,
-      "renewed_total": 3524034,
-      "renewed_ex_parte": 3211726,
-      "months_reported": 34
-    },
-    "55": {
-      "abbr": "WI",
-      "observed_ex_parte_rate": 0.4402,
-      "renewed_total": 1807756,
-      "renewed_ex_parte": 795717,
-      "months_reported": 33
+      "observed_ex_parte_rate": 0.912,
+      "renewed_total": 3935801,
+      "renewed_ex_parte": 3589368,
+      "months_reported": 38
     },
     "54": {
       "abbr": "WV",
-      "observed_ex_parte_rate": 0.5927,
-      "renewed_total": 836584,
-      "renewed_ex_parte": 495840,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.6086,
+      "renewed_total": 929451,
+      "renewed_ex_parte": 565645,
+      "months_reported": 39
+    },
+    "55": {
+      "abbr": "WI",
+      "observed_ex_parte_rate": 0.4553,
+      "renewed_total": 2032877,
+      "renewed_ex_parte": 925513,
+      "months_reported": 37
     },
     "56": {
       "abbr": "WY",
-      "observed_ex_parte_rate": 0.5585,
-      "renewed_total": 127533,
-      "renewed_ex_parte": 71221,
-      "months_reported": 35
+      "observed_ex_parte_rate": 0.5653,
+      "renewed_total": 139477,
+      "renewed_ex_parte": 78848,
+      "months_reported": 39
     }
   }
 }

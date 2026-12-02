@@ -100,7 +100,7 @@ def main() -> None:
     # overwrite it with each state's bottom-up total_loss (stage 07b's
     # loss-breakdown.json) apportioned across its counties by subject share, so
     # the map, the Sankey, the briefs, and the headline all show ONE loss number
-    # per place (national ~5.42M, not the CBO-uniform 5.2M proxy). CBO's 5.2M
+    # per place (national ~5.46M, not the CBO-uniform 5.2M proxy). CBO's 5.2M
     # stays the cited external benchmark in the copy.
     lb = json.loads(LOSS_BREAKDOWN.read_text())
     state_loss = {f: float(v.get("total_loss_2034", 0.0)) for f, v in lb.get("states", {}).items()}
@@ -138,7 +138,7 @@ def main() -> None:
     out.to_file(PUBLIC_GEOJSON, driver="GeoJSON")
 
     # Patch the shipped state-summary so the map's national + per-state loss
-    # headline reads the same bottom-up totals (national 5.42M, not 5.2M).
+    # headline reads the same bottom-up totals (national 5.46M, not 5.2M).
     summ = json.loads(STATE_SUMMARY.read_text())
     summ["national"]["loss_exposure_strict"] = float(lb["_national"]["total_loss_2034"])
     for s in summ.get("states", []):

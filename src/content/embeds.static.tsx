@@ -57,6 +57,7 @@ import sicEntities from "../../public/data/self-insurance-cost/ny_entities.json"
 import { CLASS_NAME, MIN_TICK, classOrder, fx, summarize, swingRows, type ClassKey } from "@/components/sic/sicVolatilityModel";
 import { hoytEmbedsStatic } from "@/components/hoyt/hoyt.static";
 import { cbEmbedsStatic } from "@/components/cb/cb.static";
+import MedicaidStatusBanner from "@/components/MedicaidStatusBanner";
 
 const SicCoreStatic: ComponentType = () => {
   const s = sicEntities.summary as Record<string, { n: number; median_cor_pc: number; median_ins_pc: number; median_jc_pc: number; median_max: number }>;
@@ -393,6 +394,7 @@ export const gizmoEmbeds: Record<string, ComponentType> = {
   "medicaid-divider": Nothing,
   "medicaid-find-your-state": MedicaidFindYourState,
   "medicaid-caveats-panel": MedicaidMethodologyLink,
+  "medicaid-status-banner": MedicaidStatusBanner,
   "medicaid-methodology-panel": MedicaidMethodologyLink,
   "compgap-macro": CompGapMacro,
   "compgap-hero": CompGapHero,

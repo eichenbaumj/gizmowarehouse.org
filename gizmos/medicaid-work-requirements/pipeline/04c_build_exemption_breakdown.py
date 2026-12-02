@@ -106,19 +106,19 @@ SUBGROUPS = {
         # letters resists automation even in CalSAWS-grade states.
         "min_floor": 0.15,
         "narrative": (
-            "Medical frailty is the OBBBA exemption with the highest documentation "
-            "friction. Even in states with Medicaid claims data flowing into the "
-            "eligibility system, the exemption requires evidence of meeting CMS "
-            "criteria for 'complex medical or behavioral-health condition' — a "
-            "narrower standard than 'has a disability.' That typically requires a "
-            "recurring provider letter: a clinic appointment (often weeks out), "
-            "provider workload, and the patient remembering to bring the form back. "
-            "Behavioral-health MCO data covers the SMI/SUD subset but not somatic "
-            "chronic conditions. Sommers 2019 measured ~45% loss among "
-            "disability-eligible Arkansas enrollees in a state with zero auto-match; "
-            "we hold close to that for high-churn states and floor at 15% even for "
-            "high-integration states because the recurring nature of provider "
-            "letters resists automation."
+            "Medical frailty is the largest exemption and, in this model, the one with the "
+            "most documentation friction. CMS's June 2026 rule requires states to try to "
+            "verify it from the past 12 months of Medicaid claims and encounter data before "
+            "asking the enrollee, so frail enrollees with a qualifying diagnosis or service "
+            "on file should clear automatically. Everyone else documents it, and how much "
+            "documentation a state demands depends on which legal definition holds. A court "
+            "struck the rule's narrower test (a condition that significantly impairs the "
+            "ability to comply) in October 2026; CMS is expected to appeal, and some states "
+            "are keeping the narrower test for now. Under that test a diagnosis code alone "
+            "may not be enough, and the enrollee may need a provider's statement. Sommers "
+            "2019 measured ~45% loss among disability-eligible Arkansas enrollees in a "
+            "state with zero auto-match; we hold close to that for high-churn states and "
+            "floor at 15% even for high-integration states."
         ),
     },
     "caregivers_no_match": {

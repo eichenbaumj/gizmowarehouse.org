@@ -210,9 +210,9 @@ interface TourStep {
 }
 const TOUR_STEPS: TourStep[] = [
   {
-    title: "5.4 million people are about to lose Medicaid",
+    title: "5.5 million people are about to lose Medicaid",
     body:
-      "On December 31, 2026, the federal work requirement under OBBBA Section 71119 takes effect. This bottom-up model projects roughly 5.4 million will lose coverage by 2034 — just above CBO's 5.2 million baseline — most of them through paperwork failure, not failure to work.",
+      "On December 31, 2026, the federal work requirement under OBBBA Section 71119 takes effect. This bottom-up model projects roughly 5.5 million will lose coverage by 2034 — just above CBO's 5.2 million baseline — most of them through paperwork failure, not failure to work.",
     center: [-97.5, 39.0],
     zoom: 4,
     mode: "subject_count",
@@ -230,7 +230,7 @@ const TOUR_STEPS: TourStep[] = [
   {
     title: "A single county",
     body:
-      "Wayne County, Michigan — Detroit and surrounding — has roughly 107,000 expansion enrollees subject to the new rule. One county. The state's Medicaid agency has seven months to find and contact every one of them.",
+      "Wayne County, Michigan — Detroit and surrounding — has roughly 107,000 expansion enrollees subject to the new rule. One county. The state's Medicaid agency has until the requirement starts to find and contact every one of them.",
     center: [-83.2, 42.35],
     zoom: 8,
     mode: "subject_count",

@@ -24,6 +24,7 @@ import MedicaidDivider from "@/components/MedicaidDivider";
 import MedicaidFindYourState from "@/components/MedicaidFindYourState";
 import MedicaidMethodologyPanel from "@/components/MedicaidMethodologyPanel";
 import MedicaidCaveatsPanel from "@/components/MedicaidCaveatsPanel";
+import MedicaidStatusBanner from "@/components/MedicaidStatusBanner";
 import MedicaidCategoryOverlap from "@/components/MedicaidCategoryOverlap";
 import MedicaidContents from "@/components/MedicaidContents";
 import MedicaidExParteCapability from "@/components/MedicaidExParteCapability";
@@ -95,6 +96,7 @@ export const gizmoEmbeds: Record<string, ComponentType> = {
   "medicaid-divider": MedicaidDivider,
   "medicaid-find-your-state": MedicaidFindYourState,
   "medicaid-caveats-panel": MedicaidCaveatsPanel,
+  "medicaid-status-banner": MedicaidStatusBanner,
   "medicaid-methodology-panel": MedicaidMethodologyPanel,
   "compgap-macro": CompGapMacro,
   "compgap-hero": CompGapHero,

@@ -93,7 +93,7 @@ const TILES: Tile[] = [
   { n: 1, title: "Complying / Exempt / At Risk", desc: "Who's already meeting the rule, who's exempt, and who's at risk.", anchor: "pathways-to-compliance", glyph: GlyphRequirements },
   { n: 2, title: "Automatic Verification Pathways", desc: "Prioritizing the most important ways each state can verify clients ex parte, without paperwork.", anchor: "the-automatic-verification-pathways", glyph: GlyphPathways },
   { n: 3, title: "Ex Parte Capability", desc: "How well states are likely to do at automatic verifications, scored on observed auto-renewals and breadth of data sources.", anchor: "state-ex-parte-verification-capability", glyph: GlyphExParte },
-  { n: 4, title: "Coverage Loss", desc: "Where the projected 5.4M losses come from, subgroup by subgroup.", anchor: "where-the-coverage-losses-come-from", glyph: GlyphLoss },
+  { n: 4, title: "Coverage Loss", desc: "Where the projected 5.5M losses come from, subgroup by subgroup.", anchor: "where-the-coverage-losses-come-from", glyph: GlyphLoss },
   { n: 5, title: "Everything on a Map", desc: "Where the disenrollment wave concentrates, down to the 1-mile grid.", anchor: "the-map", img: "/assets/medicaid-national-map.png", note: "a compliance-burden index that flags where the paperwork, not the work, will defeat eligible people: limited English, no broadband, seasonal jobs." },
   { n: 6, title: "Find Your State", desc: "A detailed operational brief for every state and DC.", anchor: "find-your-state", glyph: GlyphBrief },
 ];
@@ -120,7 +120,7 @@ export default function MedicaidContents() {
         What do we have here?
       </div>
       <p className="mb-5 font-serif text-[1.15rem] leading-snug text-charcoal">
-        Six tools for the 41 states who have 7 months before the deadline. Each answers
+        Six tools for the 41 states facing the January 2027 start. Each answers
         a different question. Jump to any one.
       </p>
 

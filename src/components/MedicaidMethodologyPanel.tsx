@@ -54,7 +54,7 @@ const SECTIONS: Section[] = [
     summary:
       "Shape × level small-area estimation, the same statistical pattern Census Bureau's SAIPE and SAHIE programs use. ACS 5-Year 2024 supplies the within-state geographic distribution; CMS T-MSIS supplies the state-level count, calibrated to projected January 2027 expansion enrollment. Categorical exemptions are deducted using authoritative per-state data per subgroup, not uniform national priors.",
     body:
-      "Our national subject count (~18.5 million) matches CBO. Our national bottom-up projected coverage loss (~5.42 million) lands just above CBO's 5.2 million baseline and inside Urban Institute's combined-policy range (4.9M to 10.1M). Where our state-level estimates diverge from KFF or Urban by more than 15%, we document why and how.",
+      "Our national subject count (~18.5 million) matches CBO. Our national bottom-up projected coverage loss (~5.46 million) lands just above CBO's 5.2 million baseline and inside Urban Institute's combined-policy range (4.9M to 10.1M). Where our state-level estimates diverge from KFF or Urban by more than 15%, we document why and how.",
     sources: [
       { label: "CBO 2025 OBBBA scoring (national control totals)", href: "https://www.cbo.gov/publication/61837" },
       { label: "Urban Institute HIPSM, Projected Reductions in Medicaid Expansion Enrollment Under OBBBA's Work Requirements and Six-Month Redeterminations (Mar 2026): 3-7M work-req-only, 4.9-10.1M combined", href: "https://www.urban.org/research/publication/projected-reductions-medicaid-expansion-enrollment-under-obbbas-work" },
@@ -67,7 +67,7 @@ const SECTIONS: Section[] = [
     ],
     parameters: [
       { label: "National subject pool (target)", value: "18,500,000 (CBO by 2027)" },
-      { label: "National coverage loss (CBO benchmark)", value: "5,200,000 (CBO 2034); our bottom-up ≈ 5,424,480" },
+      { label: "National coverage loss (CBO benchmark)", value: "5,200,000 (CBO 2034); our bottom-up ≈ 5,461,400" },
       { label: "Urban HIPSM 2028 national range", value: "4,900,000 – 10,100,000 (high–low mitigation)" },
       { label: "State-level tolerance vs KFF/Urban", value: "15% per state before we document divergence" },
       { label: "Loss-breakdown split", value: "~38% work-doc / ~51% exemption-doc / ~10% genuinely non-compliant (emerges from the bottom-up math, no rake)" },
@@ -231,7 +231,7 @@ const SECTIONS: Section[] = [
     ],
     caveats: [
       "Subgroups can overlap (a person can be both medically frail and a caregiver). We render each separately; the multi-category overlap visualization above the Sankey shows the per-record PUMS joint distribution across four headline categories. The Sankey names failure modes, not microdata-grade headcounts.",
-      "Per-state failure-rate parameters reflect KFF's April 2026 stated implementation intent, not yet-observable operational performance. The gap between 'state plans to use UI wage data' and 'UI wage data flows into the eligibility decision by the December 2026 deadline' is large.",
+      "Per-state failure-rate parameters reflect KFF's April 2026 stated implementation intent, not yet-observable operational performance. CMS's rule now requires every state to attempt a 12-month claims and encounter look-back for medical frailty, which makes the claims-match flag partly moot; how much that look-back clears depends on which frailty definition survives litigation. The gap between 'state plans to use UI wage data' and 'UI wage data flows into the eligibility decision by the December 2026 deadline' is large.",
     ],
     methodologyAnchor: "#exempt-but-cant-prove-it-failures-nine-subgroups",
   },
@@ -295,7 +295,7 @@ const SECTIONS: Section[] = [
     id: "data-sources",
     title: "Data sources and refresh schedule",
     summary:
-      "Every input source, vintage, and refresh trigger. We refresh within 30 days of each new ACS 5-Year release and each KFF state-adoption survey update; the June 1, 2026 interim final rule (CMS-2454-IFC) we will fold in over the coming weeks, as we have time to interpret and model it. After January 1, 2027, a tenth render mode will track actual disenrollment data as states report it.",
+      "Every input source, vintage, and refresh trigger. We refresh within 30 days of each new ACS 5-Year release and each KFF state-adoption survey update; the June 1, 2026 interim final rule (CMS-2454-IFC) is reflected as of December 2026, except its medical-frailty test, which a court vacated in October; we are holding the frailty estimates steady until the appeal window closes at the end of December 2026. Ex parte renewal data run through June 2026. After January 1, 2027, a tenth render mode will track actual disenrollment data as states report it.",
     sources: [
       { label: "ACS 5-Year 2024 tables (Census Bureau, Dec 2025 release)", href: "https://www.census.gov/programs-surveys/acs" },
       { label: "ACS PUMS 5-Year 2020-2024 (Census Bureau)", href: "https://www.census.gov/programs-surveys/acs/microdata.html" },
@@ -316,7 +316,7 @@ const SECTIONS: Section[] = [
       { label: "Per-state ACS PUMS cache", value: "output/pums_state_cache/<abbr>_classified.parquet (schema versioned)" },
       { label: "Per-state exemption rates", value: "output/state_exemption_rates.parquet (stage 04e)" },
       { label: "Loss-breakdown JSON consumed by sankey", value: "public/data/medicaid-loss-breakdown.json (stage 07b)" },
-      { label: "Refresh commitment", value: "Within 30 days of ACS or KFF updates; IFR folded in over the coming weeks as modeled" },
+      { label: "Refresh commitment", value: "Within 30 days of ACS or KFF updates; frailty estimates revisited after the Massachusetts v. Oz appeal window (end of Dec 2026)" },
     ],
     caveats: [
       "ACS undercounts Medicaid by 15-25%. We never trust ACS levels.",

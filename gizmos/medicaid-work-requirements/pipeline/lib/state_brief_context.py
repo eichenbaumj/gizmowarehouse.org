@@ -355,10 +355,19 @@ def _checklist(state: dict, concentration: dict, lb: dict | None = None) -> list
         "single most important data source — it auto-verifies the ~45% of subject enrollees who are working but "
         "would otherwise have to upload paystubs every month."
     )
+    # 2026-12: frailty share computed per state (was a fixed national "~19%"),
+    # and worded to hold under either frailty definition while Massachusetts
+    # v. Oz may be appealed (the narrower test can require a provider statement).
+    _frail = next((x for x in ex_subs if "Medically frail" in x["label"]), None)
+    _tot = (lb or {}).get("total_loss") or 0
+    _frail_txt = (
+        f"Frailty is ~{_frail['count'] / _tot:.0%} of projected losses"
+        if _frail and _tot else "Frailty losses are"
+    )
     items.append(
-        "Coordinate with managed-care plans to flag medically-frail enrollees up-front. "
-        "Adding the disability-determination flag at the eligibility layer (not at verification) "
-        "removes the ~19% of the loss-by-2034 picture that's medically frail without a recent provider letter."
+        "Run the required 12-month claims look-back for frailty before asking for documents, and have "
+        f"managed-care plans flag frail enrollees early. {_frail_txt}, mostly people with no recent "
+        "qualifying claim or, under the narrower test, no provider's statement."
     )
     if top_ex is not None:
         _label = top_ex["label"]

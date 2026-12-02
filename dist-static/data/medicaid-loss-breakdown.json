@@ -1,10 +1,10 @@
 {
-  "version": "v8.0-2026-05-30",
+  "version": "v8.1-2026-12-02",
   "vintage": {
     "acs_pums": "5-Year 2020-2024 (full-PUMS mode; cache schema v6 \u2014 Section 1931 + non-citizen subject-pool refinement, AI/AN + combination-of-activities counts)",
     "kff_survey": "May 2026 implementation survey",
     "cbo": "June 2025 OBBBA scoring",
-    "ex_parte_scoring": "v8 observed-rate-led (observed ex parte 50% + data sources 35% + historical 15%); core capability shown as context only. Observed rate = CMS eligibility-processing data 2023-03 to 2026-02. Source weights within data-sources score 50/30/20",
+    "ex_parte_scoring": "v8 observed-rate-led (observed ex parte 50% + data sources 35% + historical 15%); core capability shown as context only. Observed rate = CMS eligibility-processing data 2023-03 to 2026-06 (September 2026 release). Source weights within data-sources score 50/30/20",
     "subject_pool_refinement": "v8 (Esty review 2): Section 1931 parents (below state 1931 % FPL limit) removed as non-expansion/not-subject; recent non-citizens (CIT=5 within 5-year bar) removed; both fix composition while the national level stays raked to CBO 18.5M",
     "exemption_subgroup_params": "v7: medical frailty prior 0.25\u21920.28; students moved to compliant bucket; v8: AI/AN split into its own PUMS-derived (RACAIAN) line out of the other-categorical bundle",
     "compounding": "v7: CYCLE_COMPOUNDING_FACTOR=1.15 applied to documentation-failure buckets to scale single-cycle bottom-up to cumulative 2034 figure (14 six-month renewal cycles)",
@@ -100,7 +100,7 @@
         "medically_frail_no_match": {
           "label": "Medically frail without auto-match",
           "count": 1045226,
-          "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+          "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
         },
         "caregivers_no_match": {
           "label": "Parent caregivers of children \u226413 without auto-match",
@@ -149,11 +149,11 @@
     "06": {
       "abbr": "CA",
       "name": "California",
-      "ex_parte_score": 74,
+      "ex_parte_score": 73,
       "ex_parte_band": "low",
       "scores": {
-        "composite": 74,
-        "observed_ex_parte": 76,
+        "composite": 73,
+        "observed_ex_parte": 75,
         "core_capability": 100,
         "data_sources": 80,
         "historical_churn": 50
@@ -234,7 +234,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 183651,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -282,11 +282,11 @@
     "36": {
       "abbr": "NY",
       "name": "New York",
-      "ex_parte_score": 62,
+      "ex_parte_score": 61,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 62,
-        "observed_ex_parte": 55,
+        "composite": 61,
+        "observed_ex_parte": 54,
         "core_capability": 100,
         "data_sources": 76,
         "historical_churn": 50
@@ -367,7 +367,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 77958,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -419,7 +419,7 @@
       "ex_parte_band": "high",
       "scores": {
         "composite": 41,
-        "observed_ex_parte": 16,
+        "observed_ex_parte": 17,
         "core_capability": 81,
         "data_sources": 72,
         "historical_churn": 50
@@ -500,7 +500,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 42645,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -633,7 +633,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 34076,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -685,7 +685,7 @@
       "ex_parte_band": "mid",
       "scores": {
         "composite": 69,
-        "observed_ex_parte": 78,
+        "observed_ex_parte": 77,
         "core_capability": 47,
         "data_sources": 65,
         "historical_churn": 50
@@ -766,7 +766,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 36284,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -814,11 +814,11 @@
     "26": {
       "abbr": "MI",
       "name": "Michigan",
-      "ex_parte_score": 65,
+      "ex_parte_score": 66,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 65,
-        "observed_ex_parte": 67,
+        "composite": 66,
+        "observed_ex_parte": 68,
         "core_capability": 79,
         "data_sources": 69,
         "historical_churn": 50
@@ -899,7 +899,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 41477,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -947,11 +947,11 @@
     "39": {
       "abbr": "OH",
       "name": "Ohio",
-      "ex_parte_score": 73,
+      "ex_parte_score": 72,
       "ex_parte_band": "low",
       "scores": {
-        "composite": 73,
-        "observed_ex_parte": 80,
+        "composite": 72,
+        "observed_ex_parte": 79,
         "core_capability": 78,
         "data_sources": 72,
         "historical_churn": 50
@@ -1032,7 +1032,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 45071,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1165,7 +1165,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 43237,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1298,7 +1298,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 42196,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1431,7 +1431,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 34449,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1564,7 +1564,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 30830,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1612,11 +1612,11 @@
     "34": {
       "abbr": "NJ",
       "name": "New Jersey",
-      "ex_parte_score": 60,
+      "ex_parte_score": 61,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 54,
+        "composite": 61,
+        "observed_ex_parte": 56,
         "core_capability": 64,
         "data_sources": 72,
         "historical_churn": 50
@@ -1697,7 +1697,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 25726,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1749,7 +1749,7 @@
       "ex_parte_band": "mid",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 74,
+        "observed_ex_parte": 73,
         "core_capability": 14,
         "data_sources": 50,
         "historical_churn": 50
@@ -1830,7 +1830,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 48382,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -1963,7 +1963,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 21249,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2096,7 +2096,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 28358,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2155,7 +2155,7 @@
       "ex_parte_band": "mid",
       "scores": {
         "composite": 66,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 100,
         "data_sources": 76,
         "historical_churn": 50
@@ -2236,7 +2236,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 15546,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2369,7 +2369,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 42714,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2421,7 +2421,7 @@
       "ex_parte_band": "low",
       "scores": {
         "composite": 72,
-        "observed_ex_parte": 72,
+        "observed_ex_parte": 73,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
@@ -2502,7 +2502,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 20637,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2635,7 +2635,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 15902,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2768,7 +2768,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 16236,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2816,11 +2816,11 @@
     "32": {
       "abbr": "NV",
       "name": "Nevada",
-      "ex_parte_score": 72,
+      "ex_parte_score": 73,
       "ex_parte_band": "low",
       "scores": {
-        "composite": 72,
-        "observed_ex_parte": 84,
+        "composite": 73,
+        "observed_ex_parte": 85,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -2901,7 +2901,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 12550,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -2953,7 +2953,7 @@
       "ex_parte_band": "mid",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -3034,7 +3034,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 12250,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3082,11 +3082,11 @@
     "40": {
       "abbr": "OK",
       "name": "Oklahoma",
-      "ex_parte_score": 50,
+      "ex_parte_score": 51,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 51,
+        "composite": 51,
+        "observed_ex_parte": 52,
         "core_capability": 18,
         "data_sources": 50,
         "historical_churn": 50
@@ -3167,7 +3167,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 23470,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3215,11 +3215,11 @@
     "05": {
       "abbr": "AR",
       "name": "Arkansas",
-      "ex_parte_score": 69,
-      "ex_parte_band": "mid",
+      "ex_parte_score": 70,
+      "ex_parte_band": "low",
       "scores": {
-        "composite": 69,
-        "observed_ex_parte": 79,
+        "composite": 70,
+        "observed_ex_parte": 80,
         "core_capability": 14,
         "data_sources": 55,
         "historical_churn": 70
@@ -3238,7 +3238,7 @@
         "other_data": 5
       },
       "bands": {
-        "composite": "mid",
+        "composite": "low",
         "observed_ex_parte": "low",
         "core_capability": "high",
         "data_sources": "mid",
@@ -3300,7 +3300,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 23856,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3359,7 +3359,7 @@
       "ex_parte_band": "low",
       "scores": {
         "composite": 74,
-        "observed_ex_parte": 76,
+        "observed_ex_parte": 77,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
@@ -3440,7 +3440,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 12769,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3488,11 +3488,11 @@
     "19": {
       "abbr": "IA",
       "name": "Iowa",
-      "ex_parte_score": 56,
+      "ex_parte_score": 57,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 56,
-        "observed_ex_parte": 59,
+        "composite": 57,
+        "observed_ex_parte": 60,
         "core_capability": 43,
         "data_sources": 55,
         "historical_churn": 50
@@ -3573,7 +3573,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 15823,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3621,11 +3621,11 @@
     "54": {
       "abbr": "WV",
       "name": "West Virginia",
-      "ex_parte_score": 60,
+      "ex_parte_score": 61,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 59,
+        "composite": 61,
+        "observed_ex_parte": 61,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -3706,7 +3706,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 10676,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3839,7 +3839,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 5457,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -3961,7 +3961,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 10662,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4098,7 +4098,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 5933,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4146,11 +4146,11 @@
     "23": {
       "abbr": "ME",
       "name": "Maine",
-      "ex_parte_score": 63,
+      "ex_parte_score": 64,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 63,
-        "observed_ex_parte": 63,
+        "composite": 64,
+        "observed_ex_parte": 65,
         "core_capability": 62,
         "data_sources": 68,
         "historical_churn": 50
@@ -4231,7 +4231,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 8365,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4364,7 +4364,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 7703,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4416,7 +4416,7 @@
       "ex_parte_band": "mid",
       "scores": {
         "composite": 58,
-        "observed_ex_parte": 56,
+        "observed_ex_parte": 55,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -4497,7 +4497,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 5844,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4549,7 +4549,7 @@
       "ex_parte_band": "low",
       "scores": {
         "composite": 77,
-        "observed_ex_parte": 92,
+        "observed_ex_parte": 91,
         "core_capability": 66,
         "data_sources": 68,
         "historical_churn": 50
@@ -4630,7 +4630,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 5629,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4678,11 +4678,11 @@
     "30": {
       "abbr": "MT",
       "name": "Montana",
-      "ex_parte_score": 54,
+      "ex_parte_score": 55,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 54,
-        "observed_ex_parte": 55,
+        "composite": 55,
+        "observed_ex_parte": 56,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
@@ -4763,7 +4763,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 7348,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -4811,11 +4811,11 @@
     "31": {
       "abbr": "NE",
       "name": "Nebraska",
-      "ex_parte_score": 62,
+      "ex_parte_score": 63,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 62,
-        "observed_ex_parte": 63,
+        "composite": 63,
+        "observed_ex_parte": 65,
         "core_capability": 32,
         "data_sources": 65,
         "historical_churn": 50
@@ -4896,7 +4896,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 4606,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5029,7 +5029,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 4018,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5077,11 +5077,11 @@
     "02": {
       "abbr": "AK",
       "name": "Alaska",
-      "ex_parte_score": 57,
+      "ex_parte_score": 56,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 57,
-        "observed_ex_parte": 60,
+        "composite": 56,
+        "observed_ex_parte": 59,
         "core_capability": 18,
         "data_sources": 55,
         "historical_churn": 50
@@ -5162,7 +5162,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 6096,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5295,7 +5295,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 3650,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5343,11 +5343,11 @@
     "33": {
       "abbr": "NH",
       "name": "New Hampshire",
-      "ex_parte_score": 71,
+      "ex_parte_score": 70,
       "ex_parte_band": "low",
       "scores": {
-        "composite": 71,
-        "observed_ex_parte": 76,
+        "composite": 70,
+        "observed_ex_parte": 73,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 70
@@ -5428,7 +5428,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 5071,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5483,11 +5483,11 @@
     "46": {
       "abbr": "SD",
       "name": "South Dakota",
-      "ex_parte_score": 50,
+      "ex_parte_score": 53,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
+        "composite": 53,
+        "observed_ex_parte": 52,
         "core_capability": 62,
         "data_sources": 55,
         "historical_churn": 50
@@ -5568,7 +5568,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 4122,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5616,11 +5616,11 @@
     "38": {
       "abbr": "ND",
       "name": "North Dakota",
-      "ex_parte_score": 50,
+      "ex_parte_score": 51,
       "ex_parte_band": "mid",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
+        "composite": 51,
+        "observed_ex_parte": 48,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
@@ -5701,7 +5701,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 2706,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5823,7 +5823,7 @@
           "medically_frail_no_match": {
             "label": "Medically frail without auto-match",
             "count": 0,
-            "narrative": "Medical frailty is the OBBBA exemption with the highest documentation friction. Even in states with Medicaid claims data flowing into the eligibility system, the exemption requires evidence of meeting CMS criteria for 'complex medical or behavioral-health condition' \u2014 a narrower standard than 'has a disability.' That typically requires a recurring provider letter: a clinic appointment (often weeks out), provider workload, and the patient remembering to bring the form back. Behavioral-health MCO data covers the SMI/SUD subset but not somatic chronic conditions. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states because the recurring nature of provider letters resists automation."
+            "narrative": "Medical frailty is the largest exemption and, in this model, the one with the most documentation friction. CMS's June 2026 rule requires states to try to verify it from the past 12 months of Medicaid claims and encounter data before asking the enrollee, so frail enrollees with a qualifying diagnosis or service on file should clear automatically. Everyone else documents it, and how much documentation a state demands depends on which legal definition holds. A court struck the rule's narrower test (a condition that significantly impairs the ability to comply) in October 2026; CMS is expected to appeal, and some states are keeping the narrower test for now. Under that test a diagnosis code alone may not be enough, and the enrollee may need a provider's statement. Sommers 2019 measured ~45% loss among disability-eligible Arkansas enrollees in a state with zero auto-match; we hold close to that for high-churn states and floor at 15% even for high-integration states."
           },
           "caregivers_no_match": {
             "label": "Parent caregivers of children \u226413 without auto-match",
@@ -5894,7 +5894,7 @@
         "data_sources": 69,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.9947,
+      "observed_ex_parte_rate": 0.9945,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -5947,7 +5947,7 @@
         "data_sources": 80,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.9114,
+      "observed_ex_parte_rate": 0.912,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -5995,12 +5995,12 @@
       "band": "low",
       "scores": {
         "composite": 77,
-        "observed_ex_parte": 92,
+        "observed_ex_parte": 91,
         "core_capability": 66,
         "data_sources": 68,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.9164,
+      "observed_ex_parte_rate": 0.9149,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -6053,7 +6053,7 @@
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8699,
+      "observed_ex_parte_rate": 0.8718,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -6106,7 +6106,7 @@
         "data_sources": 68,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8839,
+      "observed_ex_parte_rate": 0.882,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -6159,7 +6159,7 @@
         "data_sources": 68,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8762,
+      "observed_ex_parte_rate": 0.8807,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -6212,7 +6212,7 @@
         "data_sources": 68,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8792,
+      "observed_ex_parte_rate": 0.8816,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -6260,59 +6260,6 @@
       }
     },
     {
-      "fips": "06",
-      "abbr": "CA",
-      "name": "California",
-      "score": 74,
-      "band": "low",
-      "scores": {
-        "composite": 74,
-        "observed_ex_parte": 76,
-        "core_capability": 100,
-        "data_sources": 80,
-        "historical_churn": 50
-      },
-      "observed_ex_parte_rate": 0.7566,
-      "core_components": {
-        "system_integration": 25,
-        "account_matching": 20,
-        "deduplication": 15,
-        "operational_sla": 15,
-        "self_attestation_policy": 15,
-        "identity_proofing": 10
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 30,
-        "other_data": 20
-      },
-      "bands": {
-        "composite": "low",
-        "observed_ex_parte": "low",
-        "core_capability": "low",
-        "data_sources": "low",
-        "historical_churn": "mid"
-      },
-      "system_vendor": "CalSAWS",
-      "notes": "CalSAWS is the most mature integrated eligibility system in the country; full UI/SNAP/TANF wage match operational since 2023. Survey: all 8 data sources will be used. Integration with corrections via CalDataHub.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": true,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": true,
-        "child_welfare_records_match": true,
-        "vital_records_match": true,
-        "workforce_dev_records_match": true,
-        "self_attestation_accepted": true
-      }
-    },
-    {
       "fips": "27",
       "abbr": "MN",
       "name": "Minnesota",
@@ -6320,12 +6267,12 @@
       "band": "low",
       "scores": {
         "composite": 74,
-        "observed_ex_parte": 76,
+        "observed_ex_parte": 77,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7594,
+      "observed_ex_parte_rate": 0.7697,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6378,7 +6325,7 @@
         "data_sources": 76,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7875,
+      "observed_ex_parte_rate": 0.7943,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6431,7 +6378,7 @@
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8178,
+      "observed_ex_parte_rate": 0.8167,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6472,31 +6419,31 @@
       }
     },
     {
-      "fips": "39",
-      "abbr": "OH",
-      "name": "Ohio",
+      "fips": "06",
+      "abbr": "CA",
+      "name": "California",
       "score": 73,
       "band": "low",
       "scores": {
         "composite": 73,
-        "observed_ex_parte": 80,
-        "core_capability": 78,
-        "data_sources": 72,
+        "observed_ex_parte": 75,
+        "core_capability": 100,
+        "data_sources": 80,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8011,
+      "observed_ex_parte_rate": 0.7461,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
         "deduplication": 15,
-        "operational_sla": 8,
-        "self_attestation_policy": 0,
+        "operational_sla": 15,
+        "self_attestation_policy": 15,
         "identity_proofing": 10
       },
       "source_components": {
         "wage_data": 30,
         "frailty_data": 30,
-        "other_data": 12
+        "other_data": 20
       },
       "bands": {
         "composite": "low",
@@ -6505,8 +6452,8 @@
         "data_sources": "low",
         "historical_churn": "mid"
       },
-      "system_vendor": "OBIE / Ohio Benefits",
-      "notes": "OBIE has UI/SNAP integration; BH via ODMH partial; recent corrections data-share.",
+      "system_vendor": "CalSAWS",
+      "notes": "CalSAWS is the most mature integrated eligibility system in the country; full UI/SNAP/TANF wage match operational since 2023. Survey: all 8 data sources will be used. Integration with corrections via CalDataHub.",
       "expansion": true,
       "subject_via_waiver": false,
       "waiver_listed": false,
@@ -6519,9 +6466,62 @@
         "snap_tanf_compliance_match": true,
         "corrections_records_match": true,
         "child_welfare_records_match": true,
+        "vital_records_match": true,
+        "workforce_dev_records_match": true,
+        "self_attestation_accepted": true
+      }
+    },
+    {
+      "fips": "32",
+      "abbr": "NV",
+      "name": "Nevada",
+      "score": 73,
+      "band": "low",
+      "scores": {
+        "composite": 73,
+        "observed_ex_parte": 85,
+        "core_capability": 62,
+        "data_sources": 65,
+        "historical_churn": 50
+      },
+      "observed_ex_parte_rate": 0.8521,
+      "core_components": {
+        "system_integration": 15,
+        "account_matching": 12,
+        "deduplication": 10,
+        "operational_sla": 4,
+        "self_attestation_policy": 15,
+        "identity_proofing": 6
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 30,
+        "other_data": 5
+      },
+      "bands": {
+        "composite": "low",
+        "observed_ex_parte": "low",
+        "core_capability": "mid",
+        "data_sources": "mid",
+        "historical_churn": "mid"
+      },
+      "system_vendor": "ACCESS Nevada",
+      "notes": "Nevada ACCESS has UI and SNAP integration; BH partial.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": true,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": false,
+        "child_welfare_records_match": false,
         "vital_records_match": false,
         "workforce_dev_records_match": false,
-        "self_attestation_accepted": false
+        "self_attestation_accepted": true
       }
     },
     {
@@ -6537,7 +6537,7 @@
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.791,
+      "observed_ex_parte_rate": 0.7922,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6585,12 +6585,12 @@
       "band": "low",
       "scores": {
         "composite": 72,
-        "observed_ex_parte": 72,
+        "observed_ex_parte": 73,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7215,
+      "observed_ex_parte_rate": 0.7318,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6631,41 +6631,41 @@
       }
     },
     {
-      "fips": "32",
-      "abbr": "NV",
-      "name": "Nevada",
+      "fips": "39",
+      "abbr": "OH",
+      "name": "Ohio",
       "score": 72,
       "band": "low",
       "scores": {
         "composite": 72,
-        "observed_ex_parte": 84,
-        "core_capability": 62,
-        "data_sources": 65,
+        "observed_ex_parte": 79,
+        "core_capability": 78,
+        "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8398,
+      "observed_ex_parte_rate": 0.7949,
       "core_components": {
-        "system_integration": 15,
-        "account_matching": 12,
-        "deduplication": 10,
-        "operational_sla": 4,
-        "self_attestation_policy": 15,
-        "identity_proofing": 6
+        "system_integration": 25,
+        "account_matching": 20,
+        "deduplication": 15,
+        "operational_sla": 8,
+        "self_attestation_policy": 0,
+        "identity_proofing": 10
       },
       "source_components": {
         "wage_data": 30,
         "frailty_data": 30,
-        "other_data": 5
+        "other_data": 12
       },
       "bands": {
         "composite": "low",
         "observed_ex_parte": "low",
-        "core_capability": "mid",
-        "data_sources": "mid",
+        "core_capability": "low",
+        "data_sources": "low",
         "historical_churn": "mid"
       },
-      "system_vendor": "ACCESS Nevada",
-      "notes": "Nevada ACCESS has UI and SNAP integration; BH partial.",
+      "system_vendor": "OBIE / Ohio Benefits",
+      "notes": "OBIE has UI/SNAP integration; BH via ODMH partial; recent corrections data-share.",
       "expansion": true,
       "subject_via_waiver": false,
       "waiver_listed": false,
@@ -6676,11 +6676,11 @@
         "behavioral_health_mco_match": true,
         "ui_wage_match": true,
         "snap_tanf_compliance_match": true,
-        "corrections_records_match": false,
-        "child_welfare_records_match": false,
+        "corrections_records_match": true,
+        "child_welfare_records_match": true,
         "vital_records_match": false,
         "workforce_dev_records_match": false,
-        "self_attestation_accepted": true
+        "self_attestation_accepted": false
       }
     },
     {
@@ -6696,7 +6696,7 @@
         "data_sources": 76,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7299,
+      "observed_ex_parte_rate": 0.7294,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -6737,19 +6737,79 @@
       }
     },
     {
+      "fips": "05",
+      "abbr": "AR",
+      "name": "Arkansas",
+      "score": 70,
+      "band": "low",
+      "scores": {
+        "composite": 70,
+        "observed_ex_parte": 80,
+        "core_capability": 14,
+        "data_sources": 55,
+        "historical_churn": 70
+      },
+      "observed_ex_parte_rate": 0.8021,
+      "core_components": {
+        "system_integration": 5,
+        "account_matching": 4,
+        "deduplication": 3,
+        "operational_sla": 0,
+        "self_attestation_policy": 0,
+        "identity_proofing": 2
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 20,
+        "other_data": 5
+      },
+      "bands": {
+        "composite": "low",
+        "observed_ex_parte": "low",
+        "core_capability": "high",
+        "data_sources": "mid",
+        "historical_churn": "low"
+      },
+      "system_vendor": "ARIES (Northrop Grumman, legacy)",
+      "notes": "ARIES system; Arkansas's 2018 Section 1115 work-requirement experience showed extensive data-match gaps. KFF survey shows minimal expansion of data sources for OBBBA implementation. Early-implementer Jul 2026; high admin-churn precedent.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": false,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": false,
+        "child_welfare_records_match": false,
+        "vital_records_match": false,
+        "workforce_dev_records_match": false,
+        "self_attestation_accepted": false
+      },
+      "historical_experience": {
+        "denial_rate": 0.3,
+        "implementation_window": "2018-06 to 2019-03 (federal court halt)",
+        "people_affected": "~18,164 dropped of ~60,700 subject (ages 30-49, Dec 2018) in 9 months",
+        "primary_source": "Sommers, BD, et al. 2019. \"Medicaid Work Requirements \u2014 Results from the First Year in Arkansas.\" NEJM 381:1073-1082. doi:10.1056/NEJMsr1901772",
+        "context_note": "Arkansas's 2018 Section 1115 demonstration was the only state where work-requirement disenrollments actually happened at scale before federal courts halted further implementation. ~18,164 of the ~60,700 adults subject in a given month (ages 30-49, Dec 2018) lost coverage \u2014 roughly 30% of those subject, about 18% of the ~100,000 targeted (Sommers et al. 2019, NEJM). That ~30% per-cycle procedural-denial rate is a reasonable ceiling-of-what-can-go-wrong reference for OBBBA, given that Arkansas was an early implementer with limited time and integration."
+      }
+    },
+    {
       "fips": "33",
       "abbr": "NH",
       "name": "New Hampshire",
-      "score": 71,
+      "score": 70,
       "band": "low",
       "scores": {
-        "composite": 71,
-        "observed_ex_parte": 76,
+        "composite": 70,
+        "observed_ex_parte": 73,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 70
       },
-      "observed_ex_parte_rate": 0.7553,
+      "observed_ex_parte_rate": 0.7318,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -6797,66 +6857,6 @@
       }
     },
     {
-      "fips": "05",
-      "abbr": "AR",
-      "name": "Arkansas",
-      "score": 69,
-      "band": "mid",
-      "scores": {
-        "composite": 69,
-        "observed_ex_parte": 79,
-        "core_capability": 14,
-        "data_sources": 55,
-        "historical_churn": 70
-      },
-      "observed_ex_parte_rate": 0.7946,
-      "core_components": {
-        "system_integration": 5,
-        "account_matching": 4,
-        "deduplication": 3,
-        "operational_sla": 0,
-        "self_attestation_policy": 0,
-        "identity_proofing": 2
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 20,
-        "other_data": 5
-      },
-      "bands": {
-        "composite": "mid",
-        "observed_ex_parte": "low",
-        "core_capability": "high",
-        "data_sources": "mid",
-        "historical_churn": "low"
-      },
-      "system_vendor": "ARIES (Northrop Grumman, legacy)",
-      "notes": "ARIES system; Arkansas's 2018 Section 1115 work-requirement experience showed extensive data-match gaps. KFF survey shows minimal expansion of data sources for OBBBA implementation. Early-implementer Jul 2026; high admin-churn precedent.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": false,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": false,
-        "child_welfare_records_match": false,
-        "vital_records_match": false,
-        "workforce_dev_records_match": false,
-        "self_attestation_accepted": false
-      },
-      "historical_experience": {
-        "denial_rate": 0.3,
-        "implementation_window": "2018-06 to 2019-03 (federal court halt)",
-        "people_affected": "~18,164 dropped of ~60,700 subject (ages 30-49, Dec 2018) in 9 months",
-        "primary_source": "Sommers, BD, et al. 2019. \"Medicaid Work Requirements \u2014 Results from the First Year in Arkansas.\" NEJM 381:1073-1082. doi:10.1056/NEJMsr1901772",
-        "context_note": "Arkansas's 2018 Section 1115 demonstration was the only state where work-requirement disenrollments actually happened at scale before federal courts halted further implementation. ~18,164 of the ~60,700 adults subject in a given month (ages 30-49, Dec 2018) lost coverage \u2014 roughly 30% of those subject, about 18% of the ~100,000 targeted (Sommers et al. 2019, NEJM). That ~30% per-cycle procedural-denial rate is a reasonable ceiling-of-what-can-go-wrong reference for OBBBA, given that Arkansas was an early implementer with limited time and integration."
-      }
-    },
-    {
       "fips": "22",
       "abbr": "LA",
       "name": "Louisiana",
@@ -6864,12 +6864,12 @@
       "band": "mid",
       "scores": {
         "composite": 69,
-        "observed_ex_parte": 78,
+        "observed_ex_parte": 77,
         "core_capability": 47,
         "data_sources": 65,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7825,
+      "observed_ex_parte_rate": 0.7693,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -6922,7 +6922,7 @@
         "data_sources": 60,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.7868,
+      "observed_ex_parte_rate": 0.7891,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -6975,7 +6975,7 @@
         "data_sources": 50,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.8439,
+      "observed_ex_parte_rate": 0.8407,
       "core_components": {
         "system_integration": 5,
         "account_matching": 4,
@@ -7023,12 +7023,12 @@
       "band": "mid",
       "scores": {
         "composite": 66,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 100,
         "data_sources": 76,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.628,
+      "observed_ex_parte_rate": 0.6394,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -7072,16 +7072,16 @@
       "fips": "26",
       "abbr": "MI",
       "name": "Michigan",
-      "score": 65,
+      "score": 66,
       "band": "mid",
       "scores": {
-        "composite": 65,
-        "observed_ex_parte": 67,
+        "composite": 66,
+        "observed_ex_parte": 68,
         "core_capability": 79,
         "data_sources": 69,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.6733,
+      "observed_ex_parte_rate": 0.6761,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -7125,16 +7125,16 @@
       "fips": "23",
       "abbr": "ME",
       "name": "Maine",
-      "score": 63,
+      "score": 64,
       "band": "mid",
       "scores": {
-        "composite": 63,
-        "observed_ex_parte": 63,
+        "composite": 64,
+        "observed_ex_parte": 65,
         "core_capability": 62,
         "data_sources": 68,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.6277,
+      "observed_ex_parte_rate": 0.6466,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7175,6 +7175,59 @@
       }
     },
     {
+      "fips": "31",
+      "abbr": "NE",
+      "name": "Nebraska",
+      "score": 63,
+      "band": "mid",
+      "scores": {
+        "composite": 63,
+        "observed_ex_parte": 65,
+        "core_capability": 32,
+        "data_sources": 65,
+        "historical_churn": 50
+      },
+      "observed_ex_parte_rate": 0.6537,
+      "core_components": {
+        "system_integration": 10,
+        "account_matching": 8,
+        "deduplication": 6,
+        "operational_sla": 4,
+        "self_attestation_policy": 0,
+        "identity_proofing": 4
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 30,
+        "other_data": 5
+      },
+      "bands": {
+        "composite": "mid",
+        "observed_ex_parte": "mid",
+        "core_capability": "high",
+        "data_sources": "mid",
+        "historical_churn": "mid"
+      },
+      "system_vendor": "N-FOCUS",
+      "notes": "N-FOCUS has UI integration; modernization underway. Early implementer May 2026 (live now); empirical churn data should land Q3 2026.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": true,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": false,
+        "child_welfare_records_match": false,
+        "vital_records_match": false,
+        "workforce_dev_records_match": false,
+        "self_attestation_accepted": false
+      }
+    },
+    {
       "fips": "51",
       "abbr": "VA",
       "name": "Virginia",
@@ -7187,7 +7240,7 @@
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.6118,
+      "observed_ex_parte_rate": 0.6059,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -7235,12 +7288,12 @@
       "band": "mid",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 74,
+        "observed_ex_parte": 73,
         "core_capability": 14,
         "data_sources": 50,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.744,
+      "observed_ex_parte_rate": 0.7267,
       "core_components": {
         "system_integration": 5,
         "account_matching": 4,
@@ -7281,59 +7334,6 @@
       }
     },
     {
-      "fips": "31",
-      "abbr": "NE",
-      "name": "Nebraska",
-      "score": 62,
-      "band": "mid",
-      "scores": {
-        "composite": 62,
-        "observed_ex_parte": 63,
-        "core_capability": 32,
-        "data_sources": 65,
-        "historical_churn": 50
-      },
-      "observed_ex_parte_rate": 0.6301,
-      "core_components": {
-        "system_integration": 10,
-        "account_matching": 8,
-        "deduplication": 6,
-        "operational_sla": 4,
-        "self_attestation_policy": 0,
-        "identity_proofing": 4
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 30,
-        "other_data": 5
-      },
-      "bands": {
-        "composite": "mid",
-        "observed_ex_parte": "mid",
-        "core_capability": "high",
-        "data_sources": "mid",
-        "historical_churn": "mid"
-      },
-      "system_vendor": "N-FOCUS",
-      "notes": "N-FOCUS has UI integration; modernization underway. Early implementer May 2026 (live now); empirical churn data should land Q3 2026.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": true,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": false,
-        "child_welfare_records_match": false,
-        "vital_records_match": false,
-        "workforce_dev_records_match": false,
-        "self_attestation_accepted": false
-      }
-    },
-    {
       "fips": "35",
       "abbr": "NM",
       "name": "New Mexico",
@@ -7341,12 +7341,12 @@
       "band": "mid",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.6331,
+      "observed_ex_parte_rate": 0.6423,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7387,72 +7387,19 @@
       }
     },
     {
-      "fips": "36",
-      "abbr": "NY",
-      "name": "New York",
-      "score": 62,
-      "band": "mid",
-      "scores": {
-        "composite": 62,
-        "observed_ex_parte": 55,
-        "core_capability": 100,
-        "data_sources": 76,
-        "historical_churn": 50
-      },
-      "observed_ex_parte_rate": 0.5512,
-      "core_components": {
-        "system_integration": 25,
-        "account_matching": 20,
-        "deduplication": 15,
-        "operational_sla": 15,
-        "self_attestation_policy": 15,
-        "identity_proofing": 10
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 30,
-        "other_data": 16
-      },
-      "bands": {
-        "composite": "mid",
-        "observed_ex_parte": "mid",
-        "core_capability": "low",
-        "data_sources": "low",
-        "historical_churn": "mid"
-      },
-      "system_vendor": "NYSoH / WMS",
-      "notes": "NY State of Health (NYSoH) + WMS-Common Benefit Identification have full data matching across the 8 sources; corrections via DOCCS data-share since 2021.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": true,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": true,
-        "child_welfare_records_match": true,
-        "vital_records_match": true,
-        "workforce_dev_records_match": false,
-        "self_attestation_accepted": true
-      }
-    },
-    {
       "fips": "34",
       "abbr": "NJ",
       "name": "New Jersey",
-      "score": 60,
+      "score": 61,
       "band": "mid",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 54,
+        "composite": 61,
+        "observed_ex_parte": 56,
         "core_capability": 64,
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5401,
+      "observed_ex_parte_rate": 0.561,
       "core_components": {
         "system_integration": 20,
         "account_matching": 16,
@@ -7493,19 +7440,72 @@
       }
     },
     {
+      "fips": "36",
+      "abbr": "NY",
+      "name": "New York",
+      "score": 61,
+      "band": "mid",
+      "scores": {
+        "composite": 61,
+        "observed_ex_parte": 54,
+        "core_capability": 100,
+        "data_sources": 76,
+        "historical_churn": 50
+      },
+      "observed_ex_parte_rate": 0.5359,
+      "core_components": {
+        "system_integration": 25,
+        "account_matching": 20,
+        "deduplication": 15,
+        "operational_sla": 15,
+        "self_attestation_policy": 15,
+        "identity_proofing": 10
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 30,
+        "other_data": 16
+      },
+      "bands": {
+        "composite": "mid",
+        "observed_ex_parte": "mid",
+        "core_capability": "low",
+        "data_sources": "low",
+        "historical_churn": "mid"
+      },
+      "system_vendor": "NYSoH / WMS",
+      "notes": "NY State of Health (NYSoH) + WMS-Common Benefit Identification have full data matching across the 8 sources; corrections via DOCCS data-share since 2021.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": true,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": true,
+        "child_welfare_records_match": true,
+        "vital_records_match": true,
+        "workforce_dev_records_match": false,
+        "self_attestation_accepted": true
+      }
+    },
+    {
       "fips": "54",
       "abbr": "WV",
       "name": "West Virginia",
-      "score": 60,
+      "score": 61,
       "band": "mid",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 59,
+        "composite": 61,
+        "observed_ex_parte": 61,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5927,
+      "observed_ex_parte_rate": 0.6086,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7558,7 +7558,7 @@
         "data_sources": 55,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.6547,
+      "observed_ex_parte_rate": 0.649,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7606,12 +7606,12 @@
       "band": "mid",
       "scores": {
         "composite": 58,
-        "observed_ex_parte": 56,
+        "observed_ex_parte": 55,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5625,
+      "observed_ex_parte_rate": 0.5496,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7652,59 +7652,6 @@
       }
     },
     {
-      "fips": "02",
-      "abbr": "AK",
-      "name": "Alaska",
-      "score": 57,
-      "band": "mid",
-      "scores": {
-        "composite": 57,
-        "observed_ex_parte": 60,
-        "core_capability": 18,
-        "data_sources": 55,
-        "historical_churn": 50
-      },
-      "observed_ex_parte_rate": 0.5984,
-      "core_components": {
-        "system_integration": 5,
-        "account_matching": 4,
-        "deduplication": 3,
-        "operational_sla": 4,
-        "self_attestation_policy": 0,
-        "identity_proofing": 2
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 20,
-        "other_data": 5
-      },
-      "bands": {
-        "composite": "mid",
-        "observed_ex_parte": "mid",
-        "core_capability": "high",
-        "data_sources": "mid",
-        "historical_churn": "mid"
-      },
-      "system_vendor": "ARIES (planned migration)",
-      "notes": "Survey response: undecided on most data matches. Small population, limited integration history.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": false,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": false,
-        "child_welfare_records_match": false,
-        "vital_records_match": false,
-        "workforce_dev_records_match": false,
-        "self_attestation_accepted": false
-      }
-    },
-    {
       "fips": "10",
       "abbr": "DE",
       "name": "Delaware",
@@ -7717,7 +7664,7 @@
         "data_sources": 65,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5283,
+      "observed_ex_parte_rate": 0.5285,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7761,16 +7708,16 @@
       "fips": "19",
       "abbr": "IA",
       "name": "Iowa",
-      "score": 56,
+      "score": 57,
       "band": "mid",
       "scores": {
-        "composite": 56,
-        "observed_ex_parte": 59,
+        "composite": 57,
+        "observed_ex_parte": 60,
         "core_capability": 43,
         "data_sources": 55,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5913,
+      "observed_ex_parte_rate": 0.5995,
       "core_components": {
         "system_integration": 15,
         "account_matching": 12,
@@ -7811,19 +7758,72 @@
       }
     },
     {
+      "fips": "02",
+      "abbr": "AK",
+      "name": "Alaska",
+      "score": 56,
+      "band": "mid",
+      "scores": {
+        "composite": 56,
+        "observed_ex_parte": 59,
+        "core_capability": 18,
+        "data_sources": 55,
+        "historical_churn": 50
+      },
+      "observed_ex_parte_rate": 0.592,
+      "core_components": {
+        "system_integration": 5,
+        "account_matching": 4,
+        "deduplication": 3,
+        "operational_sla": 4,
+        "self_attestation_policy": 0,
+        "identity_proofing": 2
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 20,
+        "other_data": 5
+      },
+      "bands": {
+        "composite": "mid",
+        "observed_ex_parte": "mid",
+        "core_capability": "high",
+        "data_sources": "mid",
+        "historical_churn": "mid"
+      },
+      "system_vendor": "ARIES (planned migration)",
+      "notes": "Survey response: undecided on most data matches. Small population, limited integration history.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": false,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": false,
+        "child_welfare_records_match": false,
+        "vital_records_match": false,
+        "workforce_dev_records_match": false,
+        "self_attestation_accepted": false
+      }
+    },
+    {
       "fips": "30",
       "abbr": "MT",
       "name": "Montana",
-      "score": 54,
+      "score": 55,
       "band": "mid",
       "scores": {
-        "composite": 54,
-        "observed_ex_parte": 55,
+        "composite": 55,
+        "observed_ex_parte": 56,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.5461,
+      "observed_ex_parte_rate": 0.5581,
       "core_components": {
         "system_integration": 10,
         "account_matching": 8,
@@ -7864,19 +7864,72 @@
       }
     },
     {
+      "fips": "46",
+      "abbr": "SD",
+      "name": "South Dakota",
+      "score": 53,
+      "band": "mid",
+      "scores": {
+        "composite": 53,
+        "observed_ex_parte": 52,
+        "core_capability": 62,
+        "data_sources": 55,
+        "historical_churn": 50
+      },
+      "observed_ex_parte_rate": 0.5168,
+      "core_components": {
+        "system_integration": 15,
+        "account_matching": 12,
+        "deduplication": 10,
+        "operational_sla": 4,
+        "self_attestation_policy": 15,
+        "identity_proofing": 6
+      },
+      "source_components": {
+        "wage_data": 30,
+        "frailty_data": 20,
+        "other_data": 5
+      },
+      "bands": {
+        "composite": "mid",
+        "observed_ex_parte": "mid",
+        "core_capability": "mid",
+        "data_sources": "mid",
+        "historical_churn": "mid"
+      },
+      "system_vendor": "MMIS-SD",
+      "notes": "South Dakota expanded in 2023; data infrastructure still maturing. UI/SNAP integration recent.",
+      "expansion": true,
+      "subject_via_waiver": false,
+      "waiver_listed": false,
+      "loss_quantified": true,
+      "already_work_conditional": false,
+      "flags": {
+        "medicaid_claims_match": true,
+        "behavioral_health_mco_match": false,
+        "ui_wage_match": true,
+        "snap_tanf_compliance_match": true,
+        "corrections_records_match": false,
+        "child_welfare_records_match": false,
+        "vital_records_match": false,
+        "workforce_dev_records_match": false,
+        "self_attestation_accepted": true
+      }
+    },
+    {
       "fips": "38",
       "abbr": "ND",
       "name": "North Dakota",
-      "score": 50,
+      "score": 51,
       "band": "mid",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
+        "composite": 51,
+        "observed_ex_parte": 48,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.4744,
+      "observed_ex_parte_rate": 0.4752,
       "core_components": {
         "system_integration": 10,
         "account_matching": 8,
@@ -7920,16 +7973,16 @@
       "fips": "40",
       "abbr": "OK",
       "name": "Oklahoma",
-      "score": 50,
+      "score": 51,
       "band": "mid",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 51,
+        "composite": 51,
+        "observed_ex_parte": 52,
         "core_capability": 18,
         "data_sources": 50,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.508,
+      "observed_ex_parte_rate": 0.5246,
       "core_components": {
         "system_integration": 5,
         "account_matching": 4,
@@ -7970,59 +8023,6 @@
       }
     },
     {
-      "fips": "46",
-      "abbr": "SD",
-      "name": "South Dakota",
-      "score": 50,
-      "band": "mid",
-      "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
-        "core_capability": 62,
-        "data_sources": 55,
-        "historical_churn": 50
-      },
-      "observed_ex_parte_rate": 0.4693,
-      "core_components": {
-        "system_integration": 15,
-        "account_matching": 12,
-        "deduplication": 10,
-        "operational_sla": 4,
-        "self_attestation_policy": 15,
-        "identity_proofing": 6
-      },
-      "source_components": {
-        "wage_data": 30,
-        "frailty_data": 20,
-        "other_data": 5
-      },
-      "bands": {
-        "composite": "mid",
-        "observed_ex_parte": "mid",
-        "core_capability": "mid",
-        "data_sources": "mid",
-        "historical_churn": "mid"
-      },
-      "system_vendor": "MMIS-SD",
-      "notes": "South Dakota expanded in 2023; data infrastructure still maturing. UI/SNAP integration recent.",
-      "expansion": true,
-      "subject_via_waiver": false,
-      "waiver_listed": false,
-      "loss_quantified": true,
-      "already_work_conditional": false,
-      "flags": {
-        "medicaid_claims_match": true,
-        "behavioral_health_mco_match": false,
-        "ui_wage_match": true,
-        "snap_tanf_compliance_match": true,
-        "corrections_records_match": false,
-        "child_welfare_records_match": false,
-        "vital_records_match": false,
-        "workforce_dev_records_match": false,
-        "self_attestation_accepted": true
-      }
-    },
-    {
       "fips": "42",
       "abbr": "PA",
       "name": "Pennsylvania",
@@ -8030,12 +8030,12 @@
       "band": "high",
       "scores": {
         "composite": 41,
-        "observed_ex_parte": 16,
+        "observed_ex_parte": 17,
         "core_capability": 81,
         "data_sources": 72,
         "historical_churn": 50
       },
-      "observed_ex_parte_rate": 0.16,
+      "observed_ex_parte_rate": 0.1662,
       "core_components": {
         "system_integration": 25,
         "account_matching": 20,
@@ -8088,7 +8088,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.5197,
+      "observed_ex_parte_rate": 0.5061,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8130,7 +8130,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.3592,
+      "observed_ex_parte_rate": 0.3522,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8172,7 +8172,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.7433,
+      "observed_ex_parte_rate": 0.742,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8221,7 +8221,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.5142,
+      "observed_ex_parte_rate": 0.5221,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8263,7 +8263,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.4347,
+      "observed_ex_parte_rate": 0.4385,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8305,7 +8305,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.7594,
+      "observed_ex_parte_rate": 0.7756,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8347,7 +8347,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.7582,
+      "observed_ex_parte_rate": 0.7596,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8389,7 +8389,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.1439,
+      "observed_ex_parte_rate": 0.1437,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8431,7 +8431,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.4402,
+      "observed_ex_parte_rate": 0.4553,
       "core_components": null,
       "source_components": null,
       "bands": {
@@ -8473,7 +8473,7 @@
         "data_sources": null,
         "historical_churn": null
       },
-      "observed_ex_parte_rate": 0.5585,
+      "observed_ex_parte_rate": 0.5653,
       "core_components": null,
       "source_components": null,
       "bands": {

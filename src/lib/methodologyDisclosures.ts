@@ -100,7 +100,7 @@ export const DISCLOSURES: Record<string, Disclosure> = {
       "Each state's bottom-up total apportioned to its counties and cells by subject share",
     ],
     caveats: [
-      "Lands at ~5.42M nationally, just above CBO's 5.2M baseline and inside Urban's 4.9–10.1M combined range. No calibration applied (the total is in range).",
+      "Lands at ~5.46M nationally, just above CBO's 5.2M baseline and inside Urban's 4.9–10.1M combined range. No calibration applied (the total is in range).",
       "Loss is the *operational* number directors should plan around. Not a forecast of need, but of paperwork failure.",
     ],
     fullMethodologyAnchor: "#section-6-loss-exposure",
@@ -187,9 +187,9 @@ export const DISCLOSURES: Record<string, Disclosure> = {
   },
 
   "hero_stat.loss": {
-    title: "Where the 5.4 million number comes from",
+    title: "Where the 5.5 million number comes from",
     chain: [
-      "Our bottom-up model: per-(state, subgroup) subject pool × eligibility rate × failure rate, summed to ~5.42M (shown as 5.4M)",
+      "Our bottom-up model: per-(state, subgroup) subject pool × eligibility rate × failure rate, summed to ~5.46M (shown as 5.5M)",
       "Just above CBO's 5.2M benchmark (coverage loss by 2034 from the work requirement alone)",
       "Inside Urban's combined work-req + six-month-redetermination range of 4.9–10.1M (2028, high vs low mitigation)",
     ],
@@ -202,10 +202,10 @@ export const DISCLOSURES: Record<string, Disclosure> = {
 
   // ---- Loss breakdown sankey ---------------------------------------------
   loss_breakdown: {
-    title: "How we sized each subgroup in the 5.4M loss",
+    title: "How we sized each subgroup in the 5.5M loss",
     chain: [
       "Bottom-up, not raked: for each (state, subgroup), loss = subject_pool × eligibility_rate × failure_rate. Documentation-failure buckets are scaled by a ×1.15 cross-cycle compounding factor (14 six-month renewal cycles by 2034), then summed to a national total.",
-      "The national total lands at ~5.42M, just above CBO's 5.2M baseline, and the compliant / exempt / non-compliant split (~38% / ~51% / ~10%) emerges from the math, not from an editorial target. A uniform calibration multiplier is applied only if the total falls outside [4.5M, 11M] (it doesn't, so none is applied).",
+      "The national total lands at ~5.46M, just above CBO's 5.2M baseline, and the compliant / exempt / non-compliant split (~38% / ~51% / ~10%) emerges from the math, not from an editorial target. A uniform calibration multiplier is applied only if the total falls outside [4.5M, 11M] (it doesn't, so none is applied).",
       "Compliant-doc subgroups: per-state ACS PUMS 5-Year 2020-2024 classification (multi-PT, variable shifts, self-employed, seasonal, cash construction, gig/courier), plus students and volunteering/job-training.",
       "Exemption-doc subgroups: per-state ACS PUMS (medically frail, parent caregivers ≤13, kinship caregivers, caregivers of a disabled adult, pregnancy via FER, and AI/AN via the RACAIAN race recode), SAMHSA NSDUH state SUD prevalence, BJS NPS state releases, and bundled priors for the remaining small categorical exemptions (foster youth, AYA cancer, SNAP/TANF).",
       "Per-(state, subgroup) failure rates attenuate with each ex parte capability flag the state has set; the ex parte composite itself now leads with each state's observed 2023-2026 ex parte renewal rate.",

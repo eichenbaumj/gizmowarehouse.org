@@ -722,9 +722,9 @@ def _process_pums_state(state_fips: str, abbr: str, name: str) -> dict:
     # vision/hearing) as OBBBA "medically frail." §1902(xx)(2)(B) covers blind/
     # disabled/SUD/disabling-mental/serious-or-complex; requiring ≥2 of the four
     # severe functional flags brings PUMS measurement closer to that statutory
-    # threshold. The June 1, 2026 interim final rule (CMS-2454-IFC) ties frailty
-    # to a condition that impairs the ability to meet the requirement; this proxy
-    # is unchanged for now and will be refined as states operationalize the rule.
+    # threshold. The June 1, 2026 interim final rule (CMS-2454-IFC) added a
+    # "significantly impairs the ability to comply" test; Massachusetts v. Oz
+    # (D. Mass., Oct 29, 2026) vacated it, so this statutory proxy stands.
     if "DIS" in df.columns:
         specific_diff_count = sum(
             (df[c] == 1).astype(int) for c in ("DDRS", "DPHY", "DOUT", "DREM") if c in df.columns

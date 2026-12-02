@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "version": "v9.0-2026-06-02",
+    "version": "v9.1-2026-12-01",
     "source": "KFF May 2026 implementation survey (43 states + DC responded) + state eligibility-system vendor public filings + CMS T-MSIS Technical Assessment summary 2025-Q4",
     "purpose": "Per-state composite 'ex parte verification capability' score (0-100). Higher scores indicate the state's eligibility system can verify employment, exemption status, and qualifying activity against existing administrative data without forcing the enrollee to re-prove what the state already knows. Lower scores indicate Arkansas-grade reliance on enrollee self-reporting through a portal.",
-    "scoring_formula": "Observed-rate-led composite. Score A (OBSERVED ex parte, 0-100): the state's actual share of Medicaid renewals completed ex parte, from CMS eligibility-processing data (2023-03 to 2026-02), × 100. This is the dominant factor — a realized measure of auto-renewal capability, not a proxy. Score B (data sources, 0-100): wage 30pts (ui_wage 30; income-verification tools — credit-agency, consent-based — are not scored, see §3.5) + frailty 30pts (medicaid_claims 20 + behavioral_health_mco 10) + other 20pts (snap_tanf 5 + vital_records 4 + workforce_dev 4 + corrections 4 + child_welfare 3) — the work-requirement-specific feeds that income-renewal ex parte didn't test. Score C (historical churn, 0-100): round((1 - prior_section_1115_denial_rate) × 100); neutral 50 prior for states without documented prior work-requirement experience. Composite = round(0.50 × Score A + 0.35 × Score B + 0.15 × Score C). A legacy vendor-tier capability score is retained as context only and does not feed the composite. Bands: composite ≥ 70 'low churn', 45-69 'mid', < 45 'high churn'. See METHODOLOGY.md §3.5.",
+    "scoring_formula": "Observed-rate-led composite. Score A (OBSERVED ex parte, 0-100): the state's actual share of Medicaid renewals completed ex parte, from CMS eligibility-processing data (2023-03 to 2026-06), × 100. This is the dominant factor — a realized measure of auto-renewal capability, not a proxy. Score B (data sources, 0-100): wage 30pts (ui_wage 30; income-verification tools — credit-agency, consent-based — are not scored, see §3.5) + frailty 30pts (medicaid_claims 20 + behavioral_health_mco 10) + other 20pts (snap_tanf 5 + vital_records 4 + workforce_dev 4 + corrections 4 + child_welfare 3) — the work-requirement-specific feeds that income-renewal ex parte didn't test. Score C (historical churn, 0-100): round((1 - prior_section_1115_denial_rate) × 100); neutral 50 prior for states without documented prior work-requirement experience. Composite = round(0.50 × Score A + 0.35 × Score B + 0.15 × Score C). A legacy vendor-tier capability score is retained as context only and does not feed the composite. Bands: composite ≥ 70 'low churn', 45-69 'mid', < 45 'high churn'. See METHODOLOGY.md §3.5.",
     "data_source_flags": {
       "medicaid_claims_match": "State will use Medicaid claims data to auto-identify medically-frail enrollees (KFF May 2026 survey Q14).",
       "behavioral_health_mco_match": "State will use behavioral health MCO enrollment to auto-identify SUD/disabling-mental-disorder exemptions (KFF Q15).",
@@ -18,7 +18,7 @@
     "integration_bonus_basis": "States with documented modern integrated eligibility systems (CalSAWS, IES, IE, HBE) and prior CMS Innovator-pathway grants for data integration get a 20-point bonus reflecting that the 'will use' flags are operationally backed. States with legacy systems (MMIS-only, late-generation Cúram, in-house) where T-MSIS quality scores in 2024 were below the median get 0 bonus.",
     "non_expansion_states": "10 non-expansion states (AL, FL, GA, KS, MS, SC, TN, TX, WI, WY) receive score=null. The OBBBA work requirement does not apply to their working-age Medicaid population through the expansion pathway.",
     "uncertainty": "The observed ex parte rate measures realized income/eligibility auto-renewal during the unwinding — necessary but not sufficient for work-requirement verification, which also needs the hours and exemption feeds captured in Score B. Treat the composite as a relative state-by-state ranking, not a prediction of work-requirement admin-churn rates. Score C is documented for the four states with prior Section 1115 work-requirement experience (AR, NH, GA, KY) and is a neutral 50 prior elsewhere.",
-    "observed_ex_parte_source": "CMS State Medicaid & CHIP Eligibility Processing Data (data.medicaid.gov 5abea2e0), share of completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-02. National ~66.6%."
+    "observed_ex_parte_source": "CMS State Medicaid & CHIP Eligibility Processing Data (data.medicaid.gov 5abea2e0), share of completed renewals conducted ex parte, volume-weighted 2023-03 to 2026-06. National ~66.5% (Sept 2026 CMS release)."
   },
   "states": {
     "01": {
@@ -48,7 +48,7 @@
     },
     "02": {
       "abbr": "AK",
-      "score": 57,
+      "score": 56,
       "notes": "Survey response: undecided on most data matches. Small population, limited integration history.",
       "flags": {
         "medicaid_claims_match": true,
@@ -64,8 +64,8 @@
       "integration_bonus": 5,
       "system_vendor": "ARIES (planned migration)",
       "scores": {
-        "composite": 57,
-        "observed_ex_parte": 60,
+        "composite": 56,
+        "observed_ex_parte": 59,
         "core_capability": 18,
         "data_sources": 55,
         "historical_churn": 50
@@ -91,7 +91,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5984
+      "observed_ex_parte_rate": 0.592
     },
     "04": {
       "abbr": "AZ",
@@ -138,11 +138,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8839
+      "observed_ex_parte_rate": 0.882
     },
     "05": {
       "abbr": "AR",
-      "score": 69,
+      "score": 70,
       "notes": "ARIES system; Arkansas's 2018 Section 1115 work-requirement experience showed extensive data-match gaps. KFF survey shows minimal expansion of data sources for OBBBA implementation. Early-implementer Jul 2026; high admin-churn precedent.",
       "flags": {
         "medicaid_claims_match": true,
@@ -158,8 +158,8 @@
       "integration_bonus": 0,
       "system_vendor": "ARIES (Northrop Grumman, legacy)",
       "scores": {
-        "composite": 69,
-        "observed_ex_parte": 79,
+        "composite": 70,
+        "observed_ex_parte": 80,
         "core_capability": 14,
         "data_sources": 55,
         "historical_churn": 70
@@ -178,13 +178,13 @@
         "other_data": 5
       },
       "bands": {
-        "composite": "mid",
+        "composite": "low",
         "observed_ex_parte": "low",
         "core_capability": "high",
         "data_sources": "mid",
         "historical_churn": "low"
       },
-      "churn_band": "mid",
+      "churn_band": "low",
       "historical_experience": {
         "denial_rate": 0.3,
         "implementation_window": "2018-06 to 2019-03 (federal court halt)",
@@ -192,11 +192,11 @@
         "primary_source": "Sommers, BD, et al. 2019. \"Medicaid Work Requirements — Results from the First Year in Arkansas.\" NEJM 381:1073-1082. doi:10.1056/NEJMsr1901772",
         "context_note": "Arkansas's 2018 Section 1115 demonstration was the only state where work-requirement disenrollments actually happened at scale before federal courts halted further implementation. ~18,164 of the ~60,700 adults subject in a given month (ages 30-49, Dec 2018) lost coverage — roughly 30% of those subject, about 18% of the ~100,000 targeted (Sommers et al. 2019, NEJM). That ~30% per-cycle procedural-denial rate is a reasonable ceiling-of-what-can-go-wrong reference for OBBBA, given that Arkansas was an early implementer with limited time and integration."
       },
-      "observed_ex_parte_rate": 0.7946
+      "observed_ex_parte_rate": 0.8021
     },
     "06": {
       "abbr": "CA",
-      "score": 74,
+      "score": 73,
       "notes": "CalSAWS is the most mature integrated eligibility system in the country; full UI/SNAP/TANF wage match operational since 2023. Survey: all 8 data sources will be used. Integration with corrections via CalDataHub.",
       "flags": {
         "medicaid_claims_match": true,
@@ -212,8 +212,8 @@
       "integration_bonus": 20,
       "system_vendor": "CalSAWS",
       "scores": {
-        "composite": 74,
-        "observed_ex_parte": 76,
+        "composite": 73,
+        "observed_ex_parte": 75,
         "core_capability": 100,
         "data_sources": 80,
         "historical_churn": 50
@@ -239,7 +239,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.7566
+      "observed_ex_parte_rate": 0.7461
     },
     "08": {
       "abbr": "CO",
@@ -260,7 +260,7 @@
       "system_vendor": "CBMS",
       "scores": {
         "composite": 66,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 100,
         "data_sources": 76,
         "historical_churn": 50
@@ -286,7 +286,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.628
+      "observed_ex_parte_rate": 0.6394
     },
     "09": {
       "abbr": "CT",
@@ -333,7 +333,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8762
+      "observed_ex_parte_rate": 0.8807
     },
     "10": {
       "abbr": "DE",
@@ -380,7 +380,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5283
+      "observed_ex_parte_rate": 0.5285
     },
     "11": {
       "abbr": "DC",
@@ -427,7 +427,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8699
+      "observed_ex_parte_rate": 0.8718
     },
     "12": {
       "abbr": "FL",
@@ -531,7 +531,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.7868
+      "observed_ex_parte_rate": 0.7891
     },
     "16": {
       "abbr": "ID",
@@ -578,7 +578,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6547
+      "observed_ex_parte_rate": 0.649
     },
     "17": {
       "abbr": "IL",
@@ -625,7 +625,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.791
+      "observed_ex_parte_rate": 0.7922
     },
     "18": {
       "abbr": "IN",
@@ -646,7 +646,7 @@
       "system_vendor": "ICES (Cúram)",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 74,
+        "observed_ex_parte": 73,
         "core_capability": 14,
         "data_sources": 50,
         "historical_churn": 50
@@ -672,11 +672,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.744
+      "observed_ex_parte_rate": 0.7267
     },
     "19": {
       "abbr": "IA",
-      "score": 56,
+      "score": 57,
       "notes": "ABE has UI and SNAP integration; KFF survey shows IA limiting data-match expansion. Non-adopter of high-unemployment hardship exception; early implementer Dec 2026.",
       "flags": {
         "medicaid_claims_match": true,
@@ -692,8 +692,8 @@
       "integration_bonus": 0,
       "system_vendor": "ABE",
       "scores": {
-        "composite": 56,
-        "observed_ex_parte": 59,
+        "composite": 57,
+        "observed_ex_parte": 60,
         "core_capability": 43,
         "data_sources": 55,
         "historical_churn": 50
@@ -719,7 +719,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5913
+      "observed_ex_parte_rate": 0.5995
     },
     "20": {
       "abbr": "KS",
@@ -798,7 +798,7 @@
         "primary_source": "Stewart v. Azar (D.D.C. 2018) — district court vacated CMS approval before disenrollments began",
         "context_note": "Kentucky's Section 1115 work requirement was approved by CMS in 2018 but vacated by a federal district court before any disenrollments occurred. No operational data exists; we apply the neutral 50 prior."
       },
-      "observed_ex_parte_rate": 0.8792
+      "observed_ex_parte_rate": 0.8816
     },
     "22": {
       "abbr": "LA",
@@ -819,7 +819,7 @@
       "system_vendor": "LaMEDS",
       "scores": {
         "composite": 69,
-        "observed_ex_parte": 78,
+        "observed_ex_parte": 77,
         "core_capability": 47,
         "data_sources": 65,
         "historical_churn": 50
@@ -845,11 +845,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.7825
+      "observed_ex_parte_rate": 0.7693
     },
     "23": {
       "abbr": "ME",
-      "score": 63,
+      "score": 64,
       "notes": "ACES integrated with SNAP/TANF; UI match operational. BH via DHHS internal data.",
       "flags": {
         "medicaid_claims_match": true,
@@ -865,8 +865,8 @@
       "integration_bonus": 5,
       "system_vendor": "ACES",
       "scores": {
-        "composite": 63,
-        "observed_ex_parte": 63,
+        "composite": 64,
+        "observed_ex_parte": 65,
         "core_capability": 62,
         "data_sources": 68,
         "historical_churn": 50
@@ -892,7 +892,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6277
+      "observed_ex_parte_rate": 0.6466
     },
     "24": {
       "abbr": "MD",
@@ -939,7 +939,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.7299
+      "observed_ex_parte_rate": 0.7294
     },
     "25": {
       "abbr": "MA",
@@ -960,7 +960,7 @@
       "system_vendor": "HIX-IES",
       "scores": {
         "composite": 72,
-        "observed_ex_parte": 72,
+        "observed_ex_parte": 73,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
@@ -986,11 +986,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.7215
+      "observed_ex_parte_rate": 0.7318
     },
     "26": {
       "abbr": "MI",
-      "score": 65,
+      "score": 66,
       "notes": "Bridges has UI and SNAP integration; BH via MDHHS internal data; corrections data-share active since 2023.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1006,8 +1006,8 @@
       "integration_bonus": 10,
       "system_vendor": "Bridges / MiBridges",
       "scores": {
-        "composite": 65,
-        "observed_ex_parte": 67,
+        "composite": 66,
+        "observed_ex_parte": 68,
         "core_capability": 79,
         "data_sources": 69,
         "historical_churn": 50
@@ -1033,7 +1033,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6733
+      "observed_ex_parte_rate": 0.6761
     },
     "27": {
       "abbr": "MN",
@@ -1054,7 +1054,7 @@
       "system_vendor": "METS",
       "scores": {
         "composite": 74,
-        "observed_ex_parte": 76,
+        "observed_ex_parte": 77,
         "core_capability": 96,
         "data_sources": 80,
         "historical_churn": 50
@@ -1080,7 +1080,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.7594
+      "observed_ex_parte_rate": 0.7697
     },
     "28": {
       "abbr": "MS",
@@ -1152,11 +1152,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.8439
+      "observed_ex_parte_rate": 0.8407
     },
     "30": {
       "abbr": "MT",
-      "score": 54,
+      "score": 55,
       "notes": "CHIMES has UI integration; smaller-state limited BH/corrections. Early implementer Jul 2026.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1172,8 +1172,8 @@
       "integration_bonus": 5,
       "system_vendor": "CHIMES",
       "scores": {
-        "composite": 54,
-        "observed_ex_parte": 55,
+        "composite": 55,
+        "observed_ex_parte": 56,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
@@ -1199,11 +1199,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5461
+      "observed_ex_parte_rate": 0.5581
     },
     "31": {
       "abbr": "NE",
-      "score": 62,
+      "score": 63,
       "notes": "N-FOCUS has UI integration; modernization underway. Early implementer May 2026 (live now); empirical churn data should land Q3 2026.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1219,8 +1219,8 @@
       "integration_bonus": 5,
       "system_vendor": "N-FOCUS",
       "scores": {
-        "composite": 62,
-        "observed_ex_parte": 63,
+        "composite": 63,
+        "observed_ex_parte": 65,
         "core_capability": 32,
         "data_sources": 65,
         "historical_churn": 50
@@ -1246,11 +1246,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6301
+      "observed_ex_parte_rate": 0.6537
     },
     "32": {
       "abbr": "NV",
-      "score": 72,
+      "score": 73,
       "notes": "Nevada ACCESS has UI and SNAP integration; BH partial.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1266,8 +1266,8 @@
       "integration_bonus": 5,
       "system_vendor": "ACCESS Nevada",
       "scores": {
-        "composite": 72,
-        "observed_ex_parte": 84,
+        "composite": 73,
+        "observed_ex_parte": 85,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -1293,11 +1293,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8398
+      "observed_ex_parte_rate": 0.8521
     },
     "33": {
       "abbr": "NH",
-      "score": 71,
+      "score": 70,
       "notes": "NH EASY has UI and SNAP integration; modest scale limits BH/corrections.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1313,8 +1313,8 @@
       "integration_bonus": 5,
       "system_vendor": "NH EASY",
       "scores": {
-        "composite": 71,
-        "observed_ex_parte": 76,
+        "composite": 70,
+        "observed_ex_parte": 73,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 70
@@ -1347,11 +1347,11 @@
         "primary_source": "Philbrick v. Azar (D.D.C. 2019); KFF NH implementation tracker 2019",
         "context_note": "New Hampshire's Granite Advantage work requirement reached one month of active enforcement before federal court halt. ~17K of 25K subject enrollees were reportedly heading for non-compliance disenrollment when stopped. We use a generous 30% projected denial (score 70) because the program was halted before steady-state operations could stabilize; the early-implementation churn rate is not directly comparable to what NH would have produced at 12+ months."
       },
-      "observed_ex_parte_rate": 0.7553
+      "observed_ex_parte_rate": 0.7318
     },
     "34": {
       "abbr": "NJ",
-      "score": 60,
+      "score": 61,
       "notes": "NJ FamilyCare has UI/SNAP integration; BH via DMHAS; corrections via NJDOC data-share.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1367,8 +1367,8 @@
       "integration_bonus": 10,
       "system_vendor": "NJ FamilyCare",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 54,
+        "composite": 61,
+        "observed_ex_parte": 56,
         "core_capability": 64,
         "data_sources": 72,
         "historical_churn": 50
@@ -1394,7 +1394,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5401
+      "observed_ex_parte_rate": 0.561
     },
     "35": {
       "abbr": "NM",
@@ -1415,7 +1415,7 @@
       "system_vendor": "ASPEN",
       "scores": {
         "composite": 62,
-        "observed_ex_parte": 63,
+        "observed_ex_parte": 64,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -1441,11 +1441,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6331
+      "observed_ex_parte_rate": 0.6423
     },
     "36": {
       "abbr": "NY",
-      "score": 62,
+      "score": 61,
       "notes": "NY State of Health (NYSoH) + WMS-Common Benefit Identification have full data matching across the 8 sources; corrections via DOCCS data-share since 2021.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1461,8 +1461,8 @@
       "integration_bonus": 20,
       "system_vendor": "NYSoH / WMS",
       "scores": {
-        "composite": 62,
-        "observed_ex_parte": 55,
+        "composite": 61,
+        "observed_ex_parte": 54,
         "core_capability": 100,
         "data_sources": 76,
         "historical_churn": 50
@@ -1488,7 +1488,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5512
+      "observed_ex_parte_rate": 0.5359
     },
     "37": {
       "abbr": "NC",
@@ -1535,11 +1535,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.9947
+      "observed_ex_parte_rate": 0.9945
     },
     "38": {
       "abbr": "ND",
-      "score": 50,
+      "score": 51,
       "notes": "Vision has UI/SNAP integration; smaller-state BH/corrections limited.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1555,8 +1555,8 @@
       "integration_bonus": 5,
       "system_vendor": "Vision",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
+        "composite": 51,
+        "observed_ex_parte": 48,
         "core_capability": 47,
         "data_sources": 55,
         "historical_churn": 50
@@ -1582,11 +1582,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.4744
+      "observed_ex_parte_rate": 0.4752
     },
     "39": {
       "abbr": "OH",
-      "score": 73,
+      "score": 72,
       "notes": "OBIE has UI/SNAP integration; BH via ODMH partial; recent corrections data-share.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1602,8 +1602,8 @@
       "integration_bonus": 10,
       "system_vendor": "OBIE / Ohio Benefits",
       "scores": {
-        "composite": 73,
-        "observed_ex_parte": 80,
+        "composite": 72,
+        "observed_ex_parte": 79,
         "core_capability": 78,
         "data_sources": 72,
         "historical_churn": 50
@@ -1629,11 +1629,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8011
+      "observed_ex_parte_rate": 0.7949
     },
     "40": {
       "abbr": "OK",
-      "score": 50,
+      "score": 51,
       "notes": "Soonercare/IMS has UI integration; KFF survey shows OK limiting data-match expansion. Non-adopter of high-unemployment hardship exception.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1649,8 +1649,8 @@
       "integration_bonus": 5,
       "system_vendor": "Soonercare IMS",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 51,
+        "composite": 51,
+        "observed_ex_parte": 52,
         "core_capability": 18,
         "data_sources": 50,
         "historical_churn": 50
@@ -1676,7 +1676,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.508
+      "observed_ex_parte_rate": 0.5246
     },
     "41": {
       "abbr": "OR",
@@ -1723,7 +1723,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.7875
+      "observed_ex_parte_rate": 0.7943
     },
     "42": {
       "abbr": "PA",
@@ -1744,7 +1744,7 @@
       "system_vendor": "COMPASS",
       "scores": {
         "composite": 41,
-        "observed_ex_parte": 16,
+        "observed_ex_parte": 17,
         "core_capability": 81,
         "data_sources": 72,
         "historical_churn": 50
@@ -1770,7 +1770,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "high",
-      "observed_ex_parte_rate": 0.16
+      "observed_ex_parte_rate": 0.1662
     },
     "44": {
       "abbr": "RI",
@@ -1791,7 +1791,7 @@
       "system_vendor": "RIBridges",
       "scores": {
         "composite": 77,
-        "observed_ex_parte": 92,
+        "observed_ex_parte": 91,
         "core_capability": 66,
         "data_sources": 68,
         "historical_churn": 50
@@ -1817,7 +1817,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.9164
+      "observed_ex_parte_rate": 0.9149
     },
     "45": {
       "abbr": "SC",
@@ -1846,7 +1846,7 @@
     },
     "46": {
       "abbr": "SD",
-      "score": 50,
+      "score": 53,
       "notes": "South Dakota expanded in 2023; data infrastructure still maturing. UI/SNAP integration recent.",
       "flags": {
         "medicaid_claims_match": true,
@@ -1862,8 +1862,8 @@
       "integration_bonus": 5,
       "system_vendor": "MMIS-SD",
       "scores": {
-        "composite": 50,
-        "observed_ex_parte": 47,
+        "composite": 53,
+        "observed_ex_parte": 52,
         "core_capability": 62,
         "data_sources": 55,
         "historical_churn": 50
@@ -1889,7 +1889,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.4693
+      "observed_ex_parte_rate": 0.5168
     },
     "47": {
       "abbr": "TN",
@@ -1960,7 +1960,7 @@
       "system_vendor": "eREP",
       "scores": {
         "composite": 58,
-        "observed_ex_parte": 56,
+        "observed_ex_parte": 55,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -1986,7 +1986,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5625
+      "observed_ex_parte_rate": 0.5496
     },
     "50": {
       "abbr": "VT",
@@ -2033,7 +2033,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.8178
+      "observed_ex_parte_rate": 0.8167
     },
     "51": {
       "abbr": "VA",
@@ -2080,7 +2080,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.6118
+      "observed_ex_parte_rate": 0.6059
     },
     "53": {
       "abbr": "WA",
@@ -2127,11 +2127,11 @@
         "historical_churn": "mid"
       },
       "churn_band": "low",
-      "observed_ex_parte_rate": 0.9114
+      "observed_ex_parte_rate": 0.912
     },
     "54": {
       "abbr": "WV",
-      "score": 60,
+      "score": 61,
       "notes": "RAPIDS has UI/SNAP integration; BH partial; corrections data-share limited.",
       "flags": {
         "medicaid_claims_match": true,
@@ -2147,8 +2147,8 @@
       "integration_bonus": 5,
       "system_vendor": "RAPIDS",
       "scores": {
-        "composite": 60,
-        "observed_ex_parte": 59,
+        "composite": 61,
+        "observed_ex_parte": 61,
         "core_capability": 62,
         "data_sources": 65,
         "historical_churn": 50
@@ -2174,7 +2174,7 @@
         "historical_churn": "mid"
       },
       "churn_band": "mid",
-      "observed_ex_parte_rate": 0.5927
+      "observed_ex_parte_rate": 0.6086
     },
     "55": {
       "abbr": "WI",

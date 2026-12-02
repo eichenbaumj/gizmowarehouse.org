@@ -234,7 +234,7 @@ export const gizmos: Gizmo[] = [
     categories: ["Healthcare Policy", "State Government"],
     date: "2026-05",
     summary:
-      "Starting in 2027, the new federal Medicaid work requirement will end coverage for 5–10 million people. Most of that loss is a state operations problem, not a policy outcome. A nationwide bottom-up model of who's at risk, where they live, and what each state's verification capability looks like. Built for state Medicaid directors with seven months to get the operational pre-work done.",
+      "Starting in 2027, the new federal Medicaid work requirement will end coverage for 5–10 million people. Most of that loss is a state operations problem, not a policy outcome. A nationwide bottom-up model of who's at risk, where they live, and what each state's verification capability looks like. Built for state Medicaid directors finishing the operational pre-work as the January 2027 start arrives. Updated December 2026.",
     seoTitle: "Medicaid Work Requirements by State: Who Loses Coverage in 2027",
     metaDescription:
       "Starting Jan 2027, a federal Medicaid work requirement puts 5–10M people at risk. State-by-state model of who's affected and what each state can verify.",
