@@ -4,12 +4,11 @@
 export default `
 On November 23, Mayor Mamdani and Lyft agreed to cap what Citi Bike members pay for an e-bike ride. Starting January 19, 2027, a member ride of up to 45 minutes costs no more than $3.65, and membership prices are frozen until the contract ends in May 2029. City Hall says the cap would have saved riders $10,932,958 last year without any new city spending. In exchange, Lyft keeps revenue it used to share with the city, stops paying for parking meters, and gets ads on station panels.
 
-I rebuilt that number from all 26.2 million member e-bike rides Citi Bike published for 2025, and it holds up. Depending on how a partial minute is billed, I get $10.8 million to $11.4 million. Then I priced the city's side of the trade at $5 million to $6 million a year it would otherwise collect from Lyft. Measured the way I measured Mayor Mamdani's public grocery stores, as dollars of benefit reaching people per public dollar, the cap delivers about $2 for every $1 the city gives up. Plain cash delivers $1, and the grocery stores deliver 69 cents. It is a truly good, fairly small deal. A member who rides as much as the average member, about 290 rides a year mostly on e-bikes, comes out about $110 a year ahead. Members who ride most days, around 300 rides a year, will save more than $100. By my estimate that's 20,000 to 50,000 people.
+I rebuilt that number from all 26.2 million member e-bike rides Citi Bike published for 2025, and it holds up. Depending on how a partial minute is billed, I get $10.8 million to $11.4 million. Then I priced the city's side of the trade at $5 million to $6 million a year it would otherwise collect from Lyft. Measured the way I measured Mayor Mamdani's public grocery stores, as dollars of benefit reaching people per public dollar, the cap delivers about $2 for every $1 the city gives up. Plain cash delivers $1, and the grocery stores deliver 69 cents. The deal makes life just a little more affordable for tens of thousands of New Yorkers. A member who rides as much as the average member, about 290 rides a year mostly on e-bikes, comes out about $110 a year ahead. Members who ride most days, around 300 rides a year, will save more than $100. By my estimate that's 20,000 to 50,000 people.
 
 ## How a ride works from January 19
 
-Members pay 27 cents a minute for an e-bike today, so a 45-minute ride costs $12.15. Under the cap the meter stops at $3.65, which a ride reaches at about 13 and a half minutes. Classic bikes stay free for members up to 45 minutes.
-
+Members pay 27 cents a minute for an e-bike today, so a 45-minute ride costs $12.15. Under the cap the meter stops at $3.65, which a ride reaches at about 13 and a half minutes.
 <cb-price-curve></cb-price-curve>
 
 ## Who saves
