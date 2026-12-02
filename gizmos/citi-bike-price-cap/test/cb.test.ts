@@ -145,6 +145,10 @@ describe("prose", () => {
     expect(c.members_saving_over_100.low).toBeGreaterThanOrEqual(25_000);
     expect(c.members_saving_over_100.high).toBeLessThanOrEqual(55_000);
     expect(content.includes(`lose about $${Math.round(c.bonus_value_per_member)} a year`)).toBe(true);
+    // "The median member saves somewhere around $15 to $65": every scenario's median sits in the rounded-out range.
+    expect(content.includes("The median member saves somewhere around $15 to $65 a year")).toBe(true);
+    expect(c.median_member_net.low).toBeGreaterThanOrEqual(15);
+    expect(c.median_member_net.high).toBeLessThanOrEqual(65);
     // City Hall's figure sits inside the rebuilt range.
     expect(c.replication_exact_seconds).toBeLessThan(10_932_958);
     expect(c.replication.savings).toBeGreaterThan(10_932_958);

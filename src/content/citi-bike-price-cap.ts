@@ -18,7 +18,7 @@ Only 29% of member e-bike rides run long enough to get cheaper. Rides over half 
 
 <cb-durations></cb-durations>
 
-At the prices the freeze locks in, the cap is worth about $14.4 million a year to members at list price. Lyft's monthly reports show it collected about 18% less for e-bike minutes in 2025 than list prices would produce, so the realized figure is probably closer to $11.8 million. Members also lose those 60 free minutes, worth up to $2.3 million a year in all. Most members save less than $100, and members who mostly take short rides will lose about $16 a year.
+At the prices the freeze locks in, the cap is worth about $14.4 million a year to members at list price. Lyft's monthly reports show it collected about 18% less for e-bike minutes in 2025 than list prices would produce, so the realized figure is probably closer to $11.8 million. Members also lose those 60 free minutes, worth up to $2.3 million a year in all. The median member saves somewhere around $15 to $65 a year, and members who mostly take short rides will lose about $16 a year.
 
 Long commutes aren't the main story. Weekday rush hours carry 42% of member e-bike rides and 37% of the savings. Rides between Manhattan and another borough already had a $5.40 cap, so a long bridge commute saves $1.75 a ride, not $8.50.
 

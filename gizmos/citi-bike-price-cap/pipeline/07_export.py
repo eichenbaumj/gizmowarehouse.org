@@ -169,6 +169,8 @@ def main() -> None:
         "bridge_saving_at_45": P.ride_saving(45, P.BY_NAME["2026"], P.BY_NAME["deal"], crosses_manhattan=True),
         "members_saving_over_100": {k: led["members_saving_over_100"][k] for k in ("low", "high")},
         "members_saving_over_250": {k: led["members_saving_over_250"][k] for k in ("low", "high")},
+        # the median annual member's yearly net savings, min and max across the 12 riding-spread scenarios
+        "median_member_net": {"low": led["members_saving_over_100"]["median_net_low"], "high": led["members_saving_over_100"]["median_net_high"]},
         "bonus_value_per_member": P.BONUS_EBIKE_MINUTES * P.BY_NAME["deal"].member_ebike,
         "mix_2025": sav["mix_2025"],
     }

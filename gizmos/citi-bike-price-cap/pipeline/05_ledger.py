@@ -164,6 +164,7 @@ def members_saving_over(dollars: float, fwd: dict, sav: dict, members: int, real
     per_ride = fwd["savings"] / fwd["rides"]
     mean_min = sav["member_ebike_mean_minutes_2025"]
     counts = []
+    medians = []
     for scale in (1.0, realization):
         for k in (0.5, 0.8, 1.2):
             for sig in (0.0, 0.6):
@@ -173,7 +174,9 @@ def members_saving_over(dollars: float, fwd: dict, sav: dict, members: int, real
                 eb = rides * ebike_share
                 net = eb * per_ride * scale * mult - np.minimum(P.BONUS_EBIKE_MINUTES, eb * mean_min) * P.BY_NAME["deal"].member_ebike
                 counts.append(int((net > dollars).sum()))
-    return {"low": min(counts), "high": max(counts), "scenarios": counts, "mean_rides_per_member": mean_rides}
+                medians.append(float(np.median(net)))
+    return {"low": min(counts), "high": max(counts), "scenarios": counts, "mean_rides_per_member": mean_rides,
+            "median_net_low": min(medians), "median_net_high": max(medians)}
 
 
 if __name__ == "__main__":

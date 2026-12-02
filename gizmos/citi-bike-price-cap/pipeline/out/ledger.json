@@ -16,7 +16,9 @@
       38178,
       33619
     ],
-    "mean_rides_per_member": 286.19414971354615
+    "mean_rides_per_member": 286.19414971354615,
+    "median_net_low": 16.314422076832415,
+    "median_net_high": 64.39540601349493
   },
   "members_saving_over_250": {
     "low": 5802,
@@ -35,7 +37,9 @@
       5802,
       8549
     ],
-    "mean_rides_per_member": 286.19414971354615
+    "mean_rides_per_member": 286.19414971354615,
+    "median_net_low": 16.314422076832415,
+    "median_net_high": 64.39540601349493
   },
   "deal_years": 2.349075975359343,
   "forward_scenario": "forward_2025",
