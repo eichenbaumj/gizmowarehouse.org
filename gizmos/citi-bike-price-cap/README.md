@@ -28,6 +28,10 @@ cd ../../.. && npx vitest run gizmos/citi-bike-price-cap   # TS engine vs fixtur
 - **The $5.25M threshold** is read as applying to the city's revenue share (best reading; amended contract unpublished). The disputes panel lays out the competing readings.
 - The 2026 trailing-twelve-month run (`forward_ttm`) only runs when twelve consecutive 2026 months reconcile; the headline uses 2025 rides at 2026 prices either way.
 
-## Status (2026-12-01)
+## Status (2026-12-02)
+
+LIVE at https://gizmowarehouse.org/gizmo/citi-bike-price-cap (published 8ea96b5 on Joe's "let's push it live"; Lovable Publish clicked, live URL, data files, OG card, and methodology verified; IndexNow pinged). Open: read the Dec 2 Council hearing record for the $5.25M revenue-share mechanics; the 2026 trailing-twelve-month run waits on Citi Bike posting May and October 2026 operating reports.
+
+## Status at draft (2026-12-01)
 
 Draft, localhost preview only (`src/dev/drafts.tsx`). Not wired into gizmos.ts, not mirrored, not live. Publish waits for Joe's explicit OK. Before publish: title is "The Math on the Citi Bike Cap" for now (Joe, 2026-12-01; matches the two grocery pieces), seoTitle drafted in the checklist, metaDescription, OG card, check the Dec 2 Council hearing record for the revenue-share mechanics, spread `cbEmbeds`/`cbEmbedsStatic` into the central registries.
