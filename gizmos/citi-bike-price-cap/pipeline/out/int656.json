@@ -1,0 +1,63 @@
+{
+ "fares": {
+  "3.00": {
+   "classic": {
+    "fees": 1693220.4899999627,
+    "fees_int656": 1535450.4599999706,
+    "rides": 11541115.0,
+    "rides_cheaper": 41765.0
+   },
+   "classic_extra": 157770.0299999921,
+   "deal_saving_vs_today": 14405157.469053142,
+   "ebike": {
+    "extra_45_or_less": 5456156.520091178,
+    "extra_over_45": 393289.17999998754,
+    "fees_deal": 65229348.58069106,
+    "fees_int656_on_deal": 59379902.8797488,
+    "fees_int656_on_today": 60182591.879728965,
+    "fees_today": 79634506.0497442,
+    "rides": 26237109.0,
+    "rides_46_to_60": 166373.0,
+    "rides_cheaper_than_deal": 9469120.0,
+    "rides_cheaper_than_today": 9469120.0,
+    "rides_over_60": 94434.0
+   },
+   "ebike_extra_over_deal": 5849445.700942263,
+   "ebike_extra_over_deal_realized": 4798052.271562058,
+   "ebike_saving_alone_vs_today": 19451914.17001524,
+   "fare": 3.0,
+   "total_extra_list": 6007215.730942255,
+   "total_extra_realized": 4955822.301562049
+  },
+  "3.15": {
+   "classic": {
+    "fees": 1693220.4899999604,
+    "fees_int656": 1541715.209999828,
+    "rides": 11541115.0,
+    "rides_cheaper": 41765.0
+   },
+   "classic_extra": 151505.2800001325,
+   "deal_saving_vs_today": 14405157.469060421,
+   "ebike": {
+    "extra_45_or_less": 4060744.470001163,
+    "extra_over_45": 368333.2300000128,
+    "fees_deal": 65229348.580684245,
+    "fees_int656_on_deal": 60800270.88094273,
+    "fees_int656_on_today": 61602959.88095162,
+    "fees_today": 79634506.04974467,
+    "rides": 26237109.0,
+    "rides_46_to_60": 166373.0,
+    "rides_cheaper_than_deal": 9469120.0,
+    "rides_cheaper_than_today": 9469120.0,
+    "rides_over_60": 94434.0
+   },
+   "ebike_extra_over_deal": 4429077.699741513,
+   "ebike_extra_over_deal_realized": 3632984.628739504,
+   "ebike_saving_alone_vs_today": 18031546.168793045,
+   "fare": 3.15,
+   "total_extra_list": 4580582.979741645,
+   "total_extra_realized": 3784489.9087396367
+  }
+ },
+ "realization": 0.8202575965085306
+}

@@ -119,6 +119,35 @@ def break_even_minutes(s: Schedule, *, reduced_fare: bool = False) -> float:
 
 
 # ---------------------------------------------------------------------------
+# Int. 656 (Council Member Restler; raw/council_committee_report_2026-12-02 and raw/council_int656_fis_2026-11-24):
+# a member's usage fee may not exceed the subway base fare when an e-bike ride lasts 1 hour or less or a classic
+# ride lasts 2 hours or less. The bill limits rides by how long they last, so coverage is tested on exact time, while
+# the fee being limited is the usual per-started-minute fee. Rides past the window pay whatever the schedule says.
+# The subway base fare is $3.00 (since January 2026). SUBWAY_FARE_2027 is an ASSUMPTION: the MTA's preliminary
+# financial plan calls for about 4% in March 2027, which would round to $3.10 or $3.15; nothing is final.
+
+SUBWAY_FARE = 3.00
+SUBWAY_FARE_2027 = 3.15
+INT656_EBIKE_MINUTES = 60
+INT656_CLASSIC_MINUTES = 120
+
+
+def int656_fee(fee: float, exact_minutes: float, *, ebike: bool, fare: float = SUBWAY_FARE) -> float:
+    """Cap a member's per-ride fee at the subway fare when the ride is inside Int. 656's window."""
+    window = INT656_EBIKE_MINUTES if ebike else INT656_CLASSIC_MINUTES
+    return min(fee, fare) if exact_minutes <= window else fee
+
+
+def sql_int656_fee(fee_sql: str, exact_minutes: str, *, ebike: bool, fare: float = SUBWAY_FARE) -> str:
+    window = INT656_EBIKE_MINUTES if ebike else INT656_CLASSIC_MINUTES
+    return f"(CASE WHEN {exact_minutes} <= {window} THEN LEAST({fee_sql}, {fare}) ELSE {fee_sql} END)"
+
+
+def sql_member_classic_fee(minutes: str, s: Schedule) -> str:
+    return f"(GREATEST({minutes} - {CLASSIC_INCLUDED_MEMBER}, 0) * {s.member_overage})"
+
+
+# ---------------------------------------------------------------------------
 # SQL mirror for duckdb. Same arithmetic as member_ebike_fee; tests assert the
 # two agree on a grid of minutes x crossing flags x schedules.
 

@@ -14,6 +14,7 @@ python3 04_savings.py          # every member e-bike ride priced before/after; h
 python3 05_ledger.py           # who pays, ratio, freeze value
 python3 06_geo.py              # SVG geometry
 python3 07_export.py           # public/data/citi-bike-price-cap/*.json + fixtures/prices.json
+python3 08_int656.py           # out/int656.json: the Council's $3 bill (Int. 656) on top of the deal (methodology only)
 python3 -m pytest tests        # pricing engine
 cd ../../.. && npx vitest run gizmos/citi-bike-price-cap   # TS engine vs fixtures, calculator, prose numbers, 750-word cap
 ```

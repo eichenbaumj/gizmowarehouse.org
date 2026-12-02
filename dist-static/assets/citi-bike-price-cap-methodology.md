@@ -1,6 +1,6 @@
 # Citi Bike price cap: methodology and sources
 
-Companion to the gizmo on the November 23, 2026 Citi Bike deal. Everything here is reproducible from the scripts in `gizmos/citi-bike-price-cap/pipeline/` (00 through 07). Every price is a posted fee before NYC sales tax unless a line says otherwise.
+Companion to the gizmo on the November 23, 2026 Citi Bike deal. Everything here is reproducible from the scripts in `gizmos/citi-bike-price-cap/pipeline/` (00 through 08). Every price is a posted fee before NYC sales tax unless a line says otherwise.
 
 ## The deal, as documented
 
@@ -26,7 +26,28 @@ The hearing's agenda also lists five bills:
 | Int. 944 | Marte | Discounted rate for CUNY students |
 | Int. 1200 | Wilson | Require the operator to verify rider age |
 
-Int. 656 reaches further than the deal: $3.00 instead of $3.65, and an hour instead of 45 minutes. Where it can't be applied consistently with the current contract, the bill says it would apply only to a contract entered into or renewed after it takes effect, which would mean the contract after May 2029. The Council Finance Division's fiscal impact statement (November 24, 2026) expects some effect on city revenue but calls the amount indeterminable, because it depends on the base fare the MTA sets in 2027. This analysis prices the deal as signed. It does not price Int. 656.
+Int. 656 reaches further than the deal: $3.00 instead of $3.65, and an hour instead of 45 minutes. Where it can't be applied consistently with the current contract, the bill says it would apply only to a contract entered into or renewed after it takes effect, which would mean the contract after May 2029. The Council Finance Division's fiscal impact statement (November 24, 2026) expects some effect on city revenue but calls the amount indeterminable, because it depends on the base fare the MTA sets in 2027.
+
+### What Int. 656 would add
+
+I priced the bill on the same 2025 member rides, at the 2026 rates the deal freezes, layered on top of the deal (`pipeline/08_int656.py`). A ride counts as inside the bill's window by how long it actually lasted. Everything else follows the rest of this analysis: per-started-minute billing, Reduced Fare riders priced at the standard member rate.
+
+| Extra savings a year, on top of the deal | At today's $3.00 fare | At $3.15 |
+|---|---|---|
+| E-bike rides, list price | $5.8 million | $4.4 million |
+| E-bike rides, scaled to what riders paid (x 0.82) | $4.8 million | $3.6 million |
+| Classic rides past the free 45 minutes | $0.16 million | $0.15 million |
+| Total | $5.0 million to $6.0 million | $3.8 million to $4.6 million |
+
+So the bill would be worth about $4 million to $6 million a year to members beyond the deal, which is itself worth $11.8 million to $14.4 million. By itself, with no deal, it would be worth $19.5 million a year at list price against 2026 prices.
+
+Most of that comes from the lower cap, not the longer window. 9.5 million member e-bike rides (36%) would cost less than under the deal, against 7.5 million (29%) that the deal makes cheaper. 93% of the extra savings come from rides of 45 minutes or less paying $3.00 instead of as much as $3.65. Rides of 46 to 60 minutes save more each (up to $4.70 on a 60-minute ride), but there were only 166,373 of them. Classic bikes barely move: 41,765 member classic rides ran past the free 45 minutes and finished inside two hours.
+
+The bill has a cliff at the hour. A 60-minute e-bike ride would cost $3.00, and a 61-minute ride $7.97 under the deal's terms. 94,434 member e-bike rides ran past an hour in 2025.
+
+The cap would move with the subway fare. The MTA's preliminary financial plan calls for about a 4% fare increase in March 2027, which would land around $3.10 to $3.15. The $3.15 column is my assumption, not a published fare.
+
+Who would pay is less clear than what riders would get. Under the deal the city's revenue share is already about zero (see below), so under the current contract the money would come out of Lyft's margin. Because the bill applies only to a later contract wherever it conflicts with this one, its real cost would show up in what the next operator bids to run the system after May 2029. I am uncertain how a bidder would price it.
 
 ## Data
 

@@ -60,7 +60,7 @@ export const gizmos: Gizmo[] = [
       "Mayor Mamdani's Lyft deal caps Citi Bike member e-bike rides at $3.65. I checked it against every 2025 ride: who saves, what NYC gave up, and a calculator.",
     methodologySeoTitle: "Citi Bike Cap Methodology: Revenue Share, Lyft Deal, Int. 656",
     methodologyDescription:
-      "How I priced every 2025 Citi Bike ride under the $3.65 cap, what Lyft's revenue share to NYC was worth, and what the Council's $3 bill (Int. 656) does.",
+      "How I priced every 2025 Citi Bike ride under the $3.65 cap, what Lyft's revenue share to NYC was worth, and what the $3 bill (Int. 656) would add.",
     links: [
       {
         label: "Methodology and sources",

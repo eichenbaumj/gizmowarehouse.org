@@ -6,6 +6,8 @@ import fixtures from "../pipeline/fixtures/prices.json";
 import context from "../../../public/data/citi-bike-price-cap/context.json";
 import ledger from "../../../public/data/citi-bike-price-cap/ledger.json";
 import durations from "../../../public/data/citi-bike-price-cap/durations.json";
+import int656 from "../pipeline/out/int656.json";
+import methodology from "../../../public/assets/citi-bike-price-cap-methodology.md?raw";
 import content from "@/content/citi-bike-price-cap";
 import groceryNew from "@/content/nyc-public-grocery-new-math";
 import { cbEmbeds } from "@/components/cb/cbEmbeds";
@@ -178,4 +180,43 @@ describe("static stand-ins", () => {
       expect(() => renderToStaticMarkup(createElement(cbEmbedsStatic[t]))).not.toThrow();
     }
   });
+});
+
+describe("methodology: Int. 656", () => {
+  // Every figure in the "What Int. 656 would add" section, against pipeline/out/int656.json (08_int656.py).
+  const f = (int656 as any).fares;
+  const [a, b] = [f["3.00"], f["3.15"]];
+  const M1 = (v: number) => `$${(v / 1e6).toFixed(1)} million`;
+  const M2 = (v: number) => `$${(v / 1e6).toFixed(2)} million`;
+  const n = (v: number) => Math.round(v).toLocaleString("en-US");
+  it("quotes the pipeline's numbers", () => {
+    const want = [
+      `| E-bike rides, list price | ${M1(a.ebike_extra_over_deal)} | ${M1(b.ebike_extra_over_deal)} |`,
+      `| E-bike rides, scaled to what riders paid (x ${(int656 as any).realization.toFixed(2)}) | ${M1(a.ebike_extra_over_deal_realized)} | ${M1(b.ebike_extra_over_deal_realized)} |`,
+      `| Classic rides past the free 45 minutes | ${M2(a.classic_extra)} | ${M2(b.classic_extra)} |`,
+      `| Total | $${(a.total_extra_realized / 1e6).toFixed(1)} million to ${M1(a.total_extra_list)} | $${(b.total_extra_realized / 1e6).toFixed(1)} million to ${M1(b.total_extra_list)} |`,
+      `it would be worth ${M1(a.ebike_saving_alone_vs_today)} a year at list price`,
+      `${(a.ebike.rides_cheaper_than_deal / 1e6).toFixed(1)} million member e-bike rides (${P(a.ebike.rides_cheaper_than_deal / a.ebike.rides)})`,
+      `against ${(durations.totals.ridesSaving / 1e6).toFixed(1)} million (${P(durations.totals.ridesSaving / durations.totals.rides)})`,
+      `${P(a.ebike.extra_45_or_less / a.ebike_extra_over_deal)} of the extra savings come from rides of 45 minutes or less`,
+      `only ${n(a.ebike.rides_46_to_60)} of them`,
+      `${n(a.classic.rides_cheaper)} member classic rides`,
+      `${n(a.ebike.rides_over_60)} member e-bike rides ran past an hour`,
+    ];
+    for (const w of want) expect(methodology.includes(w), w).toBe(true);
+    // "about $4 million to $6 million a year": the rounded range holds every column's realized-to-list span.
+    expect(methodology.includes("about $4 million to $6 million a year to members beyond the deal")).toBe(true);
+    expect(Math.min(a.total_extra_realized, b.total_extra_realized)).toBeGreaterThan(3.5e6);
+    expect(Math.max(a.total_extra_list, b.total_extra_list)).toBeLessThan(6.5e6);
+    // The deal's own range quoted alongside comes from context.json.
+    const c = context as any;
+    expect(methodology.includes(`which is itself worth ${M(c.forward_savings * c.realization)} to ${M(c.forward_savings)}`)).toBe(true);
+  });
+  it("the per-ride examples follow the price engine", () => {
+    expect(ebikeFee(60, "member", "deal")).toBeCloseTo(7.7, 6);
+    expect(methodology.includes("up to $4.70 on a 60-minute ride")).toBe(true);
+    expect(ebikeFee(61, "member", "deal")).toBeCloseTo(7.97, 6);
+    expect(methodology.includes("a 61-minute ride $7.97 under the deal's terms")).toBe(true);
+  });
+  it("has no em dashes", () => expect(methodology.includes("—")).toBe(false));
 });

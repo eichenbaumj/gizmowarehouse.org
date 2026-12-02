@@ -107,3 +107,42 @@ def test_2025_counterfactual():
     c = p.with_cap(S25)
     assert p.ride_saving(45, S25, c) == pytest.approx(45 * 0.25 - 3.65)  # $7.60
     assert p.ride_saving(45, S25, c, crosses_manhattan=True) == pytest.approx(5.00 - 3.65)
+
+
+# Int. 656 layered on the deal.
+@pytest.mark.parametrize(
+    "billed,exact,ebike,expected",
+    [
+        (10, 9.5, True, 2.70),  # under the fare: unchanged
+        (12, 11.2, True, 3.00),  # $3.24 capped at the fare
+        (30, 29.4, True, 3.00),  # deal's $3.65 capped at the fare
+        (50, 49.1, True, 3.00),  # deal's $5.00 capped at the fare
+        (60, 59.9, True, 3.00),  # deal's $7.70, still inside the hour
+        (61, 60.2, True, 3.65 + 0.27 * 16),  # past the hour: the deal's fee, a cliff
+        (45, 44.5, False, 0.0),  # classic inside the free 45 minutes
+        (90, 89.0, False, 3.00),  # classic overage $12.15 capped
+        (121, 120.4, False, 0.27 * 76),  # past two hours: unchanged
+    ],
+)
+def test_int656_on_the_deal(billed, exact, ebike, expected):
+    fee = p.member_ebike_fee(billed, DEAL) if ebike else p.member_classic_fee(billed, DEAL)
+    assert p.int656_fee(fee, exact, ebike=ebike) == pytest.approx(expected)
+
+
+def test_int656_never_raises_a_fee():
+    for m in range(0, 200):
+        for ebike in (True, False):
+            fee = p.member_ebike_fee(m, DEAL) if ebike else p.member_classic_fee(m, DEAL)
+            assert p.int656_fee(fee, m - 0.5, ebike=ebike) <= fee + 1e-12
+
+
+def test_int656_sql_mirror():
+    con = duckdb.connect()
+    for m in [0, 5, 11, 12, 30, 45, 46, 59, 60, 61, 90, 119, 120, 121, 150]:
+        for exact in (m - 0.5, m + 0.0):
+            for ebike in (True, False):
+                for fare in (p.SUBWAY_FARE, p.SUBWAY_FARE_2027):
+                    base_sql = p.sql_member_ebike_fee(f"CAST({m} AS DOUBLE)", "FALSE", DEAL) if ebike else p.sql_member_classic_fee(f"CAST({m} AS DOUBLE)", DEAL)
+                    got = con.execute("SELECT " + p.sql_int656_fee(base_sql, f"CAST({exact} AS DOUBLE)", ebike=ebike, fare=fare)).fetchone()[0]
+                    base = p.member_ebike_fee(m, DEAL) if ebike else p.member_classic_fee(m, DEAL)
+                    assert got == pytest.approx(p.int656_fee(base, exact, ebike=ebike, fare=fare)), (m, exact, ebike, fare)
