@@ -227,6 +227,19 @@ describe("methodology: Int. 656", () => {
     const c = context as any;
     expect(methodology.includes(`which is itself worth ${M(c.forward_savings * c.realization)} to ${M(c.forward_savings)}`)).toBe(true);
   });
+  it("who-pays figures follow the ledger and the pipeline", () => {
+    const c = context as any;
+    const L = c.ledger;
+    const lo = Math.min(a.total_extra_realized, b.total_extra_realized);
+    const hi = Math.max(a.total_extra_list, b.total_extra_list);
+    // Lyft's net from the deal: savings (realized to list) less the city's side (high to low).
+    const lyftLo = c.forward_savings * c.realization - L.publicCost.high;
+    const lyftHi = c.forward_savings - L.publicCost.low;
+    expect(methodology.includes(`Lyft's net cost from the deal, ${M(lyftLo)} to ${M(lyftHi)} a year before ad revenue`)).toBe(true);
+    expect(methodology.includes(`would rise to roughly $${Math.round((lyftLo + lo) / 1e6)} million to $${Math.round((lyftHi + hi) / 1e6)} million, against ${M(L.lyftOperatingIncome2025)}`)).toBe(true);
+    // Per annual member: the bill's whole range spread over the September 2026 member count.
+    expect(methodology.includes(`Spread over the ${n(c.members_2026_09)} annual members, ${M(lo)} to ${M(hi)} a year is about $${Math.round(lo / c.members_2026_09)} to $${Math.round(hi / c.members_2026_09)} per member`)).toBe(true);
+  });
   it("the per-ride examples follow the price engine", () => {
     expect(ebikeFee(60, "member", "deal")).toBeCloseTo(7.7, 6);
     expect(methodology.includes("up to $4.70 on a 60-minute ride")).toBe(true);

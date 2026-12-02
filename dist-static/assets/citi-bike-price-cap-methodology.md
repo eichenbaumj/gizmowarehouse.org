@@ -47,7 +47,11 @@ The bill has a cliff at the hour. A 60-minute e-bike ride would cost $3.00, and 
 
 The cap would move with the subway fare. The MTA's preliminary financial plan calls for about a 4% fare increase in March 2027, which would land around $3.10 to $3.15. The $3.15 column is my assumption, not a published fare.
 
-Who would pay is less clear than what riders would get. Under the deal the city's revenue share is already about zero (see below), so under the current contract the money would come out of Lyft's margin. Because the bill applies only to a later contract wherever it conflicts with this one, its real cost would show up in what the next operator bids to run the system after May 2029. I am uncertain how a bidder would price it.
+Who would pay is less clear than what riders would get. The bill funds nothing. It bars the operator from charging a member more than the fare, and the fiscal impact statement shows no city spending. It caps usage fees only. Its definition excludes membership and subscription fees, and single-ride and day-pass riders aren't members under the bill.
+
+Under the current contract, the money would come out of Lyft's margin. The city's revenue share is already about zero under the deal (see below), so the city would lose little more. Lyft's net cost from the deal, $5.8 million to $9.4 million a year before ad revenue, would rise to roughly $10 million to $15 million, against $24.7 million of Citi Bike operating income in 2025.
+
+Because the bill applies only to a later contract wherever it conflicts with this one, its real cost would show up in what the next operator bids to run the system after May 2029. A bidder could recover it in four ways: a higher membership fee, higher pay-per-ride prices, a smaller revenue share or expansion, or a city subsidy. Only the last uses tax money, and the program has been structured since 2013 to run without city funding (Council committee report). The membership fee matters most. Spread over the 139,447 annual members, $3.8 million to $6.0 million a year is about $27 to $43 per member. Recovered that way, the money would move from members who ride little to the frequent riders who get most of the cap. I am uncertain how a bidder would split it.
 
 ## Data
 
