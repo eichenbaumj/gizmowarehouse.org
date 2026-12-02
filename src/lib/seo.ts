@@ -99,9 +99,9 @@ export function breadcrumbJsonLd(items: { name: string; url: string }[]): object
 export function methodologySeo(g: Gizmo, path: string): PageSeo {
   const url = `${SITE_URL}${path}`;
   return {
-    title: `Methodology: ${gizmoSearchTitle(g)} | ${SITE_NAME}`,
+    title: `${g.methodologySeoTitle ?? `Methodology: ${gizmoSearchTitle(g)}`} | ${SITE_NAME}`,
     socialTitle: `Methodology: ${g.title}`,
-    description: `Sources, model choices, and caveats behind "${g.title}" by Joe Eichenbaum at 17A.`,
+    description: g.methodologyDescription ?? `Sources, model choices, and caveats behind "${g.title}" by Joe Eichenbaum at 17A.`,
     canonical: url,
     ogImage: gizmoOgImage(g),
     ogType: "article",

@@ -12,6 +12,22 @@ From the Mayor's office release and press-conference transcript (November 23, 20
 - Pay-per-ride (single ride and day pass) prices are not covered.
 - In return, per the transcript: the city is paid revenue share only above $5.25 million a year (CPI-indexed), Lyft stops reimbursing lost parking-meter revenue, Lyft may advertise on all station display panels from January 1, 2027, and the city helps install charging at more than 130 stations. The amended contract has not been published.
 
+## The Council hearing and the $3 bill
+
+The Council's Committee on Contracts (chair Lincoln Restler) and Committee on Transportation and Infrastructure (chair Shaun Abreu) scheduled a joint oversight hearing for December 2, 2026, titled "Monitoring Compliance with the DOT's Citi Bike Contract." The committee report for that hearing describes the revenue-share tiers and the $1 million parking payment the same way this analysis uses them, and it says nothing about how the $5.25 million threshold works. The hearing testimony was not available when this was written.
+
+The hearing's agenda also lists five bills:
+
+| Bill | Sponsor | What it would do |
+|---|---|---|
+| Int. 656 | Restler | Cap a member's usage fee at the subway base fare (now $3.00) for e-bike rides of an hour or less and classic rides of two hours or less |
+| Int. 294 | Louis | Discounted bike share rate for public school students 16 and older |
+| Int. 309 | Marte | Discounted rate for seniors |
+| Int. 944 | Marte | Discounted rate for CUNY students |
+| Int. 1200 | Wilson | Require the operator to verify rider age |
+
+Int. 656 reaches further than the deal: $3.00 instead of $3.65, and an hour instead of 45 minutes. Where it can't be applied consistently with the current contract, the bill says it would apply only to a contract entered into or renewed after it takes effect, which would mean the contract after May 2029. The Council Finance Division's fiscal impact statement (November 24, 2026) expects some effect on city revenue but calls the amount indeterminable, because it depends on the base fare the MTA sets in 2027. This analysis prices the deal as signed. It does not price Int. 656.
+
 ## Data
 
 | Source | Used for |

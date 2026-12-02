@@ -10,6 +10,7 @@ import CategoryPage from "@/pages/CategoryPage";
 import MedicaidMethodology from "@/pages/MedicaidMethodology";
 import CompGapMethodology from "@/pages/CompGapMethodology";
 import DataCenterUtilityBillsTechnical from "@/pages/DataCenterUtilityBillsTechnical";
+import CitiBikePriceCapMethodology from "@/pages/CitiBikePriceCapMethodology";
 import NotFound from "@/pages/NotFound";
 
 export default function AppRoutes() {
@@ -21,6 +22,7 @@ export default function AppRoutes() {
       <Route path="/gizmo/medicaid-work-requirements/methodology" element={<MedicaidMethodology />} />
       <Route path="/gizmo/public-private-compensation-comparison/methodology" element={<CompGapMethodology />} />
       <Route path="/gizmo/data-center-utility-bills/methodology" element={<DataCenterUtilityBillsTechnical />} />
+      <Route path="/gizmo/citi-bike-price-cap/methodology" element={<CitiBikePriceCapMethodology />} />
       {/* The grocery update briefly went live at this slug; keep the old URL working. */}
       <Route path="/gizmo/nyc-public-grocery-math-30" element={<Navigate to="/gizmo/nyc-public-grocery-new-math" replace />} />
       <Route path="/gizmo/:slug" element={<GizmoPage />} />

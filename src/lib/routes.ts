@@ -41,6 +41,11 @@ export const METHODOLOGY_ROUTES: { slug: string; path: string; source: string }[
     path: "/gizmo/data-center-utility-bills/methodology",
     source: "gizmos/data-center-utility-bills/TECHNICAL.md",
   },
+  {
+    slug: "citi-bike-price-cap",
+    path: "/gizmo/citi-bike-price-cap/methodology",
+    source: "public/assets/citi-bike-price-cap-methodology.md",
+  },
 ];
 
 /** Old URLs that must keep resolving. Prerendered as meta-refresh + canonical to the target. */

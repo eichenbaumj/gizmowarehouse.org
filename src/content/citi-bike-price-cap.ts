@@ -43,5 +43,5 @@ The cap covers members only. Pay-per-ride riders take 17% of all rides and pay w
 
 The contract ends in May 2029, and the city will have to decide how bike share works after that. Giving up a few million dollars a year, and leaning on Lyft's margin, bought riders about twice what the same money would have done as cash. The next contract can make that trade again, at a larger scale, and for the riders this one leaves out.
 
-The method, sources, and code are in the [methodology notes](/assets/citi-bike-price-cap-methodology.md).
+The method, sources, and code are in the [methodology notes](/gizmo/citi-bike-price-cap/methodology).
 `;

@@ -1,6 +1,6 @@
 # Citi Bike price cap (DRAFT) — source
 
-Source for [the gizmo](../../src/content/citi-bike-price-cap.ts) on the November 23, 2026 Citi Bike deal: rebuilds City Hall's $10,932,958 savings figure from the 2025 trip files, maps where the savings land, prices the city's side of the trade, and scores it on the grocery pieces' yardstick (benefit per public dollar). Methodology for readers: [`public/assets/citi-bike-price-cap-methodology.md`](../../public/assets/citi-bike-price-cap-methodology.md).
+Source for [the gizmo](../../src/content/citi-bike-price-cap.ts) on the November 23, 2026 Citi Bike deal: rebuilds City Hall's $10,932,958 savings figure from the 2025 trip files, maps where the savings land, prices the city's side of the trade, and scores it on the grocery pieces' yardstick (benefit per public dollar). Methodology for readers: [`public/assets/citi-bike-price-cap-methodology.md`](../../public/assets/citi-bike-price-cap-methodology.md), served as a page at /gizmo/citi-bike-price-cap/methodology (src/pages/CitiBikePriceCapMethodology.tsx).
 
 ## Run it
 

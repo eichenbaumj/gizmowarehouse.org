@@ -14,6 +14,9 @@ export interface Gizmo {
    * and the social (og:) title. Falls back to `title`. See src/lib/seo.ts.
    */
   seoTitle?: string;
+  /** Search <title> and snippet for the gizmo's /methodology page, when it has one. Fall back to generic copy. */
+  methodologySeoTitle?: string;
+  methodologyDescription?: string;
   /** One-line subhead rendered under the title on the detail page. */
   dek?: string;
   /**
@@ -52,13 +55,16 @@ export const gizmos: Gizmo[] = [
     date: "2026-12",
     summary:
       "Mayor Mamdani's Citi Bike price cap will save an estimated 20,000 to 50,000 members more than $100 a year. I rebuilt City Hall's $10.9M figure from every 2025 ride and priced what the city gave up.",
-    seoTitle: "Citi Bike's $3.65 E-Bike Cap: Who Saves and What NYC Gave Up",
+    seoTitle: "Mamdani's $3.65 Citi Bike Cap: Who Saves and What NYC Gave Up",
     metaDescription:
-      "NYC's $3.65 Citi Bike e-bike cap, checked against every 2025 ride: who saves, what the city gave up, and a calculator for your own riding.",
+      "Mayor Mamdani's Lyft deal caps Citi Bike member e-bike rides at $3.65. I checked it against every 2025 ride: who saves, what NYC gave up, and a calculator.",
+    methodologySeoTitle: "Citi Bike Cap Methodology: Revenue Share, Lyft Deal, Int. 656",
+    methodologyDescription:
+      "How I priced every 2025 Citi Bike ride under the $3.65 cap, what Lyft's revenue share to NYC was worth, and what the Council's $3 bill (Int. 656) does.",
     links: [
       {
-        label: "Methodology and sources (.md)",
-        url: "/assets/citi-bike-price-cap-methodology.md",
+        label: "Methodology and sources",
+        url: "/gizmo/citi-bike-price-cap/methodology",
       },
     ],
   },
