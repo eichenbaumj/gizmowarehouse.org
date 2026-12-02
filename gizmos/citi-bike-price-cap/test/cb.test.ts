@@ -54,6 +54,13 @@ describe("calculator", () => {
     const r = computeRider({ ...base, ridesPerYear: 100, avgMinutes: 45, sameLength: true, ebikeShare: 1 }, ratios);
     expect(r.savings).toBeCloseTo(100 * 8.5 - CB.bonusEbikeMinutes * CB.memberEbike2026, 6);
   });
+  it("reports the free minutes a member gives up, and none for pay-per-ride riders", () => {
+    const member = computeRider({ ...base, ridesPerYear: 100, avgMinutes: 45, sameLength: true, ebikeShare: 1 }, ratios);
+    expect(member.bonusLost).toBeCloseTo(CB.bonusEbikeMinutes * CB.memberEbike2026, 6);
+    expect(member.savings + member.bonusLost).toBeCloseTo(100 * 8.5, 6);
+    expect(computeRider({ ...base, ridesPerYear: 6 }, ratios).bonusLost).toBe(0);
+    expect(computeRider({ ...base, ebikeShare: 0 }, ratios).bonusLost).toBe(0);
+  });
   it("savings stop growing past 45 minutes", () => {
     const a = computeRider({ ...base, avgMinutes: 46, sameLength: true, ebikeShare: 1 }, ratios).savings;
     const b = computeRider({ ...base, avgMinutes: 70, sameLength: true, ebikeShare: 1 }, ratios).savings;

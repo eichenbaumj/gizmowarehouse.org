@@ -74,7 +74,8 @@ export interface RiderResult {
   deal: PlanCost[];
   bestNow: PlanCost;
   bestDeal: PlanCost;
-  savings: number;
+  savings: number; // net of the free minutes an annual member gives up
+  bonusLost: number; // value of the 60 free e-bike minutes this rider gives up (0 unless a member today)
   perRideDeal: number;
   ebikeRidesCapped: number; // share of the rider's e-bike rides that hit the cap under the deal, on their best plan
   minutesGrid: number[]; // billed minutes for each modeled ride
@@ -117,6 +118,7 @@ export function computeRider(i: RiderInputs, ratios: readonly number[]): RiderRe
     bestNow,
     bestDeal,
     savings: bestNow.total - bestDeal.total,
+    bonusLost: bestNow.plan === "member" ? bestNow.bonusCredit : 0,
     perRideDeal: n > 0 ? bestDeal.total / n : 0,
     ebikeRidesCapped: capped,
     minutesGrid: grid,

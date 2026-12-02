@@ -41,7 +41,10 @@ export default function CbCalc() {
   const band = s.rides <= 10 ? "few" : s.rides < 100 ? "some" : "lots";
   const typical = Math.round(data.meanMinutes);
   const saved = r.savings > 0.5;
-  const sameAnyway = !saved && s.rides > 0;
+  const lost = r.savings < -0.5; // short-ride members: the cap rarely applies and the free minutes go away
+  const sameAnyway = !saved && !lost && s.rides > 0;
+  // Every savings figure is net of the 60 free e-bike minutes members give up; say so wherever it applies.
+  const freeMinutes = r.bonusLost >= 0.5 ? fmtDollars(r.bonusLost) : null;
 
   const inputs = (
     <>
@@ -82,15 +85,24 @@ export default function CbCalc() {
       ? "Nothing changes for people who don't ride."
       : r.bestNow.plan === "reducedFare"
         ? `Reduced Fare e-bike rides cost 14 cents a minute, so the $3.65 cap only matters past 26 minutes.`
-        : sameAnyway
-          ? r.bestDeal.plan === "payPerRide"
-            ? "Pay-per-ride prices don't change, and at your number of rides a membership still doesn't pay off."
-            : "Your e-bike rides are short enough that the $3.65 cap rarely applies. Members also lose 60 free e-bike minutes a year."
-          : `${r.bestNow.plan === r.bestDeal.plan ? `${PLAN[r.bestDeal.plan]} is your cheapest plan either way.` : `${PLAN[r.bestNow.plan]} today, ${PLAN[r.bestDeal.plan].toLowerCase()} from January 19.`} ${fmtPct(r.ebikeRidesCapped)} of your e-bike rides hit the cap.`;
+        : lost
+          ? `Your e-bike rides are short enough that the $3.65 cap rarely applies, and members lose their 60 free e-bike minutes, worth ${freeMinutes ?? fmtDollars(-r.savings)} to you.`
+          : sameAnyway
+            ? r.bestDeal.plan === "payPerRide"
+              ? "Pay-per-ride prices don't change, and at your number of rides a membership still doesn't pay off."
+              : freeMinutes
+                ? `What the cap saves on your longer rides about cancels out the 60 free e-bike minutes members lose, worth ${freeMinutes} to you.`
+                : "Your e-bike rides are short enough that the $3.65 cap rarely applies."
+            : `${r.bestNow.plan === r.bestDeal.plan ? `${PLAN[r.bestDeal.plan]} is your cheapest plan either way.` : `${PLAN[r.bestNow.plan]} today, ${PLAN[r.bestDeal.plan].toLowerCase()} from January 19.`} ${fmtPct(r.ebikeRidesCapped)} of your e-bike rides hit the cap.${freeMinutes ? ` That's after the ${freeMinutes} in free e-bike minutes members lose.` : ""}`;
 
   const results = (
     <div className="space-y-5">
-      <Result big label={s.rides === 0 ? "With no rides" : "What you save in a year from January 19"} value={saved ? fmtDollars(r.savings) : "$0"} note={saveNote} />
+      <Result
+        big
+        label={s.rides === 0 ? "With no rides" : lost ? "What you lose in a year from January 19" : "What you save in a year from January 19"}
+        value={saved ? fmtDollars(r.savings) : lost ? `−${fmtDollars(-r.savings)}` : "$0"}
+        note={saveNote}
+      />
       {s.rides > 0 && (
         <div className="rounded-xl bg-vellum p-4">
           <div className="font-sans text-[13px] text-charcoal">Your Citi Bike year from January 19, all in</div>
