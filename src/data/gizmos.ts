@@ -51,7 +51,7 @@ export const gizmos: Gizmo[] = [
     categories: ["City Government", "NYC"],
     date: "2026-12",
     summary:
-      "Mayor Mamdani's deal with Lyft caps member e-bike rides at $3.65. I rebuilt City Hall's $10.9M savings figure from every 2025 ride, priced what the city gave up, and built a calculator for your own riding.",
+      "Mayor Mamdani's Citi Bike price cap will save an estimated 20,000 to 50,000 members more than $100 a year. I rebuilt City Hall's $10.9M figure from every 2025 ride and priced what the city gave up.",
     seoTitle: "Citi Bike's $3.65 E-Bike Cap: Who Saves and What NYC Gave Up",
     metaDescription:
       "NYC's $3.65 Citi Bike e-bike cap, checked against every 2025 ride: who saves, what the city gave up, and a calculator for your own riding.",

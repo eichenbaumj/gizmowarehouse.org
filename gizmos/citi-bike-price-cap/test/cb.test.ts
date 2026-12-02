@@ -105,7 +105,7 @@ describe("prose", () => {
     expect(new Set(tags)).toEqual(new Set(Object.keys(cbEmbeds)));
     for (const t of tags) expect(content.includes(`</${t}>`), t).toBe(true);
   });
-  it("quotes the pipeline's numbers", () => {
+  it("quotes the pipeline's numbers", async () => {
     const c = context as any;
     const want = [
       `${(c.member_ebike_rides_2025 / 1e6).toFixed(1)} million member e-bike rides`,
@@ -137,6 +137,10 @@ describe("prose", () => {
     expect(c.members_saving_over_100.stress_low).toBeGreaterThanOrEqual(20_000);
     expect(c.members_saving_over_100.stress_high).toBeLessThanOrEqual(50_000);
     expect(Math.round(c.members_saving_over_100.rides_needed / 50) * 50).toBe(300);
+    // The homepage card repeats the range (Joe, 2026-12-02).
+    const { gizmos } = await import("@/data/gizmos");
+    const card = gizmos.find((g) => g.slug === "citi-bike-price-cap");
+    expect(card?.summary.includes("an estimated 20,000 to 50,000 members more than $100 a year")).toBe(true);
     // The average-riding member: the calculator itself, at the 2025 member averages, rounds to the quoted figure.
     const memberRides = c.mix_2025.filter((r: any) => r.member_casual === "member").reduce((a: number, r: any) => a + r.n, 0);
     const avg = computeRider(
