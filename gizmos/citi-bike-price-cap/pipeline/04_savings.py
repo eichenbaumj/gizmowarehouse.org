@@ -176,6 +176,23 @@ def main() -> None:
         """
     ).fetchdf().iloc[0]
     out["commute"] = {k: float(v) for k, v in cm.items()}
+    # Where the savings sit by kind of trip: within Manhattan, within one other borough, across the Manhattan line
+    # (the old $5.40 cap applied), between two other boroughs, or no end station. Within-Manhattan rides carry the
+    # largest block of savings by volume; Manhattan-line rides save the most per ride despite the old cap.
+    kind = """CASE WHEN end_boro IS NULL THEN 'no_end' WHEN crosses THEN 'crosses_manhattan'
+                   WHEN start_boro = 'Manhattan' THEN 'within_manhattan' WHEN start_boro = end_boro THEN 'within_other_borough'
+                   ELSE 'between_other_boroughs' END"""
+    kd = con.execute(
+        f"""
+        WITH r AS (SELECT {sv} AS sav, {kind} AS kind FROM rides
+                   WHERE member_casual = 'member' AND rideable_type = 'electric_bike' AND {y2025})
+        SELECT kind, count(*) / sum(count(*)) OVER () AS ride_share, sum(sav) / sum(sum(sav)) OVER () AS savings_share,
+               sum(sav) / count(*) AS savings_per_ride
+        FROM r GROUP BY kind ORDER BY kind
+        """
+    ).fetchdf()
+    out["commute"]["by_kind"] = {row.kind: {"ride_share": float(row.ride_share), "savings_share": float(row.savings_share),
+                                            "savings_per_ride": float(row.savings_per_ride)} for row in kd.itertuples()}
 
     # Engine check against the operating reports' 2025 e-bike surcharge line.
     eb = con.execute(

@@ -55,7 +55,17 @@ A ride crosses Manhattan when exactly one of its two stations is in Manhattan.
 
 City Hall's figure falls between the two billing versions. Its "roughly five million rides" runs below the 6.1 to 6.6 million rides I count.
 
-**At the prices the freeze locks in.** The same 2025 rides at 2026 prices (27 cents, $5.40 Manhattan cap) against the deal: $14,404,990 a year across 7,482,421 rides, 29% of member e-bike rides. Rides over 30 minutes are 4% of rides and 38% of the savings.
+**At the prices the freeze locks in.** The same 2025 rides at 2026 prices (27 cents, $5.40 Manhattan cap) against the deal: $14,405,157 a year across 7,482,479 rides, 29% of member e-bike rides. Rides over 30 minutes are 4% of rides and 38% of the savings. Weekday rush hours (rides starting 6 to 9:59am or 4 to 7:59pm, Monday to Friday) are 42% of rides and 37% of the savings, about their share. By kind of trip:
+
+| Trip | Share of rides | Share of savings | Saving per ride |
+|---|---|---|---|
+| Within Manhattan | 57% | 45% | $0.44 |
+| Within one other borough | 31% | 24% | $0.42 |
+| Between Manhattan and another borough | 9% | 24% | $1.43 |
+| Between two other boroughs | 2% | 5% | $1.27 |
+| No end station | 0.3% | 2% | $3.48 |
+
+Rides within Manhattan carry the largest block of savings because most rides are there. Rides across the Manhattan line save the most per ride, because they run longer, even though the old $5.40 cap limits any one of them to $1.75.
 
 **What riders really paid.** At list prices, the 2025 e-bike rides in the files would have produced $117.3 million in per-minute fees (members and casual riders). Lyft's operating reports show $96.2 million in "Ebike Surcharges & Other Fees" for 2025, 82% of that. I am uncertain why. Reduced Fare members pay 12 to 14 cents a minute but appear as ordinary members in the trip files, members use ride credits and 60 free minutes, and the reports' revenue lines are preliminary. The realized savings figure scales list-price savings by 0.82: $11.8 million.
 

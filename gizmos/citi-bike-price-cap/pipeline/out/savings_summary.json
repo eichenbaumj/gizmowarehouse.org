@@ -1,51 +1,51 @@
 {
   "replication": {
     "rides": 26237109,
-    "savings": 11437347.100083318,
+    "savings": 11437347.100083355,
     "rides_saving": 6622833,
-    "fees_before": 73718730.8100039,
-    "fees_after": 62281383.71090761,
-    "fees_after_below_cap": 36849241.690002315,
+    "fees_before": 73718730.81000394,
+    "fees_after": 62281383.71090713,
+    "fees_after_below_cap": 36849241.69000229,
     "crossing_rides": 2422960,
     "no_end_rides": 76292
   },
   "replication_exact_seconds": {
     "rides": 26237109,
-    "savings": 10803671.806481604,
+    "savings": 10803671.806481408,
     "rides_saving": 6145064,
-    "fees_before": 70576867.44331463,
-    "fees_after": 59773195.63759039,
-    "fees_after_below_cap": 36010047.5402511,
+    "fees_before": 70576867.44331303,
+    "fees_after": 59773195.63758954,
+    "fees_after_below_cap": 36010047.54025129,
     "crossing_rides": 2422960,
     "no_end_rides": 76292
   },
   "replication_no_manhattan_rule": {
     "rides": 26237109,
-    "savings": 13853298.740175257,
+    "savings": 13853298.74017524,
     "rides_saving": 6622833,
-    "fees_before": 76134682.450004,
-    "fees_after": 62281383.710907325,
-    "fees_after_below_cap": 36849241.69000228,
+    "fees_before": 76134682.45000418,
+    "fees_after": 62281383.71090734,
+    "fees_after_below_cap": 36849241.69000234,
     "crossing_rides": 2422960,
     "no_end_rides": 76292
   },
   "replication_tax_inclusive": {
     "rides": 26237109,
-    "savings": 12452411.655215714,
+    "savings": 12452411.655215753,
     "rides_saving": 6622833,
-    "fees_before": 80261268.16939177,
-    "fees_after": 67808856.51525067,
-    "fees_after_below_cap": 40119611.889990024,
+    "fees_before": 80261268.1693918,
+    "fees_after": 67808856.51525015,
+    "fees_after_below_cap": 40119611.88999,
     "crossing_rides": 2422960,
     "no_end_rides": 76292
   },
   "forward_2025": {
     "rides": 26237109,
-    "savings": 14405157.469904715,
+    "savings": 14405157.469904685,
     "rides_saving": 7482479,
-    "fees_before": 79634506.04974395,
-    "fees_after": 65229348.58069128,
-    "fees_after_below_cap": 36558638.280795455,
+    "fees_before": 79634506.04974583,
+    "fees_after": 65229348.58069478,
+    "fees_after_below_cap": 36558638.280774206,
     "crossing_rides": 2422960,
     "no_end_rides": 76292
   },
@@ -78,11 +78,11 @@
   "months_2025_present": 12,
   "forward_latest12_unreconciled": {
     "rides": 27073842,
-    "savings": 15881367.229885517,
+    "savings": 15881367.229885573,
     "rides_saving": 8081228,
-    "fees_before": 84553111.43974718,
-    "fees_after": 68671744.21079306,
-    "fees_after_below_cap": 37470192.30076581,
+    "fees_before": 84553111.43974647,
+    "fees_after": 68671744.21079749,
+    "fees_after_below_cap": 37470192.30072017,
     "crossing_rides": 2539018,
     "no_end_rides": 82499,
     "months": [
@@ -106,16 +106,43 @@
   },
   "commute": {
     "rush_ride_share": 0.4166480003570515,
-    "rush_savings_share": 0.37334010830768805,
-    "repeat_pair_savings_share": 0.027176157894858166,
+    "rush_savings_share": 0.37334010830769665,
+    "repeat_pair_savings_share": 0.02717615789485835,
     "repeat_pairs": 1270.0,
-    "crossing_savings_share": 0.2405102781583369,
-    "crossing_ride_share": 0.09239131781822481
+    "crossing_savings_share": 0.2405102781583397,
+    "crossing_ride_share": 0.09239131781822481,
+    "by_kind": {
+      "between_other_boroughs": {
+        "ride_share": 0.02079108639598974,
+        "savings_share": 0.047961643004489185,
+        "savings_per_ride": 1.266539968982465
+      },
+      "crosses_manhattan": {
+        "ride_share": 0.09234858916811299,
+        "savings_share": 0.2405102781565918,
+        "savings_per_ride": 1.4298991440227005
+      },
+      "no_end": {
+        "ride_share": 0.002992059834031257,
+        "savings_share": 0.018949735229783576,
+        "savings_per_ride": 3.4772418888450063
+      },
+      "within_manhattan": {
+        "ride_share": 0.5692325324409789,
+        "savings_share": 0.45174793705336685,
+        "savings_per_ride": 0.43572100424969235
+      },
+      "within_other_borough": {
+        "ride_share": 0.3146357321608871,
+        "savings_share": 0.24083040655576857,
+        "savings_per_ride": 0.42024766290860105
+      }
+    }
   },
   "engine_check_2025": {
-    "member_ebike_fees": 73718730.81000383,
-    "casual_ebike_per_minute_fees": 43544982.03998705,
-    "total": 117263712.84999087,
+    "member_ebike_fees": 73718730.81000398,
+    "casual_ebike_per_minute_fees": 43544982.03998704,
+    "total": 117263712.84999102,
     "operating_reports_ebike_surcharges_and_other_fees": 96186451.26
   },
   "mix_2025": [
@@ -140,5 +167,5 @@
       "n": 26237109
     }
   ],
-  "member_ebike_mean_minutes_2025": 11.108951317797615
+  "member_ebike_mean_minutes_2025": 11.108951317797672
 }

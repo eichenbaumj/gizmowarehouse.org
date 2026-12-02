@@ -51753,9 +51753,9 @@ function encodeLocation(to) {
 const ABSOLUTE_URL_REGEX = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
 const lastmod = {
-	"/": "2026-11-23",
-	"/gizmo/citi-bike-price-cap": "2026-12-01",
-	"citi-bike-price-cap": "2026-12-01",
+	"/": "2026-12-02",
+	"/gizmo/citi-bike-price-cap": "2026-12-02",
+	"citi-bike-price-cap": "2026-12-02",
 	"/gizmo/data-center-utility-bills": "2026-11-24",
 	"data-center-utility-bills": "2026-11-24",
 	"/gizmo/hoyt-schermerhorn-crime-analysis": "2026-11-05",
@@ -51789,13 +51789,13 @@ const lastmod = {
 	"/gizmo/medicaid-work-requirements/methodology": "2026-06-25",
 	"/gizmo/public-private-compensation-comparison/methodology": "2026-06-23",
 	"/gizmo/data-center-utility-bills/methodology": "2026-11-24",
-	"/category/public-safety": "2026-11-23",
-	"/category/music": "2026-11-23",
-	"/category/using-ai": "2026-11-23",
-	"/category/city-government": "2026-11-23",
-	"/category/state-government": "2026-11-23",
-	"/category/healthcare-policy": "2026-11-23",
-	"/category/nyc": "2026-11-23"
+	"/category/public-safety": "2026-12-02",
+	"/category/music": "2026-12-02",
+	"/category/using-ai": "2026-12-02",
+	"/category/city-government": "2026-12-02",
+	"/category/state-government": "2026-12-02",
+	"/category/healthcare-policy": "2026-12-02",
+	"/category/nyc": "2026-12-02"
 };
 
 const SITE_URL = "https://gizmowarehouse.org";
@@ -93520,7 +93520,7 @@ Only 29% of member e-bike rides run long enough to get cheaper. Rides over half 
 
 At the prices the freeze locks in, the cap is worth about $14.4 million a year to members at list price. Lyft's monthly reports show it collected about 18% less for e-bike minutes in 2025 than list prices would produce, so the realized figure is probably closer to $11.8 million. Members also lose those 60 free minutes, worth up to $2.3 million a year in all. The median member saves around $15 to $65 a year, and members who mostly take short rides will lose about $16 a year.
 
-Long commutes aren't the main story. Weekday rush hours carry 42% of member e-bike rides and 37% of the savings. Rides between Manhattan and another borough already had a $5.40 cap, so a long bridge commute saves $1.75 a ride, not $8.50.
+Weekday rush hours carry 42% of member e-bike rides and 37% of the savings. Rides between Manhattan and another borough already had a $5.40 cap, so a long bridge commute saves $1.75 a ride, not $8.50. Rides that stay in Manhattan get the most, 45% of the savings.
 
 ## What it means for you
 

@@ -127,6 +127,11 @@ describe("prose", () => {
       `$${(c.replication_exact_seconds / 1e6).toFixed(1)} million to $${(c.replication.savings / 1e6).toFixed(1)} million`,
     ];
     for (const w of want) expect(content.includes(w), w).toBe(true);
+    // "Rides that stay in Manhattan get the most": within-Manhattan rides hold the largest share of savings of any
+    // kind of trip (Joe, 2026-12-02: rush hours get about their share, the biggest block is rides within Manhattan).
+    const kinds = c.commute.by_kind as Record<string, { savings_share: number }>;
+    expect(content.includes(`Rides that stay in Manhattan get the most, ${P(kinds.within_manhattan.savings_share)} of the savings`)).toBe(true);
+    for (const [k, v] of Object.entries(kinds)) if (k !== "within_manhattan") expect(v.savings_share, k).toBeLessThan(kinds.within_manhattan.savings_share);
     // "Nearly six in ten New Yorkers now live within a quarter mile of a station": just under 60%.
     expect(c.population_share_served).toBeGreaterThan(0.55);
     expect(c.population_share_served).toBeLessThan(0.6);
