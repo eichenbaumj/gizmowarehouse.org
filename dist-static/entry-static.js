@@ -93537,7 +93537,7 @@ The savings follow the riders. 59% start in Manhattan and 4% in the Bronx. Rides
 
 ## What the city paid
 
-Lyft pays the city a small share of Citi Bike revenue, $4.2 million in 2025, plus $1 million a year for the parking meters its docks replaced. The amended contract isn't public, but by the Mayor's description Lyft now keeps the first $5.25 million of the city's share and stops paying for the meters. The share is projected to stay under that line through 2029, so in practice the city collects nothing. The State Comptroller couldn't find the meter money deposited in four recent years, so it may be worth less. Lyft covers the rest out of a system that earned it $24.7 million in 2025.
+Lyft pays the city a small share of Citi Bike revenue, $4.2 million in 2025, plus $1 million a year for the parking meters its docks replaced. The amended contract isn't public, but by the Mayor's description Lyft now keeps the first $5.25 million of the city's share and stops paying for the meters. The share is projected to stay under that line through 2029, so in practice the city collects nothing. Lyft covers the rest out of a system that earned it $24.7 million in 2025.
 
 <cb-ledger></cb-ledger>
 
@@ -93545,7 +93545,7 @@ Lyft pays the city a small share of Citi Bike revenue, $4.2 million in 2025, plu
 
 The cap covers members only. Pay-per-ride riders take 17% of all rides and pay what they paid before. Nearly six in ten New Yorkers now live within a quarter mile of a station, though Staten Island still has none.
 
-The contract ends in May 2029, and the city will have to decide how bike share works after that. Giving up a few million dollars a year, and leaning on Lyft's margin, bought riders about twice what the same money would have done as cash. The next contract can make that trade again, at a larger scale, and for the riders this one leaves out.
+The contract ends in May 2029, and the city will have to decide how bike share works after that. Int. 656, a bill before the Council, would cap member rides at the subway fare for up to an hour. By my estimate, that would save members [about $4 million to $6 million a year](/gizmo/citi-bike-price-cap/methodology#what-int-656-would-add) more than the deal does. Giving up a few million dollars a year, and leaning on Lyft's margin, bought riders about twice what the same money would have done as cash. The next contract can make that trade again, at a larger scale, and for the riders this one leaves out.
 
 The method, sources, and code are in the [methodology notes](/gizmo/citi-bike-price-cap/methodology).
 `;

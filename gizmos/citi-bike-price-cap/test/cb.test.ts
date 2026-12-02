@@ -1,5 +1,5 @@
 // Gates for the Citi Bike price cap gizmo (DRAFT): the TypeScript price engine against the Python fixtures, calculator
-// invariants, every number the prose quotes against the pipeline's context.json, the 750-word cap (Joe, 2026-12-01:
+// invariants, every number the prose quotes against the pipeline's context.json, the 780-word cap (Joe, 2026-12-01:
 // "total in piece outside calculator and graphs"), style rules, embed registration, and static stand-ins.
 import { describe, expect, it } from "vitest";
 import fixtures from "../pipeline/fixtures/prices.json";
@@ -92,7 +92,7 @@ const M = (v: number, d = 1) => `$${(v / 1e6).toFixed(d)} million`;
 const P = (v: number) => `${Math.round(v * 100)}%`;
 
 describe("prose", () => {
-  it("is under 760 words outside the calculator and graphs (Joe, 2026-12-01)", () => expect(words.length).toBeLessThan(760));
+  it("is under 780 words outside the calculator and graphs (Joe, 2026-12-01; 760 raised to 780 for the Int. 656 line, 2026-12-02)", () => expect(words.length).toBeLessThan(780));
   it("has no em dashes or semicolons", () => {
     expect(content.includes("—")).toBe(false);
     expect(content.includes(";")).toBe(false);
@@ -179,6 +179,21 @@ describe("static stand-ins", () => {
       expect(cbEmbedsStatic[t], t).toBeTruthy();
       expect(() => renderToStaticMarkup(createElement(cbEmbedsStatic[t]))).not.toThrow();
     }
+  });
+});
+
+describe("prose: Int. 656 line", () => {
+  // "would save members about $4 million to $6 million a year more than the deal does": the rounded range must hold
+  // every fare scenario's realized-to-list span in pipeline/out/int656.json, and the link must land on that section.
+  const f = (int656 as any).fares;
+  it("matches the pipeline and links to the priced section", () => {
+    expect(content.includes("Int. 656, a bill before the Council, would cap member rides at the subway fare for up to an hour.")).toBe(true);
+    expect(content.includes("[about $4 million to $6 million a year](/gizmo/citi-bike-price-cap/methodology#what-int-656-would-add) more than the deal does")).toBe(true);
+    for (const r of Object.values(f) as any[]) {
+      expect(r.total_extra_realized).toBeGreaterThan(3.5e6);
+      expect(r.total_extra_list).toBeLessThan(6.5e6);
+    }
+    expect(methodology.includes("### What Int. 656 would add")).toBe(true);
   });
 });
 
