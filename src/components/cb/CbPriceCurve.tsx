@@ -63,7 +63,7 @@ export default function CbPriceCurve() {
           onChange={(v) => setPlan(v as Plan)}
           options={[
             { value: "member", label: "Annual member", sub: `$${CB.annualFee2026} a year` },
-            { value: "reducedFare", label: "Reduced Fare", sub: "$5 a month" },
+            { value: "reducedFare", label: "Reduced Fare", sub: "$60 a year" },
             { value: "payPerRide", label: "Pay per ride", sub: "$4.99 unlock" },
           ]}
         />
