@@ -175,8 +175,27 @@ def members_saving_over(dollars: float, fwd: dict, sav: dict, members: int, real
                 net = eb * per_ride * scale * mult - np.minimum(P.BONUS_EBIKE_MINUTES, eb * mean_min) * P.BY_NAME["deal"].member_ebike
                 counts.append(int((net > dollars).sum()))
                 medians.append(float(np.median(net)))
+
+    # Stress range (Joe, 2026-12-02, asked whether 10,000-20,000 holds): also far more concentrated riding (shapes 0.2
+    # and 0.3), and up to 40,000 Reduced Fare / Lyft Pink riders whose rides sit in the member ride counts but not in
+    # the annual-member denominator, which lowers rides per member. The prose range must hold across all of these.
+    stress = []
+    for extra in (0, 20_000, 40_000):
+        mean_x = member_rides / (sum(m25) / len(m25) + extra)
+        for scale in (1.0, realization):
+            for k in (0.2, 0.3, 0.5, 0.8, 1.2):
+                for sig in (0.0, 0.6):
+                    rng = np.random.default_rng(20261201)
+                    rides = rng.gamma(k, mean_x / k, members)
+                    mult = np.exp(rng.normal(-(sig**2) / 2, sig, members)) if sig else 1.0
+                    eb = rides * ebike_share
+                    net = eb * per_ride * scale * mult - np.minimum(P.BONUS_EBIKE_MINUTES, eb * mean_min) * P.BY_NAME["deal"].member_ebike
+                    stress.append(int((net > dollars).sum()))
+    # Rides a year a member needs to clear `dollars` at the average saving per ride and the average e-bike share.
+    rides_needed = (dollars + P.BONUS_EBIKE_MINUTES * P.BY_NAME["deal"].member_ebike) / (per_ride * ebike_share)
     return {"low": min(counts), "high": max(counts), "scenarios": counts, "mean_rides_per_member": mean_rides,
-            "median_net_low": min(medians), "median_net_high": max(medians)}
+            "median_net_low": min(medians), "median_net_high": max(medians),
+            "stress_low": min(stress), "stress_high": max(stress), "rides_needed": rides_needed}
 
 
 if __name__ == "__main__":

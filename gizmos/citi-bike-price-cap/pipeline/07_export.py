@@ -167,7 +167,7 @@ def main() -> None:
         "members_2026_09": led["annual_members_2026_09"],
         "commute": sav["commute"],
         "bridge_saving_at_45": P.ride_saving(45, P.BY_NAME["2026"], P.BY_NAME["deal"], crosses_manhattan=True),
-        "members_saving_over_100": {k: led["members_saving_over_100"][k] for k in ("low", "high")},
+        "members_saving_over_100": {k: led["members_saving_over_100"][k] for k in ("low", "high", "stress_low", "stress_high", "rides_needed")},
         "members_saving_over_250": {k: led["members_saving_over_250"][k] for k in ("low", "high")},
         # the median annual member's yearly net savings, min and max across the 12 riding-spread scenarios
         "median_member_net": {"low": led["members_saving_over_100"]["median_net_low"], "high": led["members_saving_over_100"]["median_net_high"]},
