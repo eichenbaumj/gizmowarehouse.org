@@ -39,6 +39,14 @@ describe("gizmo SEO fields", () => {
       expect(seo.title).toContain(gizmoSearchTitle(g));
     }
   });
+  // House style (Joe): officials always carry their title, "Mayor Mamdani" / "Governor Hochul", never a bare last
+  // name. Covers every search, social, and card string, since browser tabs and search results show these alone.
+  it.each(live.map((g) => [g.slug, g]))("%s titles and snippets never use a bare official's surname", (_slug, g) => {
+    const gz = g as any;
+    const text = [gz.title, gz.seoTitle, gz.metaDescription, gz.summary, gz.dek, gz.methodologySeoTitle, gz.methodologyDescription].filter(Boolean).join(" | ");
+    expect(text).not.toMatch(/(?<!Mayor )Mamdani/);
+    expect(text).not.toMatch(/(?<!Governor )Hochul/);
+  });
   it("17A's author and org urls point at the live firm site, never the dead 17a.co", () => {
     expect(FIRM_URL).toBe("https://www.group17a.com");
     const ld = JSON.stringify([homeSeo(), ...live.map(gizmoSeo)].map((s) => s.jsonLd));
