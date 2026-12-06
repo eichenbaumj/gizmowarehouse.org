@@ -1,5 +1,5 @@
 export default `
-Jews have been reading the Babylonian Talmud for 1,400 to 1,500 years. Some study it all day, every day. There is a mitzvah in Judaism, a literal one, to study Torah, and a persistent ethic that treats study as devotion: not a substitute for worship but a form of it, carried out by arguing with a text. I am proud of what that says about our faith. We are prone to arcane abstraction, contract law, and debate.
+Jews have been reading the Babylonian Talmud for roughly 1,500 years. Some study it all day, every day. There is a mitzvah in Judaism, a literal one, to study Torah, and a persistent ethic that treats study as devotion: not a substitute for worship but a form of it, carried out by arguing with a text. I am proud of what that says about our faith. We are prone to arcane abstraction, contract law, and debate.
 
 One common modern practice is Daf Yomi ("page of the day"). One double-sided page every day. It takes 2,711 days to get through the Talmud's roughly 5,400 pages.
 
