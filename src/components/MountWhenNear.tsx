@@ -25,6 +25,8 @@ interface MountWhenNearProps {
   marginScreens?: number;
   /** Screens of lag before unmounting (must exceed marginScreens). Default 3. */
   unmountMarginScreens?: number;
+  /** Placeholder text while unmounted. Default "Loading map…". */
+  placeholderLabel?: string;
 }
 
 export default function MountWhenNear({
@@ -32,6 +34,7 @@ export default function MountWhenNear({
   placeholderHeight = 1200,
   marginScreens = 1.5,
   unmountMarginScreens = 3,
+  placeholderLabel = "Loading map…",
 }: MountWhenNearProps) {
   // Read the gate once. Stable for the component's lifetime, so the early
   // return below never changes the hook order across renders.
@@ -42,6 +45,7 @@ export default function MountWhenNear({
       placeholderHeight={placeholderHeight}
       marginScreens={marginScreens}
       unmountMarginScreens={unmountMarginScreens}
+      placeholderLabel={placeholderLabel}
     >
       {children}
     </MountWhenNearObserved>
@@ -53,6 +57,7 @@ function MountWhenNearObserved({
   placeholderHeight,
   marginScreens,
   unmountMarginScreens,
+  placeholderLabel,
 }: Required<Omit<MountWhenNearProps, "children">> & { children: ReactNode }) {
   const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [mounted, setMounted] = useState(false);
@@ -126,7 +131,7 @@ function MountWhenNearObserved({
         children
       ) : (
         <div className="flex h-full min-h-[inherit] items-center justify-center py-16 font-sans text-xs uppercase tracking-[0.14em] text-slate-400">
-          Loading map…
+          {placeholderLabel}
         </div>
       )}
     </div>

@@ -4,7 +4,8 @@
 //
 // Tokens use the form {tokenName} or {tokenName:format} where format is one
 // of: "M" (millions, 1 decimal), "K" (thousands, no decimal), "%" (percent),
-// "n" (raw integer with thousands separators), "1dp" (one decimal), or "raw" (no formatting).
+// "n" (raw integer with thousands separators), "1dp" (one decimal), "2sf" (two significant figures with
+// thousands separators, for figures the prose gives as rough, e.g. 1,003.89 as "1,000"), or "raw" (no formatting).
 // Default format when omitted is "n".
 //
 // Lookup path: nested keys via dot notation. `{national.subject_count_strict:M}`
@@ -42,6 +43,8 @@ function formatValue(value: any, format: string): string {
       return String(value);
     case "1dp":
       return n.toFixed(1);
+    case "2sf":
+      return Number(n.toPrecision(2)).toLocaleString("en-US");
     case "n":
     default:
       return Math.round(n).toLocaleString("en-US");

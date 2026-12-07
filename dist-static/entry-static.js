@@ -189467,6 +189467,8 @@ function formatValue(value, format) {
       return String(value);
     case "1dp":
       return n.toFixed(1);
+    case "2sf":
+      return Number(n.toPrecision(2)).toLocaleString("en-US");
     case "n":
     default:
       return Math.round(n).toLocaleString("en-US");
