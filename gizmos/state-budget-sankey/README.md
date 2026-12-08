@@ -1,4 +1,4 @@
-# Where the State's Money Goes (state budget Sankey)
+# Budget Sankey for New Governors (state budget Sankey; was "Where the State's Money Goes")
 
 Source pipeline and checks for [the gizmo](../../src/content/state-budget-sankey.ts). Six enacted state budgets, each shown after the governor's vetoes, traced from fund source to policy area, agency, program, and line item.
 

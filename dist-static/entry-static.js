@@ -52012,11 +52012,11 @@ function categoryFromSlug(slug) {
 const gizmos = [
   {
     slug: "state-budget-sankey",
-    title: "Where the State's Money Goes",
+    title: "Budget Sankey for New Governors",
     categories: ["State Government"],
     date: "2026-12",
     summary: "Ohio, Texas, Wisconsin, Georgia, and Florida swear in new governors in January 2027. I put their enacted budgets, plus Virginia's, into one drill-down chart of 9,136 line items. In all six, state general fund money is under half the budget.",
-    seoTitle: "Where the State's Money Goes: Six State Budgets by Agency",
+    seoTitle: "Budget Sankey for New Governors: Six State Budgets by Agency",
     metaDescription: "Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.",
     dataContextUrl: "/data/state-budget-sankey/context.json"
   },

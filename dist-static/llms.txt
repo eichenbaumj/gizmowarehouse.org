@@ -17,7 +17,7 @@ Joe is a partner at 17A, a consulting firm serving state and local government. M
 
 ## Gizmos
 
-- [Where the State's Money Goes](/gizmo/state-budget-sankey) (2026-12): Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.
+- [Budget Sankey for New Governors](/gizmo/state-budget-sankey) (2026-12): Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.
 - [The Math on the Citi Bike Cap](/gizmo/citi-bike-price-cap) (2026-12): Mayor Mamdani's Lyft deal caps Citi Bike member e-bike rides at $3.65. I checked it against every 2025 ride: who saves, what NYC gave up, and a calculator.
 - [Do Data Centers Raise Your Electric Bill?](/gizmo/data-center-utility-bills) (2026-11): Probably not by more than 5%, and very unlikely by more than 10%. A test of household electricity prices at utilities that took on data centers. Code, plan and results (GitHub): https://github.com/eichenbaumj/gizmowarehouse.org/tree/main/gizmos/data-center-utility-bills
 - [The Trouble With Hoyt-Schermerhorn](/gizmo/hoyt-schermerhorn-crime-analysis) (2026-11): Downtown Brooklyn's Hoyt-Schermerhorn ranks second in NYC for violent complaints. A courthouse and a mall explain most of it. Street robbery never rose.
