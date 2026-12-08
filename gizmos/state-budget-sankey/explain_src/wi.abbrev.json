@@ -1,0 +1,63 @@
+{
+ "_about": "Wisconsin abbreviations. Fund-source codes are defined in Wis. Stat. s. 20.001 (2); they appear in line citations, not in names, so compose.py ships them only if a name ever uses one. PR-S, SEG-S and SEG-L are left out because the statute spells them with an em dash ('Program revenues [dash] service'), and the chart excludes PR-S and SEG-S. AIDS, HR (HR Academy, Inc.) and A-1/A-2 (transit tiers) appear in names as parts of proper names and are not expanded.",
+ "sources": {
+  "wi_stats_ch20": {
+   "doc": "Wisconsin Statutes, ch. 20 (Appropriations and Budget Management), 2023-24 statutes updated through 2025 Wis. Act 247, published Dec. 4, 2026",
+   "url": "https://docs.legis.wisconsin.gov/statutes/statutes/20.pdf",
+   "raw": [
+    "wi_stats_ch20.txt"
+   ]
+  },
+  "wi_bluebook_exec": {
+   "doc": "Wisconsin Blue Book 2025-2026 (Legislative Reference Bureau), Units of State Government: Executive",
+   "url": "https://docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/050_executive.pdf",
+   "raw": [
+    "wi_bluebook_2025_26_executive.txt"
+   ]
+  }
+ },
+ "terms": {
+  "GPR": {
+   "x": "general purpose revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (a): identified by the abbreviation GPR in s. 20.005",
+   "fix_case": false
+  },
+  "PR": {
+   "x": "program revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (b): identified by the abbreviation PR in s. 20.005",
+   "fix_case": false
+  },
+  "SEG": {
+   "x": "segregated fund revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (d): indicated by the abbreviation SEG in s. 20.005",
+   "fix_case": false
+  },
+  "PR-F": {
+   "x": "federal revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (e): federal revenues deposited as program revenues, shown by adding -F to PR",
+   "fix_case": false
+  },
+  "SEG-F": {
+   "x": "federal revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (e): federal revenues deposited as segregated revenues, shown by adding -F to SEG",
+   "fix_case": false
+  },
+  "BR": {
+   "x": "bond revenues",
+   "src": "wi_stats_ch20",
+   "loc": "s. 20.001 (2) (f)",
+   "fix_case": false
+  },
+  "UW": {
+   "x": "University of Wisconsin",
+   "src": "wi_bluebook_exec",
+   "loc": "Blue Book 2025-2026, University of Wisconsin System entry",
+   "fix_case": false
+  }
+ }
+}

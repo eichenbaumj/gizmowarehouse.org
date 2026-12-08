@@ -81,6 +81,7 @@ def parse_va() -> dict:
     # Aggregate base + amendments by (agency, program, service_area) so reductions net cleanly
     grouped: dict[tuple, dict] = {}
     excluded_passthroughs = 0.0
+    excluded_by_agency: dict[tuple, dict[str, float]] = {}
     for r in rows[22:]:
         acode = r[i_acode]
         if not acode:
@@ -102,7 +103,18 @@ def parse_va() -> dict:
         fgrp = str(r[i_fgrp] or "")
 
         if fgrp == "Internal Service":
+            # Removed from the chart, but recorded against the agency (by fund) so the agency
+            # check can rebuild the Act's printed agency total (chart + excluded + offsets).
             excluded_passthroughs += tot
+            ex = excluded_by_agency.setdefault(
+                (str(acode), aname, sec), {"gf": 0.0, "fed": 0.0, "oth": 0.0}
+            )
+            if gf_flag == "GF":
+                ex["gf"] += tot
+            elif fgrp == "Federal Trust":
+                ex["fed"] += tot
+            else:
+                ex["oth"] += tot
             continue
 
         key = (str(acode), aname, sec, pcode, pname, scode, sname)
@@ -149,7 +161,6 @@ def parse_va() -> dict:
         })
 
     net_all = sum(x["general_fund"] + x["federal_funds"] + x["other_funds"] for x in raw_lines)
-    gross_all = net_all + excluded_passthroughs
     # build_state_payload sets aside negative amounts so ribbons stay positive: whole lines
     # that net to zero or below, and negative fund parts inside lines that net positive.
     # Count them the same way so the notes state the total the chart shows.
@@ -161,6 +172,19 @@ def parse_va() -> dict:
         return tot if tot <= 0 else sum(p for p in parts if p < 0)
 
     neg_lines = sum(_neg(x) for x in raw_lines)
+    # Adjustment rows (not chart lines): internal-service amounts taken out of each agency.
+    # Appended after the chart lines so department names come from chart rows where both exist.
+    for (acode, aname, sec), ex in sorted(excluded_by_agency.items()):
+        raw_lines.append({
+            "adj": "excluded",
+            "dept_id": f"va-{acode}",
+            "dept_name": aname,
+            "policy_area": map_va_policy(sec, aname),
+            "general_fund": ex["gf"],
+            "federal_funds": ex["fed"],
+            "other_funds": ex["oth"],
+        })
+    gross_all = net_all + excluded_passthroughs
     shown_all = net_all - neg_lines
 
     meta = {

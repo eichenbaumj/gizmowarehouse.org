@@ -60,6 +60,13 @@ DOE_SUBDIVISIONS = {
     "VOCATIONAL REHABILITATION": "Vocational Rehabilitation",
     "BLIND SERVICES, DIVISION OF": "Blind Services, Division Of",
     "EARLY LEARNING SERVICES": "Early Learning Services",
+    # Unnumbered DOE budget entities with no "PROGRAM:" line. Without these the previous
+    # program stuck: the State Board of Education ($316.1M enrolled) was filed under Florida
+    # Colleges in Higher Education, and the Board of Governors under university E&G. The GAA's
+    # printed totals ("TOTAL: STATE BOARD OF EDUCATION", "TOTAL: BOARD OF GOVERNORS") and its
+    # Education Recap put the State Board under EDUCATION/OTHER, not FL COLLEGES.
+    "STATE BOARD OF EDUCATION": "State Board Of Education",
+    "BOARD OF GOVERNORS": "Board Of Governors",
 }
 
 FEDERAL_TRUST_KEYWORDS = (
@@ -144,7 +151,7 @@ def apply_fl_vetoes(raw_lines: list[dict]) -> dict[str, float]:
             raise RuntimeError(f"FL Specific Appropriation {spec} appears twice")
         by_spec[spec] = r
     vetoes, _back_of_bill, _grand = parse_fl_vetoes()
-    out = {"general_revenue": 0.0, "state_trust": 0.0, "federal_trust": 0.0, "trust_mixed": 0.0, "rows": 0}
+    out = {"general_revenue": 0.0, "state_trust": 0.0, "federal_trust": 0.0, "trust_mixed": 0.0, "rows": 0, "cuts": []}
     for v in vetoes:
         r = by_spec.get(v.spec_id)
         if r is None:
@@ -170,6 +177,19 @@ def apply_fl_vetoes(raw_lines: list[dict]) -> dict[str, float]:
             r["other_funds"] -= v.trust_funds - fed_cut
             out["federal_trust"] += fed_cut
             out["state_trust"] += v.trust_funds - fed_cut
+        else:
+            fed_cut = 0.0
+        # One adj='vetoed' row per veto, against the department the Specific Appropriation sits in,
+        # so the per-department vetoed sums add back to meta.vetoes_applied.
+        out["cuts"].append({
+            "adj": "vetoed",
+            "dept_id": r["dept_id"],
+            "dept_name": r["dept_name"],
+            "policy_area": r["policy_area"],
+            "general_fund": v.general_revenue,
+            "federal_funds": fed_cut,
+            "other_funds": v.trust_funds - fed_cut,
+        })
         out["rows"] += 1
     return out
 
@@ -311,7 +331,7 @@ def parse_fl() -> dict:
                 d_name = cur_dept_name
                 prog_up = cur_prog.upper()
                 if cur_dept_key == "EDUCATION, DEPARTMENT OF":
-                    if cur_subdiv in ("UNIVERSITIES, DIVISION OF", "FLORIDA COLLEGES, DIVISION OF") or any(
+                    if cur_subdiv in ("UNIVERSITIES, DIVISION OF", "FLORIDA COLLEGES, DIVISION OF", "BOARD OF GOVERNORS") or any(
                         kw in prog_up for kw in ["UNIVERSIT", "COLLEGE", "STUDENT FINANCIAL", "PRIVATE COLLEGES", "HIGHER"]
                     ):
                         p_area = "higher_ed"
@@ -394,6 +414,7 @@ def parse_fl() -> dict:
     }
     for r in raw_lines:
         r.pop("funds", None)
+    raw_lines.extend(vetoed["cuts"])
     return build_state_payload(meta=meta, raw_lines=raw_lines, notes=notes)
 
 

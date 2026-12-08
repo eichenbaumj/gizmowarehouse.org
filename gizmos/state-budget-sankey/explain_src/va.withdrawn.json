@@ -1,0 +1,17 @@
+{
+ "_about": "Nodes whose DPB text describes another agency's use of a shared program or service-area code. Found by the independent review, 2026-12-08 (review/REVIEW_2026-12-08.md, Round 4).",
+ "p:va-141-456": "AG's program holds only Medicaid fraud investigation; text is DMAS's Medicaid services",
+ "p:va-602-321": "DMAS node holds only payments for involuntary commitments; text is court case processing",
+ "p:va-601-430": "VDH node is WIC, chronic disease and injury prevention; text is state-operated facility care",
+ "p:va-236-430": "VCU node is technical support and administration; text is state-operated facility care",
+ "p:va-191-491": "Workers' Compensation node holds only crime victim compensation; text is low-income assistance",
+ "p:va-995-111": "Central Appropriations node holds only interest earnings; text is SCHEV's",
+ "p:va-181-552": "Labor and Industry node holds only labor law services; text is consumer protection",
+ "p:va-840-458": "Housing Commission node is a study commission; text is housing assistance programs",
+ "l:245-18602": "text names the Department of Education's Virtual Virginia initiative; SCHEV line is different",
+ "l:194-74106": "line is Statewide Building Management; DPB text for the code is reimbursing localities",
+ "l:751-45006": "administrative line of the Deaf and Hard-of-Hearing department; text is about regulating professions",
+ "l:606-45006": "administrative line of the Board for People with Disabilities; text is about regulating professions",
+ "p:va-121-146": "Governor's node is DEI services; text is culture, history and arts education",
+ "p:va-858-146": "Brown v. Board scholarship committee funds scholarships; text is culture, history and arts education"
+}

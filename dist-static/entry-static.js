@@ -51753,7 +51753,7 @@ function encodeLocation(to) {
 const ABSOLUTE_URL_REGEX = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
 const lastmod = {
-	"/": "2026-12-02",
+	"/": "2026-12-08",
 	"/gizmo/state-budget-sankey": "2026-12-08",
 	"state-budget-sankey": "2026-12-08",
 	"/gizmo/citi-bike-price-cap": "2026-12-02",
@@ -51792,13 +51792,13 @@ const lastmod = {
 	"/gizmo/public-private-compensation-comparison/methodology": "2026-06-23",
 	"/gizmo/data-center-utility-bills/methodology": "2026-11-24",
 	"/gizmo/citi-bike-price-cap/methodology": "2026-12-02",
-	"/category/public-safety": "2026-12-02",
-	"/category/music": "2026-12-02",
-	"/category/using-ai": "2026-12-02",
-	"/category/city-government": "2026-12-02",
-	"/category/state-government": "2026-12-02",
-	"/category/healthcare-policy": "2026-12-02",
-	"/category/nyc": "2026-12-02"
+	"/category/public-safety": "2026-12-08",
+	"/category/music": "2026-12-08",
+	"/category/using-ai": "2026-12-08",
+	"/category/city-government": "2026-12-08",
+	"/category/state-government": "2026-12-08",
+	"/category/healthcare-policy": "2026-12-08",
+	"/category/nyc": "2026-12-08"
 };
 
 const SITE_URL = "https://gizmowarehouse.org";
@@ -93579,7 +93579,7 @@ Transportation shows the difference best. Texas pays for highways from the State
 
 Click an agency to zoom in. The Ohio Department of Medicaid ({oh_medicaid_all}) splits into {oh_medicaid_gf} from the general fund, {oh_medicaid_fed} federal, and {oh_medicaid_other} from dedicated funds, the largest being the hospital franchise fee ({oh_hff}). Ohio runs {oh_grf_fed} of the federal share through its General Revenue Fund, so the GRF bar in that view reads {oh_mcd_grf} even though only {oh_medicaid_gf} of it is state money.
 
-**Compare & Tradeoffs** sets up to four agencies or programs side by side and shows how deep the cuts elsewhere would go to pay for a new general fund initiative.
+Most clicks also say what that item pays for, summarized from official text. **GF Tradeoffs** shows how deep the cuts elsewhere would go to pay for a new general fund initiative.
 
 ## Sources and definitions
 
@@ -189093,6 +189093,11 @@ const states$1 = [
 		excluded_passthroughs: 28342035112,
 		gross_bill_total: 200692832360,
 		offsets_total: 0,
+		adj_totals: {
+			excluded: 28342035112,
+			vetoed: 0,
+			offsets: 0
+		},
 		dept_count: 97,
 		program_count: 189,
 		line_item_count: 1142
@@ -189129,6 +189134,11 @@ const states$1 = [
 		excluded_passthroughs: 3002917970,
 		gross_bill_total: 341171353364.94,
 		offsets_total: 0,
+		adj_totals: {
+			excluded: 3002917970,
+			vetoed: 0,
+			offsets: 0
+		},
 		dept_count: 223,
 		program_count: 416,
 		line_item_count: 1152
@@ -189147,22 +189157,27 @@ const states$1 = [
 		enacted_date: "2025-07-03",
 		population: 5960975,
 		note_figures: {
-			lfb_table1_gap: 7915900
+			lfb_table1_gap: 2600000
 		},
 		gf_definition: "General Purpose Revenue (GPR) per 2025 Wisconsin Act 15 (§ 20.005(3)).",
-		scope_note: "Post-veto Chapter 20 appropriations schedule ($108.16B net of $2.40B internal service PR-S/SEG-S; $110.56B gross; excludes separate compensation reserves).",
+		scope_note: "Post-veto Chapter 20 appropriations schedule ($108.16B net of $2.41B internal service PR-S/SEG-S; $110.57B gross; excludes separate compensation reserves).",
 		source_name: "Wisconsin Legislature (2025 Act 15, § 20.005(3))",
 		source_url: "https://docs.legis.wisconsin.gov/2025/related/acts/15",
-		total_all_funds: 108160020700,
+		total_all_funds: 108160060700,
 		total_general_fund: 45688820300,
 		total_federal_funds: 33654312300,
-		total_other_funds: 28816888100,
-		excluded_passthroughs: 2403554900,
-		gross_bill_total: 110563575600,
+		total_other_funds: 28816928100,
+		excluded_passthroughs: 2408830800,
+		gross_bill_total: 110568891500,
 		offsets_total: 0,
+		adj_totals: {
+			excluded: 2408830800,
+			vetoed: 0,
+			offsets: 0
+		},
 		dept_count: 55,
 		program_count: 129,
-		line_item_count: 1355
+		line_item_count: 1356
 	},
 	{
 		abbr: "GA",
@@ -189190,6 +189205,11 @@ const states$1 = [
 		excluded_passthroughs: 5794163087,
 		gross_bill_total: 76560588996,
 		offsets_total: 0,
+		adj_totals: {
+			excluded: 5794163087,
+			vetoed: 14812054,
+			offsets: 0
+		},
 		dept_count: 51,
 		program_count: 367,
 		line_item_count: 765
@@ -189229,8 +189249,13 @@ const states$1 = [
 		excluded_passthroughs: 0,
 		gross_bill_total: 113801517909,
 		offsets_total: 0,
+		adj_totals: {
+			excluded: 0,
+			vetoed: 659997501,
+			offsets: 0
+		},
 		dept_count: 34,
-		program_count: 189,
+		program_count: 191,
 		line_item_count: 3486
 	},
 	{
@@ -189263,6 +189288,11 @@ const states$1 = [
 		excluded_passthroughs: 5410584732,
 		gross_bill_total: 203531715585,
 		offsets_total: -24409004,
+		adj_totals: {
+			excluded: 5410584732,
+			vetoed: 0,
+			offsets: -24409004
+		},
 		dept_count: 181,
 		program_count: 460,
 		line_item_count: 1235

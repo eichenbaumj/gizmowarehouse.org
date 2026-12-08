@@ -1,0 +1,329 @@
+{
+ "_about": "Florida abbreviations in agency, program and line names (and two used only in plain sentences: SMMC, CCRC). Expansions are spelled out in the named source. Not flagged because the title-cased form is an ordinary English word, though every FL name use is the acronym: FLAIR, PACE, TEACH, GATE, FACT, SHIP, SNAP, PIE, SCRAP, REVAMP, JAG, PIP. No official expansion found in the downloaded sources: NCHIP, NARIP, DPI.",
+ "sources": {
+  "fl_gaa": {
+   "doc": "Enrolled HB 5001-E, General Appropriations Act for FY 2026-27 (proviso text)",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/BillText/er/PDF",
+   "raw": [
+    "fl_hb5001e_enacted.txt"
+   ]
+  },
+  "fl_lrpp_commerce": {
+   "doc": "Department of Commerce, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28219&DocType=PDF",
+   "raw": [
+    "fl_lrpp_commerce.txt"
+   ]
+  },
+  "fl_lrpp_dms": {
+   "doc": "Department of Management Services, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28279&DocType=PDF",
+   "raw": [
+    "fl_lrpp_dms.txt"
+   ]
+  },
+  "fl_lrpp_dep": {
+   "doc": "Department of Environmental Protection, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28237&DocType=PDF",
+   "raw": [
+    "fl_lrpp_dep.txt"
+   ]
+  },
+  "fl_lrpp_oag": {
+   "doc": "Department of Legal Affairs and Attorney General, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28267&DocType=PDF",
+   "raw": [
+    "fl_lrpp_oag.txt"
+   ]
+  },
+  "fl_lrpp_ahca": {
+   "doc": "Agency for Health Care Administration, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28198&DocType=PDF",
+   "raw": [
+    "fl_lrpp_ahca.txt"
+   ]
+  },
+  "fl_lrpp_jac": {
+   "doc": "Justice Administrative Commission, Long-Range Program Plan, Fiscal Years 2024-25 through 2028-29 (Florida Fiscal Portal)",
+   "url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28258&DocType=PDF",
+   "raw": [
+    "fl_lrpp_jac.txt"
+   ]
+  }
+ },
+ "terms": {
+  "NWRDC": {
+   "x": "Northwest Regional Data Center",
+   "src": "fl_gaa",
+   "loc": "GAA text line 962",
+   "fix_case": true
+  },
+  "CERP": {
+   "x": "Comprehensive Everglades Restoration Plan",
+   "src": "fl_gaa",
+   "loc": "GAA text line 26067",
+   "fix_case": true
+  },
+  "CEPP": {
+   "x": "Central Everglades Planning Project",
+   "src": "fl_gaa",
+   "loc": "GAA text line 25975",
+   "fix_case": true
+  },
+  "NPS": {
+   "x": "Non-Point Source",
+   "src": "fl_gaa",
+   "loc": "GAA text line 27008",
+   "fix_case": true
+  },
+  "HFC": {
+   "x": "Housing Finance Corporation",
+   "src": "fl_gaa",
+   "loc": "GAA text line 33368",
+   "fix_case": true
+  },
+  "WAP": {
+   "x": "Weatherization Assistance Program",
+   "src": "fl_gaa",
+   "loc": "GAA text line 45236",
+   "fix_case": true
+  },
+  "FX": {
+   "x": "Florida Health Care Connection",
+   "src": "fl_gaa",
+   "loc": "GAA text line 5997",
+   "fix_case": true
+  },
+  "SCOP": {
+   "x": "Small County Outreach Program",
+   "src": "fl_gaa",
+   "loc": "GAA text line 30100",
+   "fix_case": true
+  },
+  "FSFN": {
+   "x": "Florida Safe Families Network",
+   "src": "fl_gaa",
+   "loc": "GAA text line 8521",
+   "fix_case": true
+  },
+  "WIC": {
+   "x": "Women, Infants and Children",
+   "src": "fl_gaa",
+   "loc": "GAA text line 11828",
+   "fix_case": true
+  },
+  "HOPWA": {
+   "x": "Housing Opportunities for Persons with AIDS",
+   "src": "fl_gaa",
+   "loc": "GAA text line 12167",
+   "fix_case": true
+  },
+  "FAMU": {
+   "x": "Florida Agricultural and Mechanical University",
+   "src": "fl_gaa",
+   "loc": "GAA text line 5026",
+   "fix_case": true
+  },
+  "CORTNE": {
+   "x": "Centralized Online Reporting, Tracking, and Notification Enterprise",
+   "src": "fl_gaa",
+   "loc": "GAA text line 11352",
+   "fix_case": true
+  },
+  "SART": {
+   "x": "State Agricultural Response Team",
+   "src": "fl_gaa",
+   "loc": "GAA text line 24755",
+   "fix_case": true
+  },
+  "WERP": {
+   "x": "Western Everglades Restoration Project",
+   "src": "fl_gaa",
+   "loc": "fl_gaa",
+   "fix_case": true
+  },
+  "LERRDS": {
+   "x": "Lands, Easements, Right of Ways, Relocations, and Disposals",
+   "src": "fl_gaa",
+   "loc": "fl_gaa",
+   "fix_case": true
+  },
+  "OSG": {
+   "x": "Sewer Overflow and Stormwater Reuse Municipal Grants",
+   "src": "fl_gaa",
+   "loc": "GAA text line 27134",
+   "fix_case": true
+  },
+  "CAMA": {
+   "x": "Coastal and Aquatic Managed Areas",
+   "src": "fl_gaa",
+   "loc": "GAA text line 28145",
+   "fix_case": true
+  },
+  "IFAS": {
+   "x": "Institute of Food and Agricultural Sciences",
+   "src": "fl_gaa",
+   "loc": "GAA text line 299",
+   "fix_case": true
+  },
+  "CDBG": {
+   "x": "Community Development Block Grant",
+   "src": "fl_gaa",
+   "loc": "GAA text line 32284",
+   "fix_case": true
+  },
+  "LIHEAP": {
+   "x": "Low Income Home Energy Assistance Program",
+   "src": "fl_lrpp_commerce",
+   "loc": "fl_lrpp_commerce text line 3895",
+   "fix_case": true
+  },
+  "FIBRS": {
+   "x": "Florida Incident Based Reporting System",
+   "src": "fl_gaa",
+   "loc": "GAA text line 22042",
+   "fix_case": true
+  },
+  "ECIRTS": {
+   "x": "Enterprise Client Information and Registration Tracking System",
+   "src": "fl_gaa",
+   "loc": "GAA text line 44341",
+   "fix_case": true
+  },
+  "FEMC": {
+   "x": "Florida Engineering Management Corporation",
+   "src": "fl_gaa",
+   "loc": "GAA text line 31403",
+   "fix_case": true
+  },
+  "DMS": {
+   "x": "Department of Management Services",
+   "src": "fl_lrpp_dms",
+   "loc": "fl_lrpp_dms text line 120",
+   "fix_case": true
+  },
+  "FEFP": {
+   "x": "Florida Education Finance Program",
+   "src": "fl_gaa",
+   "loc": "GAA text line 208",
+   "fix_case": true
+  },
+  "HIV": {
+   "x": "Human Immunodeficiency Virus",
+   "src": "fl_gaa",
+   "loc": "GAA text line 12022",
+   "fix_case": true
+  },
+  "EAA": {
+   "x": "Everglades Agricultural Area",
+   "src": "fl_lrpp_dep",
+   "loc": "fl_lrpp_dep text line 1147",
+   "fix_case": true
+  },
+  "MFLS": {
+   "x": "Minimum Flows and Levels",
+   "src": "fl_gaa",
+   "loc": "GAA text line 25811",
+   "fix_case": true
+  },
+  "FWCC": {
+   "x": "Fish and Wildlife Conservation Commission",
+   "src": "fl_gaa",
+   "loc": "GAA text line 29",
+   "fix_case": true
+  },
+  "RICO": {
+   "x": "Racketeer Influenced and Corrupt Organization",
+   "src": "fl_lrpp_oag",
+   "loc": "fl_lrpp_oag text line 3471",
+   "fix_case": true
+  },
+  "CPI": {
+   "x": "Consumer Price Index",
+   "src": "fl_gaa",
+   "loc": "GAA text line 11860",
+   "fix_case": true
+  },
+  "DOE": {
+   "x": "Department of Education",
+   "src": "fl_lrpp_commerce",
+   "loc": "fl_lrpp_commerce text line 1659"
+  },
+  "SMMC": {
+   "x": "Statewide Medicaid Managed Care",
+   "src": "fl_lrpp_ahca",
+   "loc": "fl_lrpp_ahca text line 800"
+  },
+  "CCRC": {
+   "x": "Capital Collateral Regional Counsel",
+   "src": "fl_lrpp_jac",
+   "loc": "fl_lrpp_jac text line 351"
+  },
+  "FLAIR": {
+   "x": "Florida Accounting Information Resource",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (FLAIR)",
+   "fix_case": true
+  },
+  "PACE": {
+   "x": "Program of All-Inclusive Care for the Elderly",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (PACE)",
+   "fix_case": true
+  },
+  "TEACH": {
+   "x": "Training, Education, and Clinicals in Health",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (TEACH)",
+   "fix_case": true
+  },
+  "SCRAP": {
+   "x": "Small County Resurface Assistance Program",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (SCRAP)",
+   "fix_case": true
+  },
+  "GATE": {
+   "x": "Graduation Alternative to Traditional Education",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (GATE)",
+   "fix_case": true
+  },
+  "FACT": {
+   "x": "Florida Assertive Community Treatment",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (FACT)",
+   "fix_case": true
+  },
+  "SHIP": {
+   "x": "State Housing Initiatives Partnership",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (SHIP)",
+   "fix_case": true
+  },
+  "SNAP": {
+   "x": "Supplemental Nutrition Assistance Program",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (SNAP)",
+   "fix_case": true
+  },
+  "PIE": {
+   "x": "Prison Industry Enhancement",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (PIE)",
+   "fix_case": true
+  },
+  "JAG": {
+   "x": "Justice Assistance Grant",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (JAG)",
+   "fix_case": true
+  },
+  "REVAMP": {
+   "x": "Readiness Center Revitalization and Modernization Program",
+   "src": "fl_gaa",
+   "loc": "GAA, the line name that ends (REVAMP)",
+   "fix_case": true
+  }
+ }
+}

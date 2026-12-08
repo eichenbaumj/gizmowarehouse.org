@@ -1,0 +1,690 @@
+{
+ "_about": "Ohio abbreviations in agency, fund-group and line names. Expansions are as printed in the named source; loc gives the PDF page where the expansion first appears (the acronym itself may be introduced elsewhere). None needs fix_case: LSC's workbook keeps acronyms in capitals. Terms that appear only in quotes, not in names, are listed too: they are the expansions the plain sentences use, and compose.py ships only the terms that occur in names.",
+ "sources": {
+  "oh_cobli": {
+   "doc": "LSC, Catalog of Budget Line Items (COBLI), 2026 edition (H.B. 96 of the 136th G.A.)",
+   "url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2026-catalog-of-budget-line-items.pdf",
+   "raw": [
+    "oh_cobli_2026.txt"
+   ]
+  },
+  "oh_obm_fund_groups": {
+   "doc": "OBM, Executive Budget for Fiscal Years 2026-2027, \"The State's Budget Fund Groups\" (p. 17)",
+   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_finance_1/meetings/cmte_h_finance_1_2025-02-04-1030_15/submissions/fy2026-27obmbluebook.pdf",
+   "raw": [
+    "oh_obm_bluebook_fy2026_27_p17.txt"
+   ]
+  },
+  "oh_obm_bluebook": {
+   "doc": "OBM, Executive Budget for Fiscal Years 2026-2027 (Blue Book)",
+   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_finance_1/meetings/cmte_h_finance_1_2025-02-04-1030_15/submissions/fy2026-27obmbluebook.pdf",
+   "raw": [
+    "oh_obm_bluebook_fy2026_27.txt"
+   ]
+  },
+  "oh_gb_doh": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Ohio Department of Health",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-doh-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_doh.txt"
+   ]
+  },
+  "oh_gb_acc": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Accountancy Board of Ohio",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-acc-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_acc.txt"
+   ]
+  },
+  "oh_gb_edu": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Department of Education and Workforce",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_edu.txt"
+   ]
+  },
+  "oh_gb_mcd": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Ohio Department of Medicaid",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mcd-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_mcd.txt"
+   ]
+  },
+  "oh_gb_dps": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Ohio Department of Public Safety",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dps-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_dps.txt"
+   ]
+  },
+  "oh_gb_ust": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Petroleum Underground Storage Tank Release Compensation Board",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ust-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_ust.txt"
+   ]
+  },
+  "oh_gb_pub": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Office of the Ohio Public Defender",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pub-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_pub.txt"
+   ]
+  },
+  "oh_gb_age": {
+   "doc": "LSC Greenbook, LBO Analysis of Enacted Budget (H.B. 96): Ohio Department of Aging",
+   "url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-age-greenbook-as-enacted-136th-general-assembly.pdf",
+   "raw": [
+    "oh_gb_age.txt"
+   ]
+  }
+ },
+ "terms": {
+  "GRF": {
+   "x": "General Revenue Fund",
+   "src": "oh_obm_fund_groups",
+   "loc": "Executive Budget p. 17, General Revenue",
+   "fix_case": false
+  },
+  "DPF": {
+   "x": "Dedicated Purpose Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "SLF": {
+   "x": "State Lottery Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "RDF": {
+   "x": "Revenue Distribution Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HSF": {
+   "x": "Highway Safety Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 333 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BRD": {
+   "x": "Bond Research and Development Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 228 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "FCE": {
+   "x": "Facilities Establishment Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 226 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CPF": {
+   "x": "Capital Projects Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 64 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DSF": {
+   "x": "Debt Service Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 684 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "FED": {
+   "x": "Federal Fund Group",
+   "src": "oh_cobli",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "AIDS": {
+   "x": "acquired immune deficiency syndrome",
+   "src": "oh_gb_doh",
+   "loc": "PDF p. 11 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "AMVETS": {
+   "x": "American Veterans",
+   "src": "oh_cobli",
+   "loc": "PDF p. 730 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ATL": {
+   "x": "Analytical Toxicology Laboratory",
+   "src": "oh_cobli",
+   "loc": "PDF p. 62 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BCI": {
+   "x": "Bureau of Criminal Investigation",
+   "src": "oh_cobli",
+   "loc": "PDF p. 70 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BCIRS": {
+   "x": "Bureau of Criminal Investigation Records System",
+   "src": "oh_cobli",
+   "loc": "PDF p. 70 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BMV": {
+   "x": "Bureau of Motor Vehicles",
+   "src": "oh_cobli",
+   "loc": "PDF p. 342 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BSD": {
+   "x": "Business Services Division",
+   "src": "oh_cobli",
+   "loc": "PDF p. 200 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "C&DD": {
+   "x": "construction and demolition debris",
+   "src": "oh_cobli",
+   "loc": "PDF p. 57 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CAT": {
+   "x": "commercial activity tax",
+   "src": "oh_cobli",
+   "loc": "PDF p. 658 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CDBG": {
+   "x": "Community Development Block Grant",
+   "src": "oh_cobli",
+   "loc": "PDF p. 200 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CLA": {
+   "x": "Court of Claims",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CPA": {
+   "x": "certified public accountant",
+   "src": "oh_gb_acc",
+   "loc": "PDF p. 2 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CSV": {
+   "x": "Commission on Service and Volunteerism",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ECMH": {
+   "x": "Early Childhood Mental Health",
+   "src": "oh_cobli",
+   "loc": "PDF p. 101 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "EDCS": {
+   "x": "Enterprise Data Center Solutions",
+   "src": "oh_cobli",
+   "loc": "PDF p. 15 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ELC": {
+   "x": "Epidemiology and Laboratory Capacity",
+   "src": "oh_cobli",
+   "loc": "PDF p. 352 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "EMA": {
+   "x": "Emergency Management Agency",
+   "src": "oh_cobli",
+   "loc": "PDF p. 33 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "EMS": {
+   "x": "emergency medical services",
+   "src": "oh_cobli",
+   "loc": "PDF p. 357 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ESEA": {
+   "x": "Elementary and Secondary Education Act",
+   "src": "oh_gb_edu",
+   "loc": "PDF p. 35 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "FQHC": {
+   "x": "federally qualified health center",
+   "src": "oh_cobli",
+   "loc": "PDF p. 325 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HAI/AR": {
+   "x": "Healthcare Associated Infections and Antibiotic Resistance",
+   "src": "oh_cobli",
+   "loc": "PDF p. 353 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HAVA": {
+   "x": "Help America Vote Act",
+   "src": "oh_cobli",
+   "loc": "PDF p. 675 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HEAP": {
+   "x": "Home Energy Assistance Program",
+   "src": "oh_cobli",
+   "loc": "PDF p. 238 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HIC": {
+   "x": "health insuring corporation",
+   "src": "oh_gb_mcd",
+   "loc": "PDF p. 22 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HIV": {
+   "x": "human immunodeficiency virus",
+   "src": "oh_gb_doh",
+   "loc": "PDF p. 11 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HOME": {
+   "x": "HOME Investment Partnerships Program",
+   "src": "oh_cobli",
+   "loc": "PDF p. 240 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ICF/IID": {
+   "x": "Intermediate Care Facilities for Individuals with Intellectual Disabilities",
+   "src": "oh_cobli",
+   "loc": "PDF p. 245 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "IT": {
+   "x": "information technology",
+   "src": "oh_cobli",
+   "loc": "PDF p. 28 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "LEC": {
+   "x": "Lake Erie Commission",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "LSTA": {
+   "x": "Library Services and Technology Act",
+   "src": "oh_cobli",
+   "loc": "PDF p. 471 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "LWCF": {
+   "x": "Land and Water Conservation Fund",
+   "src": "oh_cobli",
+   "loc": "PDF p. 492 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "MARCS": {
+   "x": "Multi-Agency Radio Communication System",
+   "src": "oh_cobli",
+   "loc": "PDF p. 15 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "NARUC": {
+   "x": "National Association of Regulatory Utility Commissioners",
+   "src": "oh_cobli",
+   "loc": "PDF p. 632 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "NRRI": {
+   "x": "National Regulatory Research Institute",
+   "src": "oh_cobli",
+   "loc": "PDF p. 632 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "NRD": {
+   "x": "natural resource damage",
+   "src": "oh_cobli",
+   "loc": "PDF p. 540 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OAKS": {
+   "x": "Ohio Administrative Knowledge System",
+   "src": "oh_cobli",
+   "loc": "PDF p. 16 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OARRS": {
+   "x": "Ohio Automated Rx Reporting System",
+   "src": "oh_cobli",
+   "loc": "PDF p. 581 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OIU": {
+   "x": "Ohio Investigative Unit",
+   "src": "oh_gb_dps",
+   "loc": "PDF p. 2 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OMVI": {
+   "x": "operating a motor vehicle while under the influence of alcohol or drugs",
+   "src": "oh_cobli",
+   "loc": "PDF p. 77 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OSHIIP": {
+   "x": "Ohio Senior Health Insurance Information Program",
+   "src": "oh_cobli",
+   "loc": "PDF p. 414 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "RAPIDS": {
+   "x": "Regionally Aligned Priorities in Delivering Skills",
+   "src": "oh_obm_bluebook",
+   "loc": "PDF p. 340 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "SARA": {
+   "x": "Superfund Amendments and Reauthorization Act",
+   "src": "oh_cobli",
+   "loc": "PDF p. 550 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "STABLE": {
+   "x": "State Achieving a Better Life Experience",
+   "src": "oh_cobli",
+   "loc": "PDF p. 723 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "STARS": {
+   "x": "State Taxation Accounting and Revenue System",
+   "src": "oh_cobli",
+   "loc": "PDF p. 16 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "STEM": {
+   "x": "science, technology, engineering, and mathematics",
+   "src": "oh_gb_edu",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "TANF": {
+   "x": "Temporary Assistance for Needy Families",
+   "src": "oh_cobli",
+   "loc": "PDF p. 145 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "UNESCO": {
+   "x": "United Nations Educational, Scientific, and Cultural Organization",
+   "src": "oh_cobli",
+   "loc": "PDF p. 406 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "UST": {
+   "x": "underground storage tank",
+   "src": "oh_gb_ust",
+   "loc": "PDF p. 1 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BEAD": {
+   "x": "Broadband Equity, Access, and Deployment",
+   "src": "oh_cobli",
+   "loc": "PDF p. 236 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODNR": {
+   "x": "Ohio Department of Natural Resources",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DEW": {
+   "x": "Ohio Department of Education and Workforce",
+   "src": "oh_cobli",
+   "loc": "PDF p. 142 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OSSB": {
+   "x": "Ohio State School for the Blind",
+   "src": "oh_cobli",
+   "loc": "PDF p. 188 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OSD": {
+   "x": "Ohio School for the Deaf",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DODD": {
+   "x": "Ohio Department of Developmental Disabilities",
+   "src": "oh_cobli",
+   "loc": "PDF p. 141 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODHE": {
+   "x": "Ohio Department of Higher Education",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODH": {
+   "x": "Ohio Department of Health",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODJFS": {
+   "x": "Ohio Department of Job and Family Services",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DCY": {
+   "x": "Ohio Department of Children and Youth",
+   "src": "oh_cobli",
+   "loc": "PDF p. 101 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DEV": {
+   "x": "Department of Development",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "PUCO": {
+   "x": "Public Utilities Commission of Ohio",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "BEMC": {
+   "x": "Broadcast Educational Media Commission",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DBH": {
+   "x": "Ohio Department of Behavioral Health",
+   "src": "oh_cobli",
+   "loc": "PDF p. 490 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "LSC": {
+   "x": "Legislative Service Commission",
+   "src": "oh_cobli",
+   "loc": "PDF p. 2 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "PWC": {
+   "x": "Public Works Commission",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OPD": {
+   "x": "Ohio Public Defender Commission",
+   "src": "oh_gb_pub",
+   "loc": "PDF p. 1 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODM": {
+   "x": "Ohio Department of Medicaid",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CSRAB": {
+   "x": "Capitol Square Review and Advisory Board",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OBM": {
+   "x": "Office of Budget and Management",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "SOS": {
+   "x": "Secretary of State",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "TOS": {
+   "x": "Treasurer of State",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODOT": {
+   "x": "Ohio Department of Transportation",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "SCIP": {
+   "x": "State Capital Improvement Program",
+   "src": "oh_cobli",
+   "loc": "PDF p. 563 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "SPBR": {
+   "x": "State Personnel Board of Review",
+   "src": "oh_cobli",
+   "loc": "PDF p. 310 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "WPCLF": {
+   "x": "Water Pollution Control Loan Fund",
+   "src": "oh_cobli",
+   "loc": "PDF p. 550 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "IRP": {
+   "x": "International Registration Plan",
+   "src": "oh_cobli",
+   "loc": "PDF p. 659 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OSU": {
+   "x": "The Ohio State University",
+   "src": "oh_cobli",
+   "loc": "PDF p. 61 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "VR": {
+   "x": "vocational rehabilitation",
+   "src": "oh_cobli",
+   "loc": "PDF p. 192 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "DD": {
+   "x": "developmental disabilities",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ADAMHS": {
+   "x": "alcohol, drug addiction, and mental health services",
+   "src": "oh_cobli",
+   "loc": "PDF p. 95 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "CDJFS": {
+   "x": "county departments of job and family services",
+   "src": "oh_cobli",
+   "loc": "PDF p. 420 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ESC": {
+   "x": "educational service centers",
+   "src": "oh_cobli",
+   "loc": "PDF p. 75 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "LEA": {
+   "x": "local education agencies",
+   "src": "oh_cobli",
+   "loc": "PDF p. 276 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "VLT": {
+   "x": "video lottery terminal",
+   "src": "oh_cobli",
+   "loc": "PDF p. 279 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OTC": {
+   "x": "Ohio Technical Centers",
+   "src": "oh_cobli",
+   "loc": "PDF p. 365 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "OOD": {
+   "x": "Opportunities for Ohioans with Disabilities",
+   "src": "oh_cobli",
+   "loc": "PDF p. 6 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "ODBES": {
+   "x": "Ohio Deaf and Blind Education Services",
+   "src": "oh_cobli",
+   "loc": "PDF p. 4 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "MBD": {
+   "x": "Minority Business Development",
+   "src": "oh_cobli",
+   "loc": "PDF p. 196 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "HEI": {
+   "x": "Higher Education Information",
+   "src": "oh_cobli",
+   "loc": "PDF p. 362 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "PASSPORT": {
+   "x": "Pre-Admission Screening System Providing Options and Resources Today",
+   "src": "oh_gb_age",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "PACE": {
+   "x": "Program for All-Inclusive Care for the Elderly",
+   "src": "oh_gb_age",
+   "loc": "PDF p. 3 (first place the expansion is printed)",
+   "fix_case": false
+  },
+  "EPA": {
+   "x": "Environmental Protection Agency",
+   "src": "oh_cobli",
+   "loc": "PDF p. 5 (first place the expansion is printed)",
+   "fix_case": false
+  }
+ }
+}

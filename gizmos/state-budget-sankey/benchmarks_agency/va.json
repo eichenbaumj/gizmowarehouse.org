@@ -1,0 +1,2398 @@
+{
+ "state": "VA",
+ "document": "Virginia Acts of Assembly, 2026 Special Session I, Chapter 1 (HB 30), Part 1: Operating Expenses",
+ "short_doc": "Chapter 1 (HB 30) agency totals",
+ "url": "https://budget.lis.virginia.gov/get/budget/5311/HB30/",
+ "kind": "official_printed",
+ "tol_usd": 2,
+ "basis": {
+  "all": [
+   "chart",
+   "excluded",
+   "offsets"
+  ],
+  "gf": [
+   "chart",
+   "offsets"
+  ],
+  "fed": [
+   "chart",
+   "offsets"
+  ],
+  "oth": [
+   "chart",
+   "excluded",
+   "offsets"
+  ]
+ },
+ "note": "Printed per-agency totals in the enacted Act (LIS Chapter 1 PDF), FY 2027 + FY 2028, whole dollars. parse_va.py reads DPB's Chapter 1 workbook, not this file. The Act counts internal-service charges inside the billing agencies (added back from adj.excluded) and nets negative GF amounts the chart sets aside (added back from adj.offsets). Extraction asserts fund groups = agency total, Grand Totals = parts, and agency totals = printed Part 1 total in both years.",
+ "rows": [
+  {
+   "printed_name": "General Assembly of Virginia",
+   "locator": "PDF p. 16, heading 'GENERAL ASSEMBLY OF VIRGINIA (101)', 'Total for' line: FY 2027 $67,619,627 + FY 2028 $69,666,116; Fund Sources: General $67,619,627 / $69,666,116",
+   "values": {
+    "all": 137285743,
+    "gf": 137285743,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-100",
+    "va-101"
+   ],
+   "note": "Item 1 appropriates the General Assembly as one agency; DPB's workbook splits it into the Senate (100) and House of Delegates (101)."
+  },
+  {
+   "printed_name": "Auditor of Public Accounts",
+   "locator": "PDF p. 17, heading 'AUDITOR OF PUBLIC ACCOUNTS (133)', 'Total for' line: FY 2027 $17,994,047 + FY 2028 $17,994,047; Fund Sources: General $15,841,049 / $15,841,049; Special $2,152,998 / $2,152,998",
+   "values": {
+    "all": 35988094,
+    "gf": 31682098,
+    "fed": 0,
+    "oth": 4305996
+   },
+   "dept_ids": [
+    "va-133"
+   ]
+  },
+  {
+   "printed_name": "Commission on the Virginia Alcohol Safety Action Program",
+   "locator": "PDF p. 17, heading 'COMMISSION ON THE VIRGINIA ALCOHOL SAFETY ACTION PROGRAM (413)', 'Total for' line: FY 2027 $2,993,392 + FY 2028 $2,993,392; Fund Sources: Special $2,993,392 / $2,993,392",
+   "values": {
+    "all": 5986784,
+    "gf": 0,
+    "fed": 0,
+    "oth": 5986784
+   },
+   "dept_ids": [
+    "va-413"
+   ]
+  },
+  {
+   "printed_name": "Division of Capitol Police",
+   "locator": "PDF p. 18, heading 'DIVISION OF CAPITOL POLICE (961)', 'Total for' line: FY 2027 $17,465,347 + FY 2028 $17,465,347; Fund Sources: General $17,465,347 / $17,465,347",
+   "values": {
+    "all": 34930694,
+    "gf": 34930694,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-961"
+   ]
+  },
+  {
+   "printed_name": "Division of Legislative Automated Systems",
+   "locator": "PDF p. 18, heading 'DIVISION OF LEGISLATIVE AUTOMATED SYSTEMS (109)', 'Total for' line: FY 2027 $7,292,016 + FY 2028 $7,292,016; Fund Sources: General $7,004,435 / $7,004,435; Special $287,581 / $287,581",
+   "values": {
+    "all": 14584032,
+    "gf": 14008870,
+    "fed": 0,
+    "oth": 575162
+   },
+   "dept_ids": [
+    "va-109"
+   ]
+  },
+  {
+   "printed_name": "Division of Legislative Services",
+   "locator": "PDF p. 19, heading 'DIVISION OF LEGISLATIVE SERVICES (107)', 'Total for' line: FY 2027 $10,220,270 + FY 2028 $10,220,270; Fund Sources: General $10,200,243 / $10,200,243; Special $20,027 / $20,027",
+   "values": {
+    "all": 20440540,
+    "gf": 20400486,
+    "fed": 0,
+    "oth": 40054
+   },
+   "dept_ids": [
+    "va-107"
+   ]
+  },
+  {
+   "printed_name": "Dr. Martin Luther King, Jr. Memorial Commission",
+   "locator": "PDF p. 19, heading 'Dr. Martin Luther King, Jr. Memorial Commission (845)', 'Total for' line: FY 2027 $100,426 + FY 2028 $100,426; Fund Sources: General $100,426 / $100,426",
+   "values": {
+    "all": 200852,
+    "gf": 200852,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-845"
+   ]
+  },
+  {
+   "printed_name": "Joint Commission on Technology and Science",
+   "locator": "PDF p. 20, heading 'Joint Commission on Technology and Science (847)', 'Total for' line: FY 2027 $486,878 + FY 2028 $461,878; Fund Sources: General $486,878 / $461,878",
+   "values": {
+    "all": 948756,
+    "gf": 948756,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-847"
+   ]
+  },
+  {
+   "printed_name": "Commissioners for the Promotion of Uniformity of Legislation in the United States",
+   "locator": "PDF p. 20, heading 'Commissioners for the Promotion of Uniformity of Legislation in the United States (145)', 'Total for' line: FY 2027 $105,148 + FY 2028 $105,148; Fund Sources: General $105,148 / $105,148",
+   "values": {
+    "all": 210296,
+    "gf": 210296,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-145"
+   ]
+  },
+  {
+   "printed_name": "Virginia Code Commission",
+   "locator": "PDF p. 20, heading 'Virginia Code Commission (108)', 'Total for' line: FY 2027 $93,380 + FY 2028 $93,380; Fund Sources: General $69,362 / $69,362; Special $24,018 / $24,018",
+   "values": {
+    "all": 186760,
+    "gf": 138724,
+    "fed": 0,
+    "oth": 48036
+   },
+   "dept_ids": [
+    "va-108"
+   ]
+  },
+  {
+   "printed_name": "Virginia Freedom of Information Advisory Council",
+   "locator": "PDF p. 20, heading 'Virginia Freedom of Information Advisory Council (834)', 'Total for' line: FY 2027 $548,372 + FY 2028 $548,372; Fund Sources: General $548,372 / $548,372",
+   "values": {
+    "all": 1096744,
+    "gf": 1096744,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-834"
+   ]
+  },
+  {
+   "printed_name": "Virginia Housing Commission",
+   "locator": "PDF p. 21, heading 'Virginia Housing Commission (840)', 'Total for' line: FY 2027 $510,883 + FY 2028 $510,883; Fund Sources: General $510,883 / $510,883",
+   "values": {
+    "all": 1021766,
+    "gf": 1021766,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-840"
+   ]
+  },
+  {
+   "printed_name": "Brown v. Board of Education Scholarship Committee",
+   "locator": "PDF p. 21, heading 'Brown v. Board of Education Scholarship Committee (858)', 'Total for' line: FY 2027 $1,025,326 + FY 2028 $1,025,326; Fund Sources: General $1,025,326 / $1,025,326",
+   "values": {
+    "all": 2050652,
+    "gf": 2050652,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-858"
+   ]
+  },
+  {
+   "printed_name": "Virginia Conflict of Interest and Ethics Advisory Council",
+   "locator": "PDF p. 21, heading 'Virginia Conflict of Interest and Ethics Advisory Council (876)', 'Total for' line: FY 2027 $972,593 + FY 2028 $972,593; Fund Sources: General $972,593 / $972,593",
+   "values": {
+    "all": 1945186,
+    "gf": 1945186,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-876"
+   ]
+  },
+  {
+   "printed_name": "Virginia-Israel Advisory Board",
+   "locator": "PDF p. 21, heading 'Virginia-Israel Advisory Board (330)', 'Total for' line: FY 2027 $316,655 + FY 2028 $316,655; Fund Sources: General $316,655 / $316,655",
+   "values": {
+    "all": 633310,
+    "gf": 633310,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-330"
+   ]
+  },
+  {
+   "printed_name": "Commission on the May 31, 2019 Virginia Beach Mass Shooting",
+   "locator": "PDF p. 23, heading 'Commission on the May 31, 2019 Virginia Beach Mass Shooting (879)', 'Total for' line: FY 2027 $38,512 + FY 2028 $38,512; Fund Sources: General $38,512 / $38,512",
+   "values": {
+    "all": 77024,
+    "gf": 77024,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-879"
+   ]
+  },
+  {
+   "printed_name": "Commission to Study Slavery and Subsequent De Jure and De Facto Racial and Economic Discrimination Against African Americans",
+   "locator": "PDF p. 23, heading 'Americans (880)', 'Total for' line: FY 2027 $94,213 + FY 2028 $94,213; Fund Sources: General $94,213 / $94,213",
+   "values": {
+    "all": 188426,
+    "gf": 188426,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-880"
+   ]
+  },
+  {
+   "printed_name": "Chesapeake Bay Commission",
+   "locator": "PDF p. 23, heading 'CHESAPEAKE BAY COMMISSION (842)', 'Total for' line: FY 2027 $385,467 + FY 2028 $385,467; Fund Sources: General $385,467 / $385,467",
+   "values": {
+    "all": 770934,
+    "gf": 770934,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-842"
+   ]
+  },
+  {
+   "printed_name": "Joint Commission on Health Care",
+   "locator": "PDF p. 24, heading 'JOINT COMMISSION ON HEALTH CARE (844)', 'Total for' line: FY 2027 $1,440,057 + FY 2028 $1,440,057; Fund Sources: General $1,440,057 / $1,440,057",
+   "values": {
+    "all": 2880114,
+    "gf": 2880114,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-844"
+   ]
+  },
+  {
+   "printed_name": "Behavioral Health Commission",
+   "locator": "PDF p. 24, heading 'BEHAVIORAL HEALTH COMMISSION (882)', 'Total for' line: FY 2027 $797,940 + FY 2028 $797,940; Fund Sources: General $797,940 / $797,940",
+   "values": {
+    "all": 1595880,
+    "gf": 1595880,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-882"
+   ]
+  },
+  {
+   "printed_name": "Virginia Commission on Youth",
+   "locator": "PDF p. 24, heading 'VIRGINIA COMMISSION ON YOUTH (839)', 'Total for' line: FY 2027 $505,201 + FY 2028 $505,201; Fund Sources: General $505,201 / $505,201",
+   "values": {
+    "all": 1010402,
+    "gf": 1010402,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-839"
+   ]
+  },
+  {
+   "printed_name": "Virginia State Crime Commission",
+   "locator": "PDF p. 25, heading 'VIRGINIA STATE CRIME COMMISSION (142)', 'Total for' line: FY 2027 $2,033,782 + FY 2028 $2,033,782; Fund Sources: General $1,896,288 / $1,896,288; Federal Trust $137,494 / $137,494",
+   "values": {
+    "all": 4067564,
+    "gf": 3792576,
+    "fed": 274988,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-142"
+   ]
+  },
+  {
+   "printed_name": "Commission on Electric Utility Regulation",
+   "locator": "PDF p. 26, heading 'COMMISSION ON ELECTRIC UTILITY REGULATION (863)', 'Total for' line: FY 2027 $691,123 + FY 2028 $891,123; Fund Sources: General $691,123 / $891,123",
+   "values": {
+    "all": 1582246,
+    "gf": 1582246,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-863"
+   ]
+  },
+  {
+   "printed_name": "American Revolution 250 Commission",
+   "locator": "PDF p. 27, heading 'AMERICAN REVOLUTION 250 COMMISSION (883)', 'Total for' line: FY 2027 $44,700 + FY 2028 $44,700; Fund Sources: General $44,700 / $44,700",
+   "values": {
+    "all": 89400,
+    "gf": 89400,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-883"
+   ]
+  },
+  {
+   "printed_name": "Joint Legislative Audit and Review Commission",
+   "locator": "PDF p. 31, heading 'JOINT LEGISLATIVE AUDIT AND REVIEW COMMISSION (110)', 'Total for' line: FY 2027 $6,363,479 + FY 2028 $6,363,479; Fund Sources: General $6,214,575 / $6,214,575; Trust and Agency $148,904 / $148,904",
+   "values": {
+    "all": 12726958,
+    "gf": 12429150,
+    "fed": 0,
+    "oth": 297808
+   },
+   "dept_ids": [
+    "va-110"
+   ]
+  },
+  {
+   "printed_name": "Virginia Commission                    on Intergovernmental Cooperation",
+   "locator": "PDF p. 31, heading 'VIRGINIA COMMISSION ON INTERGOVERNMENTAL COOPERATION (105)', 'Total for' line: FY 2027 $960,012 + FY 2028 $960,012; Fund Sources: General $960,012 / $960,012",
+   "values": {
+    "all": 1920024,
+    "gf": 1920024,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-105"
+   ]
+  },
+  {
+   "printed_name": "Legislative Department Reversion Clearing Account",
+   "locator": "PDF p. 32, heading 'LEGISLATIVE DEPARTMENT REVERSION CLEARING ACCOUNT (102)', 'Total for' line: FY 2027 $710,315 + FY 2028 $710,315; Fund Sources: General $710,315 / $710,315",
+   "values": {
+    "all": 1420630,
+    "gf": 1420630,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-102"
+   ]
+  },
+  {
+   "printed_name": "Supreme Court",
+   "locator": "PDF p. 36, heading 'SUPREME COURT (111)', 'Total for' line: FY 2027 $85,667,210 + FY 2028 $86,743,405; Fund Sources: General $75,085,527 / $76,161,722; Special $303,655 / $303,655; Dedicated Special Revenue $8,963,283 / $8,963,283; Federal Trust $1,314,745 / $1,314,745",
+   "values": {
+    "all": 172410615,
+    "gf": 151247249,
+    "fed": 2629490,
+    "oth": 18533876
+   },
+   "dept_ids": [
+    "va-111"
+   ]
+  },
+  {
+   "printed_name": "Court of Appeals of Virginia",
+   "locator": "PDF p. 37, heading 'Court of Appeals of Virginia (125)', 'Total for' line: FY 2027 $30,240,833 + FY 2028 $29,764,053; Fund Sources: General $30,240,833 / $29,764,053",
+   "values": {
+    "all": 60004886,
+    "gf": 60004886,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-125"
+   ]
+  },
+  {
+   "printed_name": "Circuit Courts",
+   "locator": "PDF p. 39, heading 'Circuit Courts (113)', 'Total for' line: FY 2027 $145,110,502 + FY 2028 $144,046,277; Fund Sources: General $145,110,502 / $144,046,277",
+   "values": {
+    "all": 289156779,
+    "gf": 289156779,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-113"
+   ]
+  },
+  {
+   "printed_name": "General District Courts",
+   "locator": "PDF p. 40, heading 'General District Courts (114)', 'Total for' line: FY 2027 $184,813,813 + FY 2028 $184,805,613; Fund Sources: General $184,813,813 / $184,805,613",
+   "values": {
+    "all": 369619426,
+    "gf": 369619426,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-114"
+   ]
+  },
+  {
+   "printed_name": "Juvenile and Domestic Relations District Courts",
+   "locator": "PDF p. 41, heading 'Juvenile and Domestic Relations District Courts (115)', 'Total for' line: FY 2027 $132,367,488 + FY 2028 $132,685,516; Fund Sources: General $132,367,488 / $132,685,516",
+   "values": {
+    "all": 265053004,
+    "gf": 265053004,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-115"
+   ]
+  },
+  {
+   "printed_name": "Combined District Courts",
+   "locator": "PDF p. 41, heading 'Combined District Courts (116)', 'Total for' line: FY 2027 $18,962,514 + FY 2028 $18,962,514; Fund Sources: General $18,962,514 / $18,962,514",
+   "values": {
+    "all": 37925028,
+    "gf": 37925028,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-116"
+   ]
+  },
+  {
+   "printed_name": "Magistrate System",
+   "locator": "PDF p. 41, heading 'Magistrate System (103)', 'Total for' line: FY 2027 $43,774,146 + FY 2028 $43,774,146; Fund Sources: General $43,774,146 / $43,774,146",
+   "values": {
+    "all": 87548292,
+    "gf": 87548292,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-103"
+   ]
+  },
+  {
+   "printed_name": "Board of Bar Examiners",
+   "locator": "PDF p. 42, heading 'BOARD OF BAR EXAMINERS (233)', 'Total for' line: FY 2027 $1,989,100 + FY 2028 $1,989,100; Fund Sources: Special $1,989,100 / $1,989,100",
+   "values": {
+    "all": 3978200,
+    "gf": 0,
+    "fed": 0,
+    "oth": 3978200
+   },
+   "dept_ids": [
+    "va-233"
+   ]
+  },
+  {
+   "printed_name": "Judicial Inquiry and Review Commission",
+   "locator": "PDF p. 42, heading 'JUDICIAL INQUIRY AND REVIEW COMMISSION (112)', 'Total for' line: FY 2027 $847,456 + FY 2028 $847,456; Fund Sources: General $847,456 / $847,456",
+   "values": {
+    "all": 1694912,
+    "gf": 1694912,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-112"
+   ]
+  },
+  {
+   "printed_name": "Indigent Defense Commission",
+   "locator": "PDF p. 43, heading 'INDIGENT DEFENSE COMMISSION (848)', 'Total for' line: FY 2027 $98,481,234 + FY 2028 $98,481,234; Fund Sources: General $93,595,773 / $93,595,773; Special $4,885,461 / $4,885,461",
+   "values": {
+    "all": 196962468,
+    "gf": 187191546,
+    "fed": 0,
+    "oth": 9770922
+   },
+   "dept_ids": [
+    "va-848"
+   ]
+  },
+  {
+   "printed_name": "Virginia Criminal Sentencing Commission",
+   "locator": "PDF p. 44, heading 'VIRGINIA CRIMINAL SENTENCING COMMISSION (160)', 'Total for' line: FY 2027 $1,953,582 + FY 2028 $1,953,582; Fund Sources: General $1,883,564 / $1,883,564; Special $70,018 / $70,018",
+   "values": {
+    "all": 3907164,
+    "gf": 3767128,
+    "fed": 0,
+    "oth": 140036
+   },
+   "dept_ids": [
+    "va-160"
+   ]
+  },
+  {
+   "printed_name": "Virginia State Bar",
+   "locator": "PDF p. 45, heading 'VIRGINIA STATE BAR (117)', 'Total for' line: FY 2027 $36,384,464 + FY 2028 $36,384,464; Fund Sources: General $9,228,003 / $9,228,003; Special $8,350,000 / $8,350,000; Dedicated Special Revenue $18,806,461 / $18,806,461",
+   "values": {
+    "all": 72768928,
+    "gf": 18456006,
+    "fed": 0,
+    "oth": 54312922
+   },
+   "dept_ids": [
+    "va-117"
+   ]
+  },
+  {
+   "printed_name": "Office of the Governor",
+   "locator": "PDF p. 47, heading 'OFFICE OF THE GOVERNOR (121)', 'Total for' line: FY 2027 $13,164,717 + FY 2028 $13,164,717; Fund Sources: General $12,932,593 / $12,932,593; Commonwealth Transportation $232,124 / $232,124",
+   "values": {
+    "all": 26329434,
+    "gf": 25865186,
+    "fed": 0,
+    "oth": 464248
+   },
+   "dept_ids": [
+    "va-121"
+   ]
+  },
+  {
+   "printed_name": "Lieutenant Governor",
+   "locator": "PDF p. 48, heading 'LIEUTENANT GOVERNOR (119)', 'Total for' line: FY 2027 $624,875 + FY 2028 $624,875; Fund Sources: General $624,875 / $624,875",
+   "values": {
+    "all": 1249750,
+    "gf": 1249750,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-119"
+   ]
+  },
+  {
+   "printed_name": "Attorney General and Department of Law",
+   "locator": "PDF p. 51, heading 'ATTORNEY GENERAL AND DEPARTMENT OF LAW (141)', 'Total for' line: FY 2027 $91,705,616 + FY 2028 $92,690,587; Fund Sources: General $53,276,016 / $54,260,987; Special $25,994,714 / $25,994,714; Dedicated Special Revenue $500,000 / $500,000; Federal Trust $11,934,886 / $11,934,886",
+   "values": {
+    "all": 184396203,
+    "gf": 107537003,
+    "fed": 23869772,
+    "oth": 52989428
+   },
+   "dept_ids": [
+    "va-141"
+   ]
+  },
+  {
+   "printed_name": "Division of Debt Collection",
+   "locator": "PDF p. 52, heading 'Division of Debt Collection (143)', 'Total for' line: FY 2027 $3,782,779 + FY 2028 $3,782,779; Fund Sources: Special $3,782,779 / $3,782,779",
+   "values": {
+    "all": 7565558,
+    "gf": 0,
+    "fed": 0,
+    "oth": 7565558
+   },
+   "dept_ids": [
+    "va-143"
+   ]
+  },
+  {
+   "printed_name": "Secretary of the Commonwealth",
+   "locator": "PDF p. 52, heading 'SECRETARY OF THE COMMONWEALTH (166)', 'Total for' line: FY 2027 $4,258,152 + FY 2028 $4,258,152; Fund Sources: General $3,650,089 / $3,650,089; Dedicated Special Revenue $608,063 / $608,063",
+   "values": {
+    "all": 8516304,
+    "gf": 7300178,
+    "fed": 0,
+    "oth": 1216126
+   },
+   "dept_ids": [
+    "va-166"
+   ]
+  },
+  {
+   "printed_name": "Office of the State Inspector General",
+   "locator": "PDF p. 54, heading 'OFFICE OF THE STATE INSPECTOR GENERAL (147)', 'Total for' line: FY 2027 $9,154,452 + FY 2028 $9,154,452; Fund Sources: General $6,448,432 / $6,448,432; Special $282,390 / $282,390; Commonwealth Transportation $2,423,630 / $2,423,630",
+   "values": {
+    "all": 18308904,
+    "gf": 12896864,
+    "fed": 0,
+    "oth": 5412040
+   },
+   "dept_ids": [
+    "va-147"
+   ]
+  },
+  {
+   "printed_name": "Interstate Organization Contributions",
+   "locator": "PDF p. 54, heading 'INTERSTATE ORGANIZATION CONTRIBUTIONS (921)', 'Total for' line: FY 2027 $250,933 + FY 2028 $250,933; Fund Sources: General $250,933 / $250,933",
+   "values": {
+    "all": 501866,
+    "gf": 501866,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-921"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Administration",
+   "locator": "PDF p. 55, heading 'SECRETARY OF ADMINISTRATION (180)', 'Total for' line: FY 2027 $2,308,090 + FY 2028 $2,308,090; Fund Sources: General $2,308,090 / $2,308,090",
+   "values": {
+    "all": 4616180,
+    "gf": 4616180,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-180"
+   ]
+  },
+  {
+   "printed_name": "Compensation Board",
+   "locator": "PDF p. 73, heading 'COMPENSATION BOARD (157)', 'Total for' line: FY 2027 $997,286,287 + FY 2028 $997,452,620; Fund Sources: General $980,690,409 / $980,856,742; Trust and Agency $8,003,370 / $8,003,370; Dedicated Special Revenue $8,592,508 / $8,592,508",
+   "values": {
+    "all": 1994738907,
+    "gf": 1961547151,
+    "fed": 0,
+    "oth": 33191756
+   },
+   "dept_ids": [
+    "va-157"
+   ]
+  },
+  {
+   "printed_name": "Department of General Services",
+   "locator": "PDF p. 79, heading 'DEPARTMENT OF GENERAL SERVICES (194)', 'Total for' line: FY 2027 $309,064,120 + FY 2028 $307,612,678; Fund Sources: General $38,612,820 / $36,820,310; Special $10,827,117 / $10,827,117; Enterprise $43,877,670 / $43,877,670; Internal Service $207,991,309 / $208,332,377; Federal Trust $7,755,204 / $7,755,204",
+   "values": {
+    "all": 616676798,
+    "gf": 75433130,
+    "fed": 15510408,
+    "oth": 525733260
+   },
+   "dept_ids": [
+    "va-194"
+   ]
+  },
+  {
+   "printed_name": "Department of Human Resource Management",
+   "locator": "PDF p. 81, heading 'DEPARTMENT OF HUMAN RESOURCE MANAGEMENT (129)', 'Total for' line: FY 2027 $118,378,097 + FY 2028 $117,552,047; Fund Sources: General $9,812,582 / $8,969,892; Special $2,103,496 / $2,120,136; Enterprise $4,302,667 / $4,302,667; Internal Service $14,899,796 / $14,899,796; Trust and Agency $87,259,556 / $87,259,556",
+   "values": {
+    "all": 235930144,
+    "gf": 18782474,
+    "fed": 0,
+    "oth": 217147670
+   },
+   "dept_ids": [
+    "va-129"
+   ]
+  },
+  {
+   "printed_name": "Administration of Health Insurance",
+   "locator": "PDF p. 83, heading 'Administration of Health Insurance (149)', 'Total for' line: FY 2027 $2,556,071,067 + FY 2028 $2,556,071,067; Fund Sources: Enterprise $587,455,244 / $587,455,244; Internal Service $1,933,195,823 / $1,933,195,823; Trust and Agency $35,420,000 / $35,420,000",
+   "values": {
+    "all": 5112142134,
+    "gf": 0,
+    "fed": 0,
+    "oth": 5112142134
+   },
+   "dept_ids": [
+    "va-149"
+   ]
+  },
+  {
+   "printed_name": "Virginia Management Fellows Program Administration",
+   "locator": "PDF p. 84, heading 'Virginia Management Fellows Program Administration (164)', 'Total for' line: FY 2027 $1,860,510 + FY 2028 $1,860,510; Fund Sources: General $1,860,510 / $1,860,510",
+   "values": {
+    "all": 3721020,
+    "gf": 3721020,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-164"
+   ]
+  },
+  {
+   "printed_name": "Department of Elections",
+   "locator": "PDF p. 87, heading 'DEPARTMENT OF ELECTIONS (132)', 'Total for' line: FY 2027 $38,524,315 + FY 2028 $33,649,179; Fund Sources: General $35,472,065 / $30,596,929; Special $52,250 / $52,250; Trust and Agency $3,000,000 / $3,000,000",
+   "values": {
+    "all": 72173494,
+    "gf": 66068994,
+    "fed": 0,
+    "oth": 6104500
+   },
+   "dept_ids": [
+    "va-132"
+   ]
+  },
+  {
+   "printed_name": "Virginia Information Technologies Agency",
+   "locator": "PDF p. 93, heading 'VIRGINIA INFORMATION TECHNOLOGIES AGENCY (136)', 'Total for' line: FY 2027 $511,254,524 + FY 2028 $509,521,526; Fund Sources: General $2,329,568 / $2,329,568; Special $14,494,403 / $14,494,403; Internal Service $490,490,500 / $490,490,500; Dedicated Special Revenue $3,940,053 / $2,207,055",
+   "values": {
+    "all": 1020776050,
+    "gf": 4659136,
+    "fed": 0,
+    "oth": 1016116914
+   },
+   "dept_ids": [
+    "va-136"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Agriculture and Forestry",
+   "locator": "PDF p. 94, heading 'SECRETARY OF AGRICULTURE AND FORESTRY (193)', 'Total for' line: FY 2027 $629,521 + FY 2028 $629,521; Fund Sources: General $629,521 / $629,521",
+   "values": {
+    "all": 1259042,
+    "gf": 1259042,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-193"
+   ]
+  },
+  {
+   "printed_name": "Department of Agriculture and Consumer Services",
+   "locator": "PDF p. 99, heading 'DEPARTMENT OF AGRICULTURE AND CONSUMER SERVICES (301)', 'Total for' line: FY 2027 $113,840,160 + FY 2028 $110,056,501; Fund Sources: General $64,971,520 / $61,187,861; Special $9,282,535 / $9,282,535; Trust and Agency $10,292,649 / $10,292,649; Dedicated Special Revenue $13,110,533 / $13,110,533; Federal Trust $16,182,923 / $16,182,923",
+   "values": {
+    "all": 223896661,
+    "gf": 126159381,
+    "fed": 32365846,
+    "oth": 65371434
+   },
+   "dept_ids": [
+    "va-301"
+   ]
+  },
+  {
+   "printed_name": "Department of Forestry",
+   "locator": "PDF p. 101, heading 'DEPARTMENT OF FORESTRY (411)', 'Total for' line: FY 2027 $48,743,642 + FY 2028 $48,608,642; Fund Sources: General $28,856,465 / $28,856,465; Special $14,764,940 / $14,764,940; Dedicated Special Revenue $288,252 / $288,252; Federal Trust $4,833,985 / $4,698,985",
+   "values": {
+    "all": 97352284,
+    "gf": 57712930,
+    "fed": 9532970,
+    "oth": 30106384
+   },
+   "dept_ids": [
+    "va-411"
+   ]
+  },
+  {
+   "printed_name": "Agricultural Council",
+   "locator": "PDF p. 101, heading 'AGRICULTURAL COUNCIL (307)', 'Total for' line: FY 2027 $490,396 + FY 2028 $490,396; Fund Sources: Dedicated Special Revenue $490,396 / $490,396",
+   "values": {
+    "all": 980792,
+    "gf": 0,
+    "fed": 0,
+    "oth": 980792
+   },
+   "dept_ids": [
+    "va-307"
+   ]
+  },
+  {
+   "printed_name": "Virginia Racing Commission",
+   "locator": "PDF p. 103, heading 'VIRGINIA RACING COMMISSION (405)', 'Total for' line: FY 2027 $9,424,579 + FY 2028 $9,424,579; Fund Sources: General $1,000,000 / $1,000,000; Special $8,424,579 / $8,424,579",
+   "values": {
+    "all": 18849158,
+    "gf": 2000000,
+    "fed": 0,
+    "oth": 16849158
+   },
+   "dept_ids": [
+    "va-405"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Commerce and Trade",
+   "locator": "PDF p. 104, heading 'SECRETARY OF COMMERCE AND TRADE (192)', 'Total for' line: FY 2027 $1,300,657 + FY 2028 $1,300,657; Fund Sources: General $1,300,657 / $1,300,657",
+   "values": {
+    "all": 2601314,
+    "gf": 2601314,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-192"
+   ]
+  },
+  {
+   "printed_name": "Economic Development Incentive Payments",
+   "locator": "PDF p. 107, heading 'Economic Development Incentive Payments (312)', 'Total for' line: FY 2027 $85,909,579 + FY 2028 $96,361,458; Fund Sources: General $82,359,579 / $96,346,458; Dedicated Special Revenue $3,550,000 / $15,000",
+   "values": {
+    "all": 182271037,
+    "gf": 178706037,
+    "fed": 0,
+    "oth": 3565000
+   },
+   "dept_ids": [
+    "va-312"
+   ]
+  },
+  {
+   "printed_name": "Department of Housing and Community Development",
+   "locator": "PDF p. 121, heading 'DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT (165)', 'Total for' line: FY 2027 $535,151,057 + FY 2028 $413,801,057; Fund Sources: General $299,106,576 / $177,756,576; Special $103,646,967 / $103,646,967; Trust and Agency $181,371 / $181,371; Dedicated Special Revenue $400,000 / $400,000; Federal Trust $131,816,143 / $131,816,143",
+   "values": {
+    "all": 948952114,
+    "gf": 476863152,
+    "fed": 263632286,
+    "oth": 208456676
+   },
+   "dept_ids": [
+    "va-165"
+   ]
+  },
+  {
+   "printed_name": "Department of Energy",
+   "locator": "PDF p. 123, heading 'DEPARTMENT OF ENERGY (409)', 'Total for' line: FY 2027 $65,683,619 + FY 2028 $63,298,318; Fund Sources: General $25,526,738 / $23,001,738; Special $8,711,590 / $8,711,590; Trust and Agency $525,000 / $525,000; Dedicated Special Revenue $1,089,113 / $1,089,113; Federal Trust $29,831,178 / $29,970,877",
+   "values": {
+    "all": 128981937,
+    "gf": 48528476,
+    "fed": 59802055,
+    "oth": 20651406
+   },
+   "dept_ids": [
+    "va-409"
+   ]
+  },
+  {
+   "printed_name": "Department of Small Business and Supplier Diversity",
+   "locator": "PDF p. 125, heading 'DEPARTMENT OF SMALL BUSINESS AND SUPPLIER DIVERSITY (350)', 'Total for' line: FY 2027 $9,025,318 + FY 2028 $9,025,318; Fund Sources: General $5,911,126 / $5,911,126; Special $1,321,337 / $1,321,337; Commonwealth Transportation $1,792,855 / $1,792,855",
+   "values": {
+    "all": 18050636,
+    "gf": 11822252,
+    "fed": 0,
+    "oth": 6228384
+   },
+   "dept_ids": [
+    "va-350"
+   ]
+  },
+  {
+   "printed_name": "Fort Monroe Authority",
+   "locator": "PDF p. 126, heading 'FORT MONROE AUTHORITY (360)', 'Total for' line: FY 2027 $8,132,544 + FY 2028 $8,132,544; Fund Sources: General $8,132,544 / $8,132,544",
+   "values": {
+    "all": 16265088,
+    "gf": 16265088,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-360"
+   ]
+  },
+  {
+   "printed_name": "Virginia Economic Development Partnership",
+   "locator": "PDF p. 129, heading 'VIRGINIA ECONOMIC DEVELOPMENT PARTNERSHIP (310)', 'Total for' line: FY 2027 $60,913,402 + FY 2028 $60,913,402; Fund Sources: General $60,913,402 / $60,913,402",
+   "values": {
+    "all": 121826804,
+    "gf": 121826804,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-310"
+   ]
+  },
+  {
+   "printed_name": "Virginia Tourism Authority",
+   "locator": "PDF p. 132, heading 'VIRGINIA TOURISM AUTHORITY (320)', 'Total for' line: FY 2027 $34,185,719 + FY 2028 $27,885,719; Fund Sources: General $34,185,719 / $27,885,719",
+   "values": {
+    "all": 62071438,
+    "gf": 62071438,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-320"
+   ]
+  },
+  {
+   "printed_name": "Virginia Innovation Partnership Authority",
+   "locator": "PDF p. 138, heading 'VIRGINIA INNOVATION PARTNERSHIP AUTHORITY (309)', 'Total for' line: FY 2027 $53,911,965 + FY 2028 $41,786,965; Fund Sources: General $53,911,965 / $41,786,965",
+   "values": {
+    "all": 95698930,
+    "gf": 95698930,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-309"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Education",
+   "locator": "PDF p. 140, heading 'SECRETARY OF EDUCATION (185)', 'Total for' line: FY 2027 $914,560 + FY 2028 $914,560; Fund Sources: General $914,560 / $914,560",
+   "values": {
+    "all": 1829120,
+    "gf": 1829120,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-185"
+   ]
+  },
+  {
+   "printed_name": "Department of Education, Central Office Operations",
+   "locator": "PDF p. 151, heading 'DEPARTMENT OF EDUCATION, CENTRAL OFFICE OPERATIONS (201)', 'Total for' line: FY 2027 $331,777,604 + FY 2028 $322,844,374; Fund Sources: General $124,152,987 / $115,219,757; Special $6,850,573 / $6,850,573; Commonwealth Transportation $315,842 / $315,842; Trust and Agency $12,724,402 / $12,724,402; Federal Trust $187,733,800 / $187,733,800",
+   "values": {
+    "all": 654621978,
+    "gf": 239372744,
+    "fed": 375467600,
+    "oth": 39781634
+   },
+   "dept_ids": [
+    "va-201"
+   ]
+  },
+  {
+   "printed_name": "Direct Aid to Public Education",
+   "locator": "PDF p. 210, heading 'Direct Aid to Public Education (197)', 'Total for' line: FY 2027 $13,971,078,228 + FY 2028 $13,854,488,879; Fund Sources: General $10,704,170,193 / $10,935,240,732; Special $1,020,000 / $1,020,000; Commonwealth Transportation $1,495,230 / $1,495,230; Trust and Agency $1,427,725,166 / $1,152,725,168; Dedicated Special Revenue $212,000,000 / $135,000,000; Federal Trust $1,624,667,639 / $1,629,007,749",
+   "values": {
+    "all": 27825567107,
+    "gf": 21639410925,
+    "fed": 3253675388,
+    "oth": 2932480794
+   },
+   "dept_ids": [
+    "va-197"
+   ]
+  },
+  {
+   "printed_name": "Virginia School for the Deaf and the Blind",
+   "locator": "PDF p. 211, heading 'VIRGINIA SCHOOL FOR THE DEAF AND THE BLIND (218)', 'Total for' line: FY 2027 $19,609,388 + FY 2028 $19,609,388; Fund Sources: General $18,177,928 / $18,177,928; Special $462,323 / $462,323; Federal Trust $969,137 / $969,137",
+   "values": {
+    "all": 39218776,
+    "gf": 36355856,
+    "fed": 1938274,
+    "oth": 924646
+   },
+   "dept_ids": [
+    "va-218"
+   ]
+  },
+  {
+   "printed_name": "State Council of Higher Education for Virginia",
+   "locator": "PDF p. 223, heading 'STATE COUNCIL OF HIGHER EDUCATION FOR VIRGINIA (245)', 'Total for' line: FY 2027 $355,632,080 + FY 2028 $351,116,145; Fund Sources: General $329,309,405 / $338,393,470; Special $6,867,249 / $6,867,249; Trust and Agency $190,000 / $190,000; Dedicated Special Revenue $13,850,000 / $250,000; Federal Trust $5,415,426 / $5,415,426",
+   "values": {
+    "all": 706748225,
+    "gf": 667702875,
+    "fed": 10830852,
+    "oth": 28214498
+   },
+   "dept_ids": [
+    "va-245"
+   ]
+  },
+  {
+   "printed_name": "Christopher Newport University",
+   "locator": "PDF p. 225, heading 'CHRISTOPHER NEWPORT UNIVERSITY (242)', 'Total for' line: FY 2027 $217,540,027 + FY 2028 $217,377,769; Fund Sources: General $69,730,243 / $69,567,985; Higher Education Operating $135,605,915 / $135,605,915; Debt Service $12,203,869 / $12,203,869",
+   "values": {
+    "all": 434917796,
+    "gf": 139298228,
+    "fed": 0,
+    "oth": 295619568
+   },
+   "dept_ids": [
+    "va-242"
+   ]
+  },
+  {
+   "printed_name": "The College of William and Mary in Virginia",
+   "locator": "PDF p. 228, heading 'THE COLLEGE OF WILLIAM AND MARY IN VIRGINIA (204)', 'Total for' line: FY 2027 $493,831,257 + FY 2028 $493,665,257; Fund Sources: General $90,948,052 / $90,782,052; Higher Education Operating $383,136,565 / $383,136,565; Debt Service $19,746,640 / $19,746,640",
+   "values": {
+    "all": 987496514,
+    "gf": 181730104,
+    "fed": 0,
+    "oth": 805766410
+   },
+   "dept_ids": [
+    "va-204"
+   ]
+  },
+  {
+   "printed_name": "Virginia Institute of Marine Science",
+   "locator": "PDF p. 231, heading 'Virginia Institute of Marine Science (268)', 'Total for' line: FY 2027 $68,614,943 + FY 2028 $68,496,968; Fund Sources: General $35,349,900 / $35,231,925; Higher Education Operating $33,265,043 / $33,265,043",
+   "values": {
+    "all": 137111911,
+    "gf": 70581825,
+    "fed": 0,
+    "oth": 66530086
+   },
+   "dept_ids": [
+    "va-268"
+   ]
+  },
+  {
+   "printed_name": "George Mason University",
+   "locator": "PDF p. 235, heading 'GEORGE MASON UNIVERSITY (247)', 'Total for' line: FY 2027 $1,658,448,045 + FY 2028 $1,655,764,045; Fund Sources: General $367,974,243 / $365,290,243; Higher Education Operating $1,236,331,602 / $1,236,331,602; Debt Service $54,142,200 / $54,142,200",
+   "values": {
+    "all": 3314212090,
+    "gf": 733264486,
+    "fed": 0,
+    "oth": 2580947604
+   },
+   "dept_ids": [
+    "va-247"
+   ]
+  },
+  {
+   "printed_name": "James Madison University",
+   "locator": "PDF p. 237, heading 'JAMES MADISON UNIVERSITY (216)', 'Total for' line: FY 2027 $877,959,233 + FY 2028 $901,697,159; Fund Sources: General $198,197,162 / $197,229,162; Higher Education Operating $633,870,537 / $658,586,088; Debt Service $45,891,534 / $45,881,909",
+   "values": {
+    "all": 1779656392,
+    "gf": 395426324,
+    "fed": 0,
+    "oth": 1384230068
+   },
+   "dept_ids": [
+    "va-216"
+   ]
+  },
+  {
+   "printed_name": "Longwood University",
+   "locator": "PDF p. 239, heading 'LONGWOOD UNIVERSITY (214)', 'Total for' line: FY 2027 $189,516,668 + FY 2028 $189,165,668; Fund Sources: General $62,507,737 / $62,156,737; Higher Education Operating $119,421,620 / $119,421,620; Debt Service $7,587,311 / $7,587,311",
+   "values": {
+    "all": 378682336,
+    "gf": 124664474,
+    "fed": 0,
+    "oth": 254017862
+   },
+   "dept_ids": [
+    "va-214"
+   ]
+  },
+  {
+   "printed_name": "Norfolk State University",
+   "locator": "PDF p. 242, heading 'NORFOLK STATE UNIVERSITY (213)', 'Total for' line: FY 2027 $307,922,083 + FY 2028 $305,185,083; Fund Sources: General $148,168,133 / $145,431,133; Higher Education Operating $150,929,314 / $150,929,314; Debt Service $8,824,636 / $8,824,636",
+   "values": {
+    "all": 613107166,
+    "gf": 293599266,
+    "fed": 0,
+    "oth": 319507900
+   },
+   "dept_ids": [
+    "va-213"
+   ]
+  },
+  {
+   "printed_name": "Old Dominion University",
+   "locator": "PDF p. 246, heading 'OLD DOMINION UNIVERSITY (221)', 'Total for' line: FY 2027 $637,149,817 + FY 2028 $635,014,817; Fund Sources: General $304,244,956 / $302,109,956; Higher Education Operating $306,429,499 / $306,429,499; Debt Service $26,475,362 / $26,475,362",
+   "values": {
+    "all": 1272164634,
+    "gf": 606354912,
+    "fed": 0,
+    "oth": 665809722
+   },
+   "dept_ids": [
+    "va-221"
+   ]
+  },
+  {
+   "printed_name": "Eastern Virginia Medical School",
+   "locator": "PDF p. 248, heading 'Eastern Virginia Medical School (274)', 'Total for' line: FY 2027 $214,260,657 + FY 2028 $214,260,657; Fund Sources: General $68,449,816 / $68,449,816; Higher Education Operating $145,810,841 / $145,810,841",
+   "values": {
+    "all": 428521314,
+    "gf": 136899632,
+    "fed": 0,
+    "oth": 291621682
+   },
+   "dept_ids": [
+    "va-274"
+   ]
+  },
+  {
+   "printed_name": "Radford University",
+   "locator": "PDF p. 250, heading 'RADFORD UNIVERSITY (217)', 'Total for' line: FY 2027 $305,815,428 + FY 2028 $305,206,312; Fund Sources: General $133,293,403 / $132,684,287; Higher Education Operating $168,322,025 / $168,322,025; Debt Service $4,200,000 / $4,200,000",
+   "values": {
+    "all": 611021740,
+    "gf": 265977690,
+    "fed": 0,
+    "oth": 345044050
+   },
+   "dept_ids": [
+    "va-217"
+   ]
+  },
+  {
+   "printed_name": "Richard Bland College",
+   "locator": "PDF p. 252, heading 'RICHARD BLAND COLLEGE (241)', 'Total for' line: FY 2027 $29,809,631 + FY 2028 $29,757,631; Fund Sources: General $17,831,558 / $17,779,558; Higher Education Operating $11,978,073 / $11,978,073",
+   "values": {
+    "all": 59567262,
+    "gf": 35611116,
+    "fed": 0,
+    "oth": 23956146
+   },
+   "dept_ids": [
+    "va-241"
+   ]
+  },
+  {
+   "printed_name": "University of Mary Washington",
+   "locator": "PDF p. 256, heading 'UNIVERSITY OF MARY WASHINGTON (215)', 'Total for' line: FY 2027 $190,698,568 + FY 2028 $186,764,568; Fund Sources: General $66,628,115 / $62,694,115; Special $860,356 / $860,356; Higher Education Operating $117,771,469 / $117,771,469; Debt Service $5,438,628 / $5,438,628",
+   "values": {
+    "all": 377463136,
+    "gf": 129322230,
+    "fed": 0,
+    "oth": 248140906
+   },
+   "dept_ids": [
+    "va-215"
+   ]
+  },
+  {
+   "printed_name": "University of Virginia",
+   "locator": "PDF p. 260, heading 'UNIVERSITY OF VIRGINIA (207)', 'Total for' line: FY 2027 $2,518,916,938 + FY 2028 $2,518,104,938; Fund Sources: General $268,298,129 / $267,486,129; Higher Education Operating $2,208,620,334 / $2,208,620,334; Debt Service $41,998,475 / $41,998,475",
+   "values": {
+    "all": 5037021876,
+    "gf": 535784258,
+    "fed": 0,
+    "oth": 4501237618
+   },
+   "dept_ids": [
+    "va-207"
+   ]
+  },
+  {
+   "printed_name": "University of Virginia Medical Center",
+   "locator": "PDF p. 261, heading 'University of Virginia Medical Center (209)', 'Total for' line: FY 2027 $3,861,799,874 + FY 2028 $4,115,828,350; Fund Sources: Higher Education Operating $3,844,153,409 / $4,098,181,885; Debt Service $17,646,465 / $17,646,465",
+   "values": {
+    "all": 7977628224,
+    "gf": 0,
+    "fed": 0,
+    "oth": 7977628224
+   },
+   "dept_ids": [
+    "va-209"
+   ]
+  },
+  {
+   "printed_name": "University of Virginia's College at Wise",
+   "locator": "PDF p. 262, heading 'University of Virginia's College at Wise (246)', 'Total for' line: FY 2027 $83,291,176 + FY 2028 $83,150,176; Fund Sources: General $39,205,652 / $39,064,652; Higher Education Operating $41,095,524 / $41,095,524; Debt Service $2,990,000 / $2,990,000",
+   "values": {
+    "all": 166441352,
+    "gf": 78270304,
+    "fed": 0,
+    "oth": 88171048
+   },
+   "dept_ids": [
+    "va-246"
+   ]
+  },
+  {
+   "printed_name": "Virginia Commonwealth University",
+   "locator": "PDF p. 268, heading 'VIRGINIA COMMONWEALTH UNIVERSITY (236)', 'Total for' line: FY 2027 $1,751,758,069 + FY 2028 $1,749,643,069; Fund Sources: General $416,273,125 / $414,158,125; Higher Education Operating $1,302,049,707 / $1,302,049,707; Debt Service $33,435,237 / $33,435,237",
+   "values": {
+    "all": 3501401138,
+    "gf": 830431250,
+    "fed": 0,
+    "oth": 2670969888
+   },
+   "dept_ids": [
+    "va-236"
+   ]
+  },
+  {
+   "printed_name": "Virginia Community College System",
+   "locator": "PDF p. 279, heading 'VIRGINIA COMMUNITY COLLEGE SYSTEM (260)', 'Total for' line: FY 2027 $1,517,306,380 + FY 2028 $1,494,470,380; Fund Sources: General $774,323,596 / $751,487,596; Higher Education Operating $726,872,021 / $726,872,021; Debt Service $16,110,763 / $16,110,763",
+   "values": {
+    "all": 3011776760,
+    "gf": 1525811192,
+    "fed": 0,
+    "oth": 1485965568
+   },
+   "dept_ids": [
+    "va-260"
+   ]
+  },
+  {
+   "printed_name": "Virginia Military Institute",
+   "locator": "PDF p. 282, heading 'VIRGINIA MILITARY INSTITUTE (211)', 'Total for' line: FY 2027 $111,387,298 + FY 2028 $111,322,298; Fund Sources: General $33,947,892 / $33,882,892; Higher Education Operating $74,541,406 / $74,541,406; Debt Service $2,898,000 / $2,898,000",
+   "values": {
+    "all": 222709596,
+    "gf": 67830784,
+    "fed": 0,
+    "oth": 154878812
+   },
+   "dept_ids": [
+    "va-211"
+   ]
+  },
+  {
+   "printed_name": "Virginia Polytechnic Institute and State University",
+   "locator": "PDF p. 286, heading 'VIRGINIA POLYTECHNIC INSTITUTE AND STATE UNIVERSITY (208)', 'Total for' line: FY 2027 $2,071,376,965 + FY 2028 $2,070,039,965; Fund Sources: General $346,827,690 / $345,490,690; Higher Education Operating $1,724,549,275 / $1,724,549,275",
+   "values": {
+    "all": 4141416930,
+    "gf": 692318380,
+    "fed": 0,
+    "oth": 3449098550
+   },
+   "dept_ids": [
+    "va-208"
+   ]
+  },
+  {
+   "printed_name": "Virginia Cooperative Extension and Agricultural Experiment Station",
+   "locator": "PDF p. 287, heading 'Virginia Cooperative Extension and Agricultural Experiment Station (229)', 'Total for' line: FY 2027 $116,861,722 + FY 2028 $116,861,722; Fund Sources: General $96,603,603 / $96,603,603; Higher Education Operating $20,258,119 / $20,258,119",
+   "values": {
+    "all": 233723444,
+    "gf": 193207206,
+    "fed": 0,
+    "oth": 40516238
+   },
+   "dept_ids": [
+    "va-229"
+   ]
+  },
+  {
+   "printed_name": "Virginia State University",
+   "locator": "PDF p. 290, heading 'VIRGINIA STATE UNIVERSITY (212)', 'Total for' line: FY 2027 $302,612,438 + FY 2028 $299,984,438; Fund Sources: General $122,648,277 / $120,020,277; Higher Education Operating $169,631,616 / $169,631,616; Debt Service $10,332,545 / $10,332,545",
+   "values": {
+    "all": 602596876,
+    "gf": 242668554,
+    "fed": 0,
+    "oth": 359928322
+   },
+   "dept_ids": [
+    "va-212"
+   ]
+  },
+  {
+   "printed_name": "Cooperative Extension and Agricultural Research Services",
+   "locator": "PDF p. 290, heading 'Cooperative Extension and Agricultural Research Services (234)', 'Total for' line: FY 2027 $21,796,772 + FY 2028 $21,796,772; Fund Sources: General $10,075,853 / $10,075,853; Higher Education Operating $11,720,919 / $11,720,919",
+   "values": {
+    "all": 43593544,
+    "gf": 20151706,
+    "fed": 0,
+    "oth": 23441838
+   },
+   "dept_ids": [
+    "va-234"
+   ]
+  },
+  {
+   "printed_name": "Frontier Culture Museum of Virginia",
+   "locator": "PDF p. 291, heading 'FRONTIER CULTURE MUSEUM OF VIRGINIA (239)', 'Total for' line: FY 2027 $4,051,103 + FY 2028 $4,051,103; Fund Sources: General $3,217,613 / $3,217,613; Special $833,490 / $833,490",
+   "values": {
+    "all": 8102206,
+    "gf": 6435226,
+    "fed": 0,
+    "oth": 1666980
+   },
+   "dept_ids": [
+    "va-239"
+   ]
+  },
+  {
+   "printed_name": "Gunston Hall",
+   "locator": "PDF p. 291, heading 'GUNSTON HALL (417)', 'Total for' line: FY 2027 $1,788,907 + FY 2028 $1,788,907; Fund Sources: General $1,555,364 / $1,555,364; Special $233,543 / $233,543",
+   "values": {
+    "all": 3577814,
+    "gf": 3110728,
+    "fed": 0,
+    "oth": 467086
+   },
+   "dept_ids": [
+    "va-417"
+   ]
+  },
+  {
+   "printed_name": "Jamestown-Yorktown Foundation",
+   "locator": "PDF p. 292, heading 'JAMESTOWN-YORKTOWN FOUNDATION (425)', 'Total for' line: FY 2027 $23,606,456 + FY 2028 $23,606,456; Fund Sources: General $13,663,630 / $13,663,630; Special $9,942,826 / $9,942,826",
+   "values": {
+    "all": 47212912,
+    "gf": 27327260,
+    "fed": 0,
+    "oth": 19885652
+   },
+   "dept_ids": [
+    "va-425"
+   ]
+  },
+  {
+   "printed_name": "The Library Of Virginia",
+   "locator": "PDF p. 294, heading 'THE LIBRARY OF VIRGINIA (202)', 'Total for' line: FY 2027 $62,972,544 + FY 2028 $62,972,544; Fund Sources: General $48,449,522 / $48,449,522; Special $9,949,291 / $9,949,291; Federal Trust $4,573,731 / $4,573,731",
+   "values": {
+    "all": 125945088,
+    "gf": 96899044,
+    "fed": 9147462,
+    "oth": 19898582
+   },
+   "dept_ids": [
+    "va-202"
+   ]
+  },
+  {
+   "printed_name": "The Science Museum of Virginia",
+   "locator": "PDF p. 294, heading 'THE SCIENCE MUSEUM OF VIRGINIA (146)', 'Total for' line: FY 2027 $17,297,822 + FY 2028 $17,697,822; Fund Sources: General $8,405,325 / $8,805,325; Special $8,222,497 / $8,222,497; Enterprise $420,000 / $420,000; Federal Trust $250,000 / $250,000",
+   "values": {
+    "all": 34995644,
+    "gf": 17210650,
+    "fed": 500000,
+    "oth": 17284994
+   },
+   "dept_ids": [
+    "va-146"
+   ]
+  },
+  {
+   "printed_name": "Virginia Museum of Natural History",
+   "locator": "PDF p. 295, heading 'VIRGINIA MUSEUM OF NATURAL HISTORY (942)', 'Total for' line: FY 2027 $4,437,772 + FY 2028 $4,437,772; Fund Sources: General $3,782,634 / $3,782,634; Special $559,542 / $559,542; Federal Trust $95,596 / $95,596",
+   "values": {
+    "all": 8875544,
+    "gf": 7565268,
+    "fed": 191192,
+    "oth": 1119084
+   },
+   "dept_ids": [
+    "va-942"
+   ]
+  },
+  {
+   "printed_name": "Virginia Commission for the Arts",
+   "locator": "PDF p. 295, heading 'VIRGINIA COMMISSION FOR THE ARTS (148)', 'Total for' line: FY 2027 $6,389,945 + FY 2028 $6,389,945; Fund Sources: General $5,407,799 / $5,407,799; Dedicated Special Revenue $11,000 / $11,000; Federal Trust $971,146 / $971,146",
+   "values": {
+    "all": 12779890,
+    "gf": 10815598,
+    "fed": 1942292,
+    "oth": 22000
+   },
+   "dept_ids": [
+    "va-148"
+   ]
+  },
+  {
+   "printed_name": "Virginia Museum of Fine Arts",
+   "locator": "PDF p. 296, heading 'VIRGINIA MUSEUM OF FINE ARTS (238)', 'Total for' line: FY 2027 $50,031,787 + FY 2028 $50,060,735; Fund Sources: General $14,586,921 / $14,586,921; Special $6,452,595 / $6,452,595; Enterprise $7,479,910 / $7,479,910; Dedicated Special Revenue $21,262,361 / $21,291,309; Federal Trust $250,000 / $250,000",
+   "values": {
+    "all": 100092522,
+    "gf": 29173842,
+    "fed": 500000,
+    "oth": 70418680
+   },
+   "dept_ids": [
+    "va-238"
+   ]
+  },
+  {
+   "printed_name": "West Piedmont Higher Education Center",
+   "locator": "PDF p. 297, heading 'WEST PIEDMONT HIGHER EDUCATION CENTER (938)', 'Total for' line: FY 2027 $4,782,454 + FY 2028 $4,782,454; Fund Sources: General $3,185,419 / $3,185,419; Special $1,597,035 / $1,597,035",
+   "values": {
+    "all": 9564908,
+    "gf": 6370838,
+    "fed": 0,
+    "oth": 3194070
+   },
+   "dept_ids": [
+    "va-938"
+   ]
+  },
+  {
+   "printed_name": "Institute for Advanced Learning and Research",
+   "locator": "PDF p. 297, heading 'INSTITUTE FOR ADVANCED LEARNING AND RESEARCH (885)', 'Total for' line: FY 2027 $8,246,322 + FY 2028 $8,246,322; Fund Sources: General $8,246,322 / $8,246,322",
+   "values": {
+    "all": 16492644,
+    "gf": 16492644,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-885"
+   ]
+  },
+  {
+   "printed_name": "Roanoke Higher Education Authority",
+   "locator": "PDF p. 297, heading 'ROANOKE HIGHER EDUCATION AUTHORITY (935)', 'Total for' line: FY 2027 $3,123,651 + FY 2028 $3,123,651; Fund Sources: General $3,123,651 / $3,123,651",
+   "values": {
+    "all": 6247302,
+    "gf": 6247302,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-935"
+   ]
+  },
+  {
+   "printed_name": "Southern Virginia Higher Education Center",
+   "locator": "PDF p. 298, heading 'SOUTHERN VIRGINIA HIGHER EDUCATION CENTER (937)', 'Total for' line: FY 2027 $7,872,330 + FY 2028 $7,872,330; Fund Sources: General $6,127,082 / $6,127,082; Special $1,745,248 / $1,745,248",
+   "values": {
+    "all": 15744660,
+    "gf": 12254164,
+    "fed": 0,
+    "oth": 3490496
+   },
+   "dept_ids": [
+    "va-937"
+   ]
+  },
+  {
+   "printed_name": "Southwest Virginia Higher Education Center",
+   "locator": "PDF p. 299, heading 'SOUTHWEST VIRGINIA HIGHER EDUCATION CENTER (948)', 'Total for' line: FY 2027 $5,956,152 + FY 2028 $5,956,152; Fund Sources: General $4,660,883 / $4,660,883; Special $1,295,269 / $1,295,269",
+   "values": {
+    "all": 11912304,
+    "gf": 9321766,
+    "fed": 0,
+    "oth": 2590538
+   },
+   "dept_ids": [
+    "va-948"
+   ]
+  },
+  {
+   "printed_name": "Southeastern Universities Research Association Doing Business for Jefferson Science Associates, LLC",
+   "locator": "PDF p. 299, heading 'SOUTHEASTERN UNIVERSITIES RESEARCH ASSOCIATION DOING BUSINESS FOR JEFFERSON SCIENCE ASSOCIATES, LLC (936)', 'Total for' line: FY 2027 $1,547,627 + FY 2028 $1,547,627; Fund Sources: General $1,547,627 / $1,547,627",
+   "values": {
+    "all": 3095254,
+    "gf": 3095254,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-936"
+   ]
+  },
+  {
+   "printed_name": "Maintain Affordable Access",
+   "locator": "PDF p. 300, heading 'MAINTAIN AFFORDABLE ACCESS (984)', 'Total for' line: FY 2027 $20,000,000 + FY 2028 $50,000,000; Fund Sources: General $20,000,000 / $50,000,000",
+   "values": {
+    "all": 70000000,
+    "gf": 70000000,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-984"
+   ]
+  },
+  {
+   "printed_name": "Virginia College Building Authority",
+   "locator": "PDF p. 302, heading 'VIRGINIA COLLEGE BUILDING AUTHORITY (941)', 'Total for' line: FY 2027 $0 + FY 2028 $0; Fund Sources: none printed",
+   "values": {
+    "all": 0,
+    "gf": 0,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [],
+   "no_dept_reason": "Virginia College Building Authority: Item 244 carries authority language only; the Act prints $0 for both years in Part 1."
+  },
+  {
+   "printed_name": "Secretary of Finance",
+   "locator": "PDF p. 304, heading 'SECRETARY OF FINANCE (190)', 'Total for' line: FY 2027 $866,140 + FY 2028 $866,140; Fund Sources: General $866,140 / $866,140",
+   "values": {
+    "all": 1732280,
+    "gf": 1732280,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-190"
+   ]
+  },
+  {
+   "printed_name": "Department of Accounts",
+   "locator": "PDF p. 307, heading 'DEPARTMENT OF ACCOUNTS (151)', 'Total for' line: FY 2027 $77,046,261 + FY 2028 $79,259,088; Fund Sources: General $19,057,857 / $17,959,664; Special $1,099,510 / $1,099,510; Internal Service $56,888,894 / $60,199,914",
+   "values": {
+    "all": 156305349,
+    "gf": 37017521,
+    "fed": 0,
+    "oth": 119287828
+   },
+   "dept_ids": [
+    "va-151"
+   ]
+  },
+  {
+   "printed_name": "Department of Accounts Transfer Payments",
+   "locator": "PDF p. 310, heading 'Department of Accounts Transfer Payments (162)', 'Total for' line: FY 2027 $1,478,586,069 + FY 2028 $1,478,586,069; Fund Sources: General $980,380,000 / $980,380,000; Trust and Agency $81,359,934 / $81,359,934; Dedicated Special Revenue $416,846,135 / $416,846,135",
+   "values": {
+    "all": 2957172138,
+    "gf": 1960760000,
+    "fed": 0,
+    "oth": 996412138
+   },
+   "dept_ids": [
+    "va-162"
+   ]
+  },
+  {
+   "printed_name": "Department of Planning and Budget",
+   "locator": "PDF p. 311, heading 'DEPARTMENT OF PLANNING AND BUDGET (122)', 'Total for' line: FY 2027 $10,027,389 + FY 2028 $10,027,389; Fund Sources: General $10,027,389 / $10,027,389",
+   "values": {
+    "all": 20054778,
+    "gf": 20054778,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-122"
+   ]
+  },
+  {
+   "printed_name": "Department of Taxation",
+   "locator": "PDF p. 318, heading 'DEPARTMENT OF TAXATION (161)', 'Total for' line: FY 2027 $147,533,497 + FY 2028 $147,313,497; Fund Sources: General $132,258,796 / $132,038,796; Special $14,453,022 / $14,453,022; Dedicated Special Revenue $821,679 / $821,679",
+   "values": {
+    "all": 294846994,
+    "gf": 264297592,
+    "fed": 0,
+    "oth": 30549402
+   },
+   "dept_ids": [
+    "va-161"
+   ]
+  },
+  {
+   "printed_name": "Department of the Treasury",
+   "locator": "PDF p. 321, heading 'DEPARTMENT OF THE TREASURY (152)', 'Total for' line: FY 2027 $85,697,135 + FY 2028 $84,504,325; Fund Sources: General $11,055,195 / $9,742,385; Special $615,546 / $615,546; Commonwealth Transportation $195,518 / $195,518; Trust and Agency $73,177,770 / $73,297,770; Dedicated Special Revenue $653,106 / $653,106",
+   "values": {
+    "all": 170201460,
+    "gf": 20797580,
+    "fed": 0,
+    "oth": 149403880
+   },
+   "dept_ids": [
+    "va-152"
+   ]
+  },
+  {
+   "printed_name": "Treasury Board",
+   "locator": "PDF p. 326, heading 'TREASURY BOARD (155)', 'Total for' line: FY 2027 $1,066,544,404 + FY 2028 $1,093,705,845; Fund Sources: General $1,031,653,635 / $1,059,493,560; Higher Education Operating $31,526,576 / $31,526,576; Dedicated Special Revenue $645,000 / $645,000; Federal Trust $2,719,193 / $2,040,709",
+   "values": {
+    "all": 2160250249,
+    "gf": 2091147195,
+    "fed": 4759902,
+    "oth": 64343152
+   },
+   "dept_ids": [
+    "va-155"
+   ]
+  },
+  {
+   "printed_name": "Board of Accountancy",
+   "locator": "PDF p. 327, heading 'BOARD OF ACCOUNTANCY (226)', 'Total for' line: FY 2027 $2,869,495 + FY 2028 $2,869,495; Fund Sources: Dedicated Special Revenue $2,869,495 / $2,869,495",
+   "values": {
+    "all": 5738990,
+    "gf": 0,
+    "fed": 0,
+    "oth": 5738990
+   },
+   "dept_ids": [
+    "va-226"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Health and Human Resources",
+   "locator": "PDF p. 329, heading 'SECRETARY OF HEALTH AND HUMAN RESOURCES (188)', 'Total for' line: FY 2027 $1,060,134 + FY 2028 $1,060,134; Fund Sources: General $1,060,134 / $1,060,134",
+   "values": {
+    "all": 2120268,
+    "gf": 2120268,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-188"
+   ]
+  },
+  {
+   "printed_name": "Children's Services Act",
+   "locator": "PDF p. 334, heading 'Children's Services Act (200)', 'Total for' line: FY 2027 $547,418,368 + FY 2028 $581,937,706; Fund Sources: General $478,111,350 / $512,630,688; Federal Trust $69,307,018 / $69,307,018",
+   "values": {
+    "all": 1129356074,
+    "gf": 990742038,
+    "fed": 138614036,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-200"
+   ]
+  },
+  {
+   "printed_name": "Department for the Deaf and Hard-Of-Hearing",
+   "locator": "PDF p. 335, heading 'DEPARTMENT FOR THE DEAF AND HARD-OF-HEARING (751)', 'Total for' line: FY 2027 $3,303,318 + FY 2028 $3,303,318; Fund Sources: General $1,525,574 / $1,525,574; Special $1,677,744 / $1,677,744; Federal Trust $100,000 / $100,000",
+   "values": {
+    "all": 6606636,
+    "gf": 3051148,
+    "fed": 200000,
+    "oth": 3355488
+   },
+   "dept_ids": [
+    "va-751"
+   ]
+  },
+  {
+   "printed_name": "Department of Health",
+   "locator": "PDF p. 359, heading 'DEPARTMENT OF HEALTH (601)', 'Total for' line: FY 2027 $1,101,435,797 + FY 2028 $1,031,022,808; Fund Sources: General $407,357,911 / $346,466,506; Special $200,905,449 / $200,905,449; Dedicated Special Revenue $172,988,369 / $172,988,369; Federal Trust $320,184,068 / $310,662,484",
+   "values": {
+    "all": 2132458605,
+    "gf": 753824417,
+    "fed": 630846552,
+    "oth": 747787636
+   },
+   "dept_ids": [
+    "va-601"
+   ]
+  },
+  {
+   "printed_name": "Department of Health Professions",
+   "locator": "PDF p. 360, heading 'DEPARTMENT OF HEALTH PROFESSIONS (223)', 'Total for' line: FY 2027 $53,176,601 + FY 2028 $53,176,601; Fund Sources: Special $640,000 / $640,000; Trust and Agency $1,688,791 / $1,688,791; Dedicated Special Revenue $50,847,810 / $50,847,810",
+   "values": {
+    "all": 106353202,
+    "gf": 0,
+    "fed": 0,
+    "oth": 106353202
+   },
+   "dept_ids": [
+    "va-223"
+   ]
+  },
+  {
+   "printed_name": "Department of Medical Assistance Services",
+   "locator": "PDF p. 414, heading 'DEPARTMENT OF MEDICAL ASSISTANCE SERVICES (602)', 'Total for' line: FY 2027 $30,602,209,289 + FY 2028 $32,225,152,625; Fund Sources: General $8,616,824,970 / $9,172,140,731; Special $21,329,800 / $17,229,800; Dedicated Special Revenue $2,938,243,562 / $3,037,091,054; Federal Trust $19,025,810,957 / $19,998,691,040",
+   "values": {
+    "all": 62827361914,
+    "gf": 17788965701,
+    "fed": 39024501997,
+    "oth": 6013894216
+   },
+   "dept_ids": [
+    "va-602"
+   ]
+  },
+  {
+   "printed_name": "Department of Behavioral Health and Developmental Services",
+   "locator": "PDF p. 427, heading 'DEPARTMENT OF BEHAVIORAL HEALTH AND DEVELOPMENTAL SERVICES (720)', 'Total for' line: FY 2027 $351,171,661 + FY 2028 $347,256,661; Fund Sources: General $287,660,285 / $283,745,285; Special $23,054,455 / $23,054,455; Dedicated Special Revenue $7,479,654 / $7,479,654; Federal Trust $32,977,267 / $32,977,267",
+   "values": {
+    "all": 698428322,
+    "gf": 571405570,
+    "fed": 65954534,
+    "oth": 61068218
+   },
+   "dept_ids": [
+    "va-720"
+   ]
+  },
+  {
+   "printed_name": "Grants to Localities",
+   "locator": "PDF p. 434, heading 'Grants to Localities (790)', 'Total for' line: FY 2027 $821,697,052 + FY 2028 $825,547,052; Fund Sources: General $718,546,234 / $722,396,234; Dedicated Special Revenue $13,150,818 / $13,150,818; Federal Trust $90,000,000 / $90,000,000",
+   "values": {
+    "all": 1647244104,
+    "gf": 1440942468,
+    "fed": 180000000,
+    "oth": 26301636
+   },
+   "dept_ids": [
+    "va-790"
+   ]
+  },
+  {
+   "printed_name": "Mental Health Treatment Centers",
+   "locator": "PDF p. 436, heading 'Mental Health Treatment Centers (792)', 'Total for' line: FY 2027 $598,477,394 + FY 2028 $598,477,394; Fund Sources: General $548,727,770 / $548,727,770; Special $49,549,624 / $49,549,624; Federal Trust $200,000 / $200,000",
+   "values": {
+    "all": 1196954788,
+    "gf": 1097455540,
+    "fed": 400000,
+    "oth": 99099248
+   },
+   "dept_ids": [
+    "va-792"
+   ]
+  },
+  {
+   "printed_name": "Intellectual Disabilities Training Centers",
+   "locator": "PDF p. 437, heading 'Intellectual Disabilities Training Centers (793)', 'Total for' line: FY 2027 $69,837,604 + FY 2028 $69,837,604; Fund Sources: General $15,071,525 / $15,071,525; Special $54,566,079 / $54,566,079; Federal Trust $200,000 / $200,000",
+   "values": {
+    "all": 139675208,
+    "gf": 30143050,
+    "fed": 400000,
+    "oth": 109132158
+   },
+   "dept_ids": [
+    "va-793"
+   ]
+  },
+  {
+   "printed_name": "Virginia Center for Behavioral Rehabilitation",
+   "locator": "PDF p. 438, heading 'Virginia Center for Behavioral Rehabilitation (794)', 'Total for' line: FY 2027 $67,421,487 + FY 2028 $67,421,487; Fund Sources: General $66,046,241 / $66,046,241; Special $1,375,246 / $1,375,246",
+   "values": {
+    "all": 134842974,
+    "gf": 132092482,
+    "fed": 0,
+    "oth": 2750492
+   },
+   "dept_ids": [
+    "va-794"
+   ]
+  },
+  {
+   "printed_name": "Department for Aging and Rehabilitative Services",
+   "locator": "PDF p. 445, heading 'DEPARTMENT FOR AGING AND REHABILITATIVE SERVICES (262)', 'Total for' line: FY 2027 $292,042,537 + FY 2028 $291,642,537; Fund Sources: General $82,924,831 / $82,524,831; Special $16,134,296 / $16,134,296; Dedicated Special Revenue $1,830,427 / $1,830,427; Federal Trust $191,152,983 / $191,152,983",
+   "values": {
+    "all": 583685074,
+    "gf": 165449662,
+    "fed": 382305966,
+    "oth": 35929446
+   },
+   "dept_ids": [
+    "va-262"
+   ]
+  },
+  {
+   "printed_name": "Wilson Workforce and Rehabilitation Center",
+   "locator": "PDF p. 446, heading 'Wilson Workforce and Rehabilitation Center (203)', 'Total for' line: FY 2027 $26,330,036 + FY 2028 $26,330,036; Fund Sources: General $6,828,497 / $6,828,497; Special $95,000 / $95,000; Federal Trust $19,406,539 / $19,406,539",
+   "values": {
+    "all": 52660072,
+    "gf": 13656994,
+    "fed": 38813078,
+    "oth": 190000
+   },
+   "dept_ids": [
+    "va-203"
+   ]
+  },
+  {
+   "printed_name": "Department of Social Services",
+   "locator": "PDF p. 467, heading 'DEPARTMENT OF SOCIAL SERVICES (765)', 'Total for' line: FY 2027 $2,641,187,987 + FY 2028 $2,778,169,707; Fund Sources: General $659,069,705 / $809,620,366; Special $681,380,196 / $681,380,196; Dedicated Special Revenue $135,775,041 / $135,775,041; Federal Trust $1,164,963,045 / $1,151,394,104",
+   "values": {
+    "all": 5419357694,
+    "gf": 1468690071,
+    "fed": 2316357149,
+    "oth": 1634310474
+   },
+   "dept_ids": [
+    "va-765"
+   ]
+  },
+  {
+   "printed_name": "Virginia Board for People with Disabilities",
+   "locator": "PDF p. 467, heading 'VIRGINIA BOARD FOR PEOPLE WITH DISABILITIES (606)', 'Total for' line: FY 2027 $2,344,109 + FY 2028 $2,344,109; Fund Sources: General $285,410 / $285,410; Federal Trust $2,058,699 / $2,058,699",
+   "values": {
+    "all": 4688218,
+    "gf": 570820,
+    "fed": 4117398,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-606"
+   ]
+  },
+  {
+   "printed_name": "Department for the Blind and Vision Impaired",
+   "locator": "PDF p. 469, heading 'DEPARTMENT FOR THE BLIND AND VISION IMPAIRED (702)', 'Total for' line: FY 2027 $97,708,681 + FY 2028 $97,708,681; Fund Sources: General $12,106,367 / $12,106,367; Special $2,363,827 / $2,363,827; Enterprise $65,869,643 / $65,869,643; Trust and Agency $400,109 / $400,109; Federal Trust $16,968,735 / $16,968,735",
+   "values": {
+    "all": 195417362,
+    "gf": 24212734,
+    "fed": 33937470,
+    "oth": 137267158
+   },
+   "dept_ids": [
+    "va-702"
+   ]
+  },
+  {
+   "printed_name": "Virginia Rehabilitation Center for the Blind and Vision Impaired",
+   "locator": "PDF p. 470, heading 'Virginia Rehabilitation Center for the Blind and Vision Impaired (263)', 'Total for' line: FY 2027 $3,416,144 + FY 2028 $3,416,144; Fund Sources: General $392,553 / $392,553; Special $44,145 / $44,145; Enterprise $50,000 / $50,000; Federal Trust $2,929,446 / $2,929,446",
+   "values": {
+    "all": 6832288,
+    "gf": 785106,
+    "fed": 5858892,
+    "oth": 188290
+   },
+   "dept_ids": [
+    "va-263"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Labor",
+   "locator": "PDF p. 471, heading 'SECRETARY OF LABOR (195)', 'Total for' line: FY 2027 $713,669 + FY 2028 $713,669; Fund Sources: General $713,669 / $713,669",
+   "values": {
+    "all": 1427338,
+    "gf": 1427338,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-195"
+   ]
+  },
+  {
+   "printed_name": "Department of Labor and Industry",
+   "locator": "PDF p. 472, heading 'DEPARTMENT OF LABOR AND INDUSTRY (181)', 'Total for' line: FY 2027 $29,972,618 + FY 2028 $27,107,618; Fund Sources: General $21,218,691 / $18,353,691; Special $2,155,477 / $2,155,477; Federal Trust $6,598,450 / $6,598,450",
+   "values": {
+    "all": 57080236,
+    "gf": 39572382,
+    "fed": 13196900,
+    "oth": 4310954
+   },
+   "dept_ids": [
+    "va-181"
+   ]
+  },
+  {
+   "printed_name": "Department of Professional and Occupational Regulation",
+   "locator": "PDF p. 473, heading 'DEPARTMENT OF PROFESSIONAL AND OCCUPATIONAL REGULATION (222)', 'Total for' line: FY 2027 $29,413,144 + FY 2028 $29,413,144; Fund Sources: Special $1,376,765 / $1,376,765; Dedicated Special Revenue $27,453,986 / $27,453,986; Federal Trust $582,393 / $582,393",
+   "values": {
+    "all": 58826288,
+    "gf": 0,
+    "fed": 1164786,
+    "oth": 57661502
+   },
+   "dept_ids": [
+    "va-222"
+   ]
+  },
+  {
+   "printed_name": "Department of Workforce Development and Advancement",
+   "locator": "PDF p. 475, heading 'DEPARTMENT OF WORKFORCE DEVELOPMENT AND ADVANCEMENT (327)', 'Total for' line: FY 2027 $130,100,698 + FY 2028 $128,400,698; Fund Sources: General $6,684,937 / $4,984,937; Special $537,638 / $537,638; Trust and Agency $122,878,123 / $122,878,123",
+   "values": {
+    "all": 258501396,
+    "gf": 11669874,
+    "fed": 0,
+    "oth": 246831522
+   },
+   "dept_ids": [
+    "va-327"
+   ]
+  },
+  {
+   "printed_name": "Virginia Employment Commission",
+   "locator": "PDF p. 477, heading 'VIRGINIA EMPLOYMENT COMMISSION (182)', 'Total for' line: FY 2027 $622,118,012 + FY 2028 $622,118,012; Fund Sources: General $357,167 / $357,167; Special $31,500,000 / $31,500,000; Trust and Agency $590,260,845 / $590,260,845",
+   "values": {
+    "all": 1244236024,
+    "gf": 714334,
+    "fed": 0,
+    "oth": 1243521690
+   },
+   "dept_ids": [
+    "va-182"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Natural Resources",
+   "locator": "PDF p. 479, heading 'SECRETARY OF NATURAL RESOURCES (183)', 'Total for' line: FY 2027 $2,895,227 + FY 2028 $1,395,227; Fund Sources: General $2,770,980 / $1,270,980; Federal Trust $124,247 / $124,247",
+   "values": {
+    "all": 4290454,
+    "gf": 4041960,
+    "fed": 248494,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-183"
+   ]
+  },
+  {
+   "printed_name": "Department of Conservation and Recreation",
+   "locator": "PDF p. 485, heading 'DEPARTMENT OF CONSERVATION AND RECREATION (199)', 'Total for' line: FY 2027 $597,476,453 + FY 2028 $269,578,167; Fund Sources: General $297,386,404 / $111,543,829; Special $40,538,342 / $40,316,724; Dedicated Special Revenue $245,369,703 / $103,486,260; Federal Trust $14,182,004 / $14,231,354",
+   "values": {
+    "all": 867054620,
+    "gf": 408930233,
+    "fed": 28413358,
+    "oth": 429711029
+   },
+   "dept_ids": [
+    "va-199"
+   ]
+  },
+  {
+   "printed_name": "Department of Environmental Quality",
+   "locator": "PDF p. 494, heading 'DEPARTMENT OF ENVIRONMENTAL QUALITY (440)', 'Total for' line: FY 2027 $678,366,783 + FY 2028 $229,655,254; Fund Sources: General $516,026,394 / $67,314,865; Special $15,850,486 / $15,850,486; Enterprise $14,886,179 / $14,886,179; Trust and Agency $39,665,026 / $39,665,026; Dedicated Special Revenue $59,646,093 / $59,646,093; Federal Trust $32,292,605 / $32,292,605",
+   "values": {
+    "all": 908022037,
+    "gf": 583341259,
+    "fed": 64585210,
+    "oth": 260095568
+   },
+   "dept_ids": [
+    "va-440"
+   ]
+  },
+  {
+   "printed_name": "Department of Wildlife Resources",
+   "locator": "PDF p. 496, heading 'DEPARTMENT OF WILDLIFE RESOURCES (403)', 'Total for' line: FY 2027 $84,229,708 + FY 2028 $83,816,056; Fund Sources: General $204,545 / $204,545; Dedicated Special Revenue $65,193,656 / $64,780,004; Federal Trust $18,831,507 / $18,831,507",
+   "values": {
+    "all": 168045764,
+    "gf": 409090,
+    "fed": 37663014,
+    "oth": 129973660
+   },
+   "dept_ids": [
+    "va-403"
+   ]
+  },
+  {
+   "printed_name": "Department of Historic Resources",
+   "locator": "PDF p. 500, heading 'DEPARTMENT OF HISTORIC RESOURCES (423)', 'Total for' line: FY 2027 $26,629,420 + FY 2028 $17,166,620; Fund Sources: General $22,667,614 / $13,204,814; Special $1,347,363 / $1,347,363; Commonwealth Transportation $226,807 / $226,807; Dedicated Special Revenue $50,000 / $50,000; Federal Trust $2,337,636 / $2,337,636",
+   "values": {
+    "all": 43796040,
+    "gf": 35872428,
+    "fed": 4675272,
+    "oth": 3248340
+   },
+   "dept_ids": [
+    "va-423"
+   ]
+  },
+  {
+   "printed_name": "Marine Resources Commission",
+   "locator": "PDF p. 503, heading 'MARINE RESOURCES COMMISSION (402)', 'Total for' line: FY 2027 $34,385,598 + FY 2028 $34,495,046; Fund Sources: General $19,529,050 / $19,638,498; Special $4,816,272 / $4,816,272; Commonwealth Transportation $363,743 / $363,743; Dedicated Special Revenue $6,066,015 / $6,066,015; Federal Trust $3,610,518 / $3,610,518",
+   "values": {
+    "all": 68880644,
+    "gf": 39167548,
+    "fed": 7221036,
+    "oth": 22492060
+   },
+   "dept_ids": [
+    "va-402"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Public Safety and Homeland Security",
+   "locator": "PDF p. 505, heading 'SECRETARY OF PUBLIC SAFETY AND HOMELAND SECURITY (187)', 'Total for' line: FY 2027 $1,592,030 + FY 2028 $1,592,030; Fund Sources: General $958,120 / $958,120; Federal Trust $633,910 / $633,910",
+   "values": {
+    "all": 3184060,
+    "gf": 1916240,
+    "fed": 1267820,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-187"
+   ]
+  },
+  {
+   "printed_name": "Commonwealth's Attorneys' Services Council",
+   "locator": "PDF p. 506, heading 'COMMONWEALTH'S ATTORNEYS' SERVICES COUNCIL (957)', 'Total for' line: FY 2027 $2,526,835 + FY 2028 $2,526,835; Fund Sources: General $877,808 / $877,808; Special $1,425,238 / $1,425,238; Federal Trust $223,789 / $223,789",
+   "values": {
+    "all": 5053670,
+    "gf": 1755616,
+    "fed": 447578,
+    "oth": 2850476
+   },
+   "dept_ids": [
+    "va-957"
+   ]
+  },
+  {
+   "printed_name": "Department of Corrections",
+   "locator": "PDF p. 515, heading 'DEPARTMENT OF CORRECTIONS (799)', 'Total for' line: FY 2027 $1,668,117,981 + FY 2028 $1,655,851,513; Fund Sources: General $1,591,374,929 / $1,579,108,461; Special $69,233,883 / $69,233,883; Dedicated Special Revenue $3,256,636 / $3,256,636; Federal Trust $4,252,533 / $4,252,533",
+   "values": {
+    "all": 3323969494,
+    "gf": 3170483390,
+    "fed": 8505066,
+    "oth": 144981038
+   },
+   "dept_ids": [
+    "va-799"
+   ]
+  },
+  {
+   "printed_name": "Department of Criminal Justice Services",
+   "locator": "PDF p. 526, heading 'DEPARTMENT OF CRIMINAL JUSTICE SERVICES (140)', 'Total for' line: FY 2027 $503,244,346 + FY 2028 $495,752,150; Fund Sources: General $386,379,502 / $386,087,306; Special $10,522,537 / $10,522,537; Trust and Agency $4,298,130 / $4,298,130; Dedicated Special Revenue $20,805,820 / $13,605,820; Federal Trust $81,238,357 / $81,238,357",
+   "values": {
+    "all": 998996496,
+    "gf": 772466808,
+    "fed": 162476714,
+    "oth": 64052974
+   },
+   "dept_ids": [
+    "va-140"
+   ]
+  },
+  {
+   "printed_name": "Department of Emergency Management",
+   "locator": "PDF p. 532, heading 'DEPARTMENT OF EMERGENCY MANAGEMENT (127)', 'Total for' line: FY 2027 $104,211,241 + FY 2028 $104,020,763; Fund Sources: General $16,222,748 / $15,941,989; Special $4,423,893 / $4,514,174; Commonwealth Transportation $1,411,102 / $1,411,102; Dedicated Special Revenue $26,046,657 / $26,046,657; Federal Trust $56,106,841 / $56,106,841",
+   "values": {
+    "all": 208232004,
+    "gf": 32164737,
+    "fed": 112213682,
+    "oth": 63853585
+   },
+   "dept_ids": [
+    "va-127"
+   ]
+  },
+  {
+   "printed_name": "Department of Fire Programs",
+   "locator": "PDF p. 533, heading 'DEPARTMENT OF FIRE PROGRAMS (960)', 'Total for' line: FY 2027 $72,285,045 + FY 2028 $72,096,945; Fund Sources: General $6,215,678 / $6,027,578; Special $65,819,367 / $65,819,367; Federal Trust $250,000 / $250,000",
+   "values": {
+    "all": 144381990,
+    "gf": 12243256,
+    "fed": 500000,
+    "oth": 131638734
+   },
+   "dept_ids": [
+    "va-960"
+   ]
+  },
+  {
+   "printed_name": "Department of Forensic Science",
+   "locator": "PDF p. 535, heading 'DEPARTMENT OF FORENSIC SCIENCE (778)', 'Total for' line: FY 2027 $67,823,555 + FY 2028 $67,874,591; Fund Sources: General $64,966,190 / $65,017,226; Federal Trust $2,857,365 / $2,857,365",
+   "values": {
+    "all": 135698146,
+    "gf": 129983416,
+    "fed": 5714730,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-778"
+   ]
+  },
+  {
+   "printed_name": "Department of Juvenile Justice",
+   "locator": "PDF p. 539, heading 'DEPARTMENT OF JUVENILE JUSTICE (777)', 'Total for' line: FY 2027 $275,594,808 + FY 2028 $275,314,995; Fund Sources: General $266,675,355 / $266,395,542; Special $1,952,596 / $1,952,596; Federal Trust $6,966,857 / $6,966,857",
+   "values": {
+    "all": 550909803,
+    "gf": 533070897,
+    "fed": 13933714,
+    "oth": 3905192
+   },
+   "dept_ids": [
+    "va-777"
+   ]
+  },
+  {
+   "printed_name": "Department of State Police",
+   "locator": "PDF p. 545, heading 'DEPARTMENT OF STATE POLICE (156)', 'Total for' line: FY 2027 $618,345,017 + FY 2028 $647,051,354; Fund Sources: General $495,954,431 / $524,664,740; Special $72,580,218 / $72,576,246; Commonwealth Transportation $9,205,530 / $9,205,530; Dedicated Special Revenue $22,738,760 / $22,738,760; Federal Trust $17,866,078 / $17,866,078",
+   "values": {
+    "all": 1265396371,
+    "gf": 1020619171,
+    "fed": 35732156,
+    "oth": 209045044
+   },
+   "dept_ids": [
+    "va-156"
+   ]
+  },
+  {
+   "printed_name": "Virginia Parole Board",
+   "locator": "PDF p. 546, heading 'VIRGINIA PAROLE BOARD (766)', 'Total for' line: FY 2027 $3,150,699 + FY 2028 $3,176,672; Fund Sources: General $3,095,339 / $3,121,312; Federal Trust $55,360 / $55,360",
+   "values": {
+    "all": 6327371,
+    "gf": 6216651,
+    "fed": 110720,
+    "oth": 0
+   },
+   "dept_ids": [
+    "va-766"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Transportation",
+   "locator": "PDF p. 550, heading 'SECRETARY OF TRANSPORTATION (186)', 'Total for' line: FY 2027 $1,120,845 + FY 2028 $1,120,845; Fund Sources: Commonwealth Transportation $1,120,845 / $1,120,845",
+   "values": {
+    "all": 2241690,
+    "gf": 0,
+    "fed": 0,
+    "oth": 2241690
+   },
+   "dept_ids": [
+    "va-186"
+   ]
+  },
+  {
+   "printed_name": "Virginia Commercial Space Flight Authority",
+   "locator": "PDF p. 551, heading 'VIRGINIA COMMERCIAL SPACE FLIGHT AUTHORITY (509)', 'Total for' line: FY 2027 $26,008,492 + FY 2028 $26,334,093; Fund Sources: Commonwealth Transportation $26,008,492 / $26,334,093",
+   "values": {
+    "all": 52342585,
+    "gf": 0,
+    "fed": 0,
+    "oth": 52342585
+   },
+   "dept_ids": [
+    "va-509"
+   ]
+  },
+  {
+   "printed_name": "Department of Aviation",
+   "locator": "PDF p. 552, heading 'DEPARTMENT OF AVIATION (841)', 'Total for' line: FY 2027 $43,798,518 + FY 2028 $43,798,518; Fund Sources: General $30,246 / $30,246; Commonwealth Transportation $43,062,717 / $43,062,717; Federal Trust $705,555 / $705,555",
+   "values": {
+    "all": 87597036,
+    "gf": 60492,
+    "fed": 1411110,
+    "oth": 86125434
+   },
+   "dept_ids": [
+    "va-841"
+   ]
+  },
+  {
+   "printed_name": "Department of Motor Vehicles",
+   "locator": "PDF p. 555, heading 'DEPARTMENT OF MOTOR VEHICLES (154)', 'Total for' line: FY 2027 $388,472,700 + FY 2028 $388,348,121; Fund Sources: Commonwealth Transportation $366,832,197 / $366,832,197; Trust and Agency $5,446,600 / $5,446,600; Dedicated Special Revenue $224,579 / $100,000; Federal Trust $15,969,324 / $15,969,324",
+   "values": {
+    "all": 776820821,
+    "gf": 0,
+    "fed": 31938648,
+    "oth": 744882173
+   },
+   "dept_ids": [
+    "va-154"
+   ]
+  },
+  {
+   "printed_name": "Department of Motor Vehicles Transfer Payments",
+   "locator": "PDF p. 556, heading 'Department of Motor Vehicles Transfer Payments (530)', 'Total for' line: FY 2027 $135,346,529 + FY 2028 $135,346,529; Fund Sources: Commonwealth Transportation $391,500 / $391,500; Trust and Agency $8,000,000 / $8,000,000; Dedicated Special Revenue $103,700,000 / $103,700,000; Federal Trust $23,255,029 / $23,255,029",
+   "values": {
+    "all": 270693058,
+    "gf": 0,
+    "fed": 46510058,
+    "oth": 224183000
+   },
+   "dept_ids": [
+    "va-530"
+   ]
+  },
+  {
+   "printed_name": "Virginia Passenger Rail Authority",
+   "locator": "PDF p. 556, heading 'VIRGINIA PASSENGER RAIL AUTHORITY (522)', 'Total for' line: FY 2027 $847,679,835 + FY 2028 $229,479,228; Fund Sources: Commonwealth Transportation $847,679,835 / $229,479,228",
+   "values": {
+    "all": 1077159063,
+    "gf": 0,
+    "fed": 0,
+    "oth": 1077159063
+   },
+   "dept_ids": [
+    "va-522"
+   ]
+  },
+  {
+   "printed_name": "Department of Rail and Public Transportation",
+   "locator": "PDF p. 559, heading 'DEPARTMENT OF RAIL AND PUBLIC TRANSPORTATION (505)', 'Total for' line: FY 2027 $1,150,375,953 + FY 2028 $978,133,033; Fund Sources: General $172,300,000 / $0; Special $2,139,844 / $2,139,844; Commonwealth Transportation $816,536,109 / $816,593,189; Dedicated Special Revenue $159,400,000 / $159,400,000",
+   "values": {
+    "all": 2128508986,
+    "gf": 172300000,
+    "fed": 0,
+    "oth": 1956208986
+   },
+   "dept_ids": [
+    "va-505"
+   ]
+  },
+  {
+   "printed_name": "Department of Transportation",
+   "locator": "PDF p. 570, heading 'DEPARTMENT OF TRANSPORTATION (501)', 'Total for' line: FY 2027 $8,544,839,849 + FY 2028 $7,670,239,051; Fund Sources: General $7,000,000 / $24,000,000; Commonwealth Transportation $7,537,047,273 / $7,049,998,752; Trust and Agency $429,371,984 / $375,326,515; Dedicated Special Revenue $571,420,592 / $220,913,784",
+   "values": {
+    "all": 16215078900,
+    "gf": 31000000,
+    "fed": 0,
+    "oth": 16184078900
+   },
+   "dept_ids": [
+    "va-501"
+   ]
+  },
+  {
+   "printed_name": "Department of Transportation Transfer Payments",
+   "locator": "PDF p. 571, heading 'Department of Transportation Transfer Payments (503)', 'Total for' line: FY 2027 $1,032,752,686 + FY 2028 $1,072,058,566; Fund Sources: Dedicated Special Revenue $1,032,752,686 / $1,072,058,566",
+   "values": {
+    "all": 2104811252,
+    "gf": 0,
+    "fed": 0,
+    "oth": 2104811252
+   },
+   "dept_ids": [
+    "va-503"
+   ]
+  },
+  {
+   "printed_name": "Motor Vehicle Dealer Board",
+   "locator": "PDF p. 572, heading 'MOTOR VEHICLE DEALER BOARD (506)', 'Total for' line: FY 2027 $3,708,274 + FY 2028 $3,708,274; Fund Sources: Special $3,708,274 / $3,708,274",
+   "values": {
+    "all": 7416548,
+    "gf": 0,
+    "fed": 0,
+    "oth": 7416548
+   },
+   "dept_ids": [
+    "va-506"
+   ]
+  },
+  {
+   "printed_name": "Virginia Port Authority",
+   "locator": "PDF p. 575, heading 'VIRGINIA PORT AUTHORITY (407)', 'Total for' line: FY 2027 $319,547,264 + FY 2028 $305,392,264; Fund Sources: General $21,500,000 / $1,500,000; Special $218,278,375 / $224,803,375; Commonwealth Transportation $61,768,889 / $61,088,889; Dedicated Special Revenue $4,000,000 / $4,000,000; Federal Trust $14,000,000 / $14,000,000",
+   "values": {
+    "all": 624939528,
+    "gf": 23000000,
+    "fed": 28000000,
+    "oth": 573939528
+   },
+   "dept_ids": [
+    "va-407"
+   ]
+  },
+  {
+   "printed_name": "Secretary of Veterans and Defense Affairs",
+   "locator": "PDF p. 577, heading 'SECRETARY OF VETERANS AND DEFENSE AFFAIRS (454)', 'Total for' line: FY 2027 $6,932,050 + FY 2028 $4,932,050; Fund Sources: General $4,064,513 / $2,064,513; Trust and Agency $2,474,499 / $2,474,499; Federal Trust $393,038 / $393,038",
+   "values": {
+    "all": 11864100,
+    "gf": 6129026,
+    "fed": 786076,
+    "oth": 4948998
+   },
+   "dept_ids": [
+    "va-454"
+   ]
+  },
+  {
+   "printed_name": "Department of Veterans Services",
+   "locator": "PDF p. 579, heading 'DEPARTMENT OF VETERANS SERVICES (912)', 'Total for' line: FY 2027 $161,547,595 + FY 2028 $154,012,810; Fund Sources: General $49,818,097 / $42,283,312; Special $58,267,457 / $58,267,457; Dedicated Special Revenue $850,000 / $850,000; Federal Trust $52,612,041 / $52,612,041",
+   "values": {
+    "all": 315560405,
+    "gf": 92101409,
+    "fed": 105224082,
+    "oth": 118234914
+   },
+   "dept_ids": [
+    "va-912"
+   ]
+  },
+  {
+   "printed_name": "Veterans Services Foundation",
+   "locator": "PDF p. 580, heading 'VETERANS SERVICES FOUNDATION (913)', 'Total for' line: FY 2027 $1,334,852 + FY 2028 $1,334,852; Fund Sources: General $485,665 / $485,665; Dedicated Special Revenue $849,187 / $849,187",
+   "values": {
+    "all": 2669704,
+    "gf": 971330,
+    "fed": 0,
+    "oth": 1698374
+   },
+   "dept_ids": [
+    "va-913"
+   ]
+  },
+  {
+   "printed_name": "Department of Military Affairs",
+   "locator": "PDF p. 582, heading 'DEPARTMENT OF MILITARY AFFAIRS (123)', 'Total for' line: FY 2027 $88,134,779 + FY 2028 $87,934,779; Fund Sources: General $16,815,426 / $16,615,426; Special $1,734,067 / $1,734,067; Dedicated Special Revenue $4,597,691 / $4,597,691; Federal Trust $64,987,595 / $64,987,595",
+   "values": {
+    "all": 176069558,
+    "gf": 33430852,
+    "fed": 129975190,
+    "oth": 12663516
+   },
+   "dept_ids": [
+    "va-123"
+   ]
+  },
+  {
+   "printed_name": "Central Appropriations",
+   "locator": "PDF p. 600, heading 'CENTRAL APPROPRIATIONS (995)', 'Total for' line: FY 2027 $1,389,579,737 + FY 2028 $733,649,964; Fund Sources: General $1,331,101,219 / $675,171,446; Higher Education Operating $18,128,518 / $18,128,518; Trust and Agency $40,350,000 / $40,350,000",
+   "values": {
+    "all": 2123229701,
+    "gf": 2006272665,
+    "fed": 0,
+    "oth": 116957036
+   },
+   "dept_ids": [
+    "va-995"
+   ]
+  },
+  {
+   "printed_name": "State Corporation Commission",
+   "locator": "PDF p. 604, heading 'STATE CORPORATION COMMISSION (171)', 'Total for' line: FY 2027 $869,549,813 + FY 2028 $718,150,387; Fund Sources: General $170,573,599 / $20,573,599; Special $142,450,605 / $141,802,357; Trust and Agency $12,616,096 / $12,616,096; Dedicated Special Revenue $58,518,081 / $57,766,903; Federal Trust $485,391,432 / $485,391,432",
+   "values": {
+    "all": 1587700200,
+    "gf": 191147198,
+    "fed": 970782864,
+    "oth": 425770138
+   },
+   "dept_ids": [
+    "va-171"
+   ]
+  },
+  {
+   "printed_name": "Virginia Lottery",
+   "locator": "PDF p. 606, heading 'VIRGINIA LOTTERY (172)', 'Total for' line: FY 2027 $946,121,642 + FY 2028 $954,922,742; Fund Sources: Enterprise $835,455,965 / $844,257,065; Dedicated Special Revenue $110,665,677 / $110,665,677",
+   "values": {
+    "all": 1901044384,
+    "gf": 0,
+    "fed": 0,
+    "oth": 1901044384
+   },
+   "dept_ids": [
+    "va-172"
+   ]
+  },
+  {
+   "printed_name": "Commonwealth Savers Plan",
+   "locator": "PDF p. 607, heading 'COMMONWEALTH SAVERS PLAN (174)', 'Total for' line: FY 2027 $305,901,672 + FY 2028 $305,966,020; Fund Sources: Enterprise $305,901,672 / $305,966,020",
+   "values": {
+    "all": 611867692,
+    "gf": 0,
+    "fed": 0,
+    "oth": 611867692
+   },
+   "dept_ids": [
+    "va-174"
+   ]
+  },
+  {
+   "printed_name": "Virginia Retirement System",
+   "locator": "PDF p. 609, heading 'VIRGINIA RETIREMENT SYSTEM (158)', 'Total for' line: FY 2027 $166,352,657 + FY 2028 $171,093,880; Fund Sources: General $295,000 / $95,000; Trust and Agency $166,057,657 / $170,998,880",
+   "values": {
+    "all": 337446537,
+    "gf": 390000,
+    "fed": 0,
+    "oth": 337056537
+   },
+   "dept_ids": [
+    "va-158"
+   ]
+  },
+  {
+   "printed_name": "Virginia Workers' Compensation Commission",
+   "locator": "PDF p. 610, heading 'VIRGINIA WORKERS' COMPENSATION COMMISSION (191)', 'Total for' line: FY 2027 $65,536,546 + FY 2028 $64,026,546; Fund Sources: General $6,723,222 / $6,693,222; Dedicated Special Revenue $56,801,324 / $55,321,324; Federal Trust $2,012,000 / $2,012,000",
+   "values": {
+    "all": 129563092,
+    "gf": 13416444,
+    "fed": 4024000,
+    "oth": 112122648
+   },
+   "dept_ids": [
+    "va-191"
+   ]
+  },
+  {
+   "printed_name": "Virginia Alcoholic Beverage Control Authority",
+   "locator": "PDF p. 611, heading 'VIRGINIA ALCOHOLIC BEVERAGE CONTROL AUTHORITY (999)', 'Total for' line: FY 2027 $1,148,604,568 + FY 2028 $1,147,249,293; Fund Sources: Enterprise $1,147,904,568 / $1,146,549,293; Federal Trust $700,000 / $700,000",
+   "values": {
+    "all": 2295853861,
+    "gf": 0,
+    "fed": 1400000,
+    "oth": 2294453861
+   },
+   "dept_ids": [
+    "va-999"
+   ]
+  },
+  {
+   "printed_name": "Virginia Cannabis Control Authority",
+   "locator": "PDF p. 612, heading 'VIRGINIA CANNABIS CONTROL AUTHORITY (977)', 'Total for' line: FY 2027 $24,560,421 + FY 2028 $22,158,026; Fund Sources: General $4,028,024 / $0; Special $20,532,397 / $22,158,026",
+   "values": {
+    "all": 46718447,
+    "gf": 4028024,
+    "fed": 0,
+    "oth": 42690423
+   },
+   "dept_ids": [
+    "va-977"
+   ]
+  },
+  {
+   "printed_name": "Opioid Abatement Authority",
+   "locator": "PDF p. 613, heading 'OPIOID ABATEMENT AUTHORITY (856)', 'Total for' line: FY 2027 $83,729,226 + FY 2028 $79,708,501; Fund Sources: Special $83,729,226 / $79,708,501",
+   "values": {
+    "all": 163437727,
+    "gf": 0,
+    "fed": 0,
+    "oth": 163437727
+   },
+   "dept_ids": [
+    "va-856"
+   ]
+  },
+  {
+   "printed_name": "State Grants to Nonstate Entities-Nonstate Agencies",
+   "locator": "PDF p. 615, heading 'STATE GRANTS TO NONSTATE ENTITIES-NONSTATE AGENCIES (986)', 'Total for' line: FY 2027 $0 + FY 2028 $0; Fund Sources: none printed",
+   "values": {
+    "all": 0,
+    "gf": 0,
+    "fed": 0,
+    "oth": 0
+   },
+   "dept_ids": [],
+   "no_dept_reason": "State Grants to Nonstate Entities-Nonstate Agencies: Item 494 prints $0 for both years."
+  }
+ ],
+ "exempt": []
+}

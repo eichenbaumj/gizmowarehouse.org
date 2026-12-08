@@ -198,6 +198,21 @@ def parse_oh() -> dict:
         ag_s = str(ag).strip()
         fg_s = str(fg).strip()
         ali_s = str(ali or "").strip()
+        d_name = agencies.get(ag_s, ag_s)
+        p_area = OH_POLICY_OVERRIDES.get(ag_s) or classify_policy_area_by_name(d_name)
+
+        def excluded_row() -> dict:
+            """Record a removed line against its agency (by fund) so agency checks can rebuild the Act's totals."""
+            return {
+                "adj": "excluded",
+                "dept_id": f"oh-{ag_s.lower()}",
+                "dept_name": d_name,
+                "policy_area": p_area,
+                "general_fund": tot if fg_s == "GRF" else 0.0,
+                "federal_funds": tot if fg_s == "FED" else 0.0,
+                "other_funds": tot if fg_s not in ("GRF", "FED") else 0.0,
+                "citation": f"HB 96 · {ag_s} {ali_s} ({fund}) excluded",
+            }
 
         # Exclude non-operating fiduciary clearing (tax refunds, county permissive tax distributions,
         # payroll withholding/health plan clearing), internal service billings, holding accounts,
@@ -212,12 +227,14 @@ def parse_oh() -> dict:
                 excl["fiduciary"] += tot
             else:
                 excl["isa_hld"] += tot
+            raw_lines.append(excluded_row())
             continue
         if ag_s == "CSF" and fg_s == "DSF" and ali_s in GO_DEBT_PAIRS:
             if grf_debt.get(GO_DEBT_PAIRS[ali_s]) != (fy26, fy27):
                 raise RuntimeError(f"OH CSF {ali_s} no longer mirrors GRF {GO_DEBT_PAIRS[ali_s]}; recheck the debt-service pairing")
             excluded_passthroughs += tot
             excl["go_debt"] += tot
+            raw_lines.append(excluded_row())
             continue
 
         if ag_s == "MCD" and ali_s == "651525" and fg_s == "GRF":
@@ -234,8 +251,6 @@ def parse_oh() -> dict:
             fed = tot if fg_s == "FED" else 0.0
             oth = tot if fg_s not in ("GRF", "FED") else 0.0
 
-        d_name = agencies.get(ag_s, ag_s)
-        p_area = OH_POLICY_OVERRIDES.get(ag_s) or classify_policy_area_by_name(d_name)
         fg_label = FUND_GROUP_NAMES.get(fg_s, f"{fg_s} Funds")
 
         raw_lines.append({
@@ -257,9 +272,10 @@ def parse_oh() -> dict:
     if not mcd_split_applied:
         raise RuntimeError("Did not apply OH MCD 651525 State/Federal split")
 
-    net_all = sum(x["general_fund"] + x["federal_funds"] + x["other_funds"] for x in raw_lines)
-    net_gf = sum(x["general_fund"] for x in raw_lines)
-    net_fed = sum(x["federal_funds"] for x in raw_lines)
+    chart_lines = [x for x in raw_lines if not x.get("adj")]
+    net_all = sum(x["general_fund"] + x["federal_funds"] + x["other_funds"] for x in chart_lines)
+    net_gf = sum(x["general_fund"] for x in chart_lines)
+    net_fed = sum(x["federal_funds"] for x in chart_lines)
     gross_all = net_all + excluded_passthroughs
 
     meta = {

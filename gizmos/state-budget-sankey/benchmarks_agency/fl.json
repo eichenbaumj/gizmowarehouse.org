@@ -1,0 +1,517 @@
+{
+ "state": "FL",
+ "document": "Enrolled HB 5001-E, General Appropriations Act for FY 2026-27 (2026 Special Session E), Florida Legislature",
+ "short_doc": "GAA department totals (HB 5001-E)",
+ "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/BillText/er/PDF",
+ "kind": "parse_completeness",
+ "note": "Department totals printed in the enrolled GAA ('TOTAL: <department>' blocks, in dollars), the same file parse_fl.py reads; the parser reads only Specific Appropriation fund lines and skips every TOTAL block, so these are printed figures it does not use. Each is cross-checked against the bill's Summary by Section by Department ($M), and all rows add to the seven printed section totals ($114,461,515,410). Printed before the June 29 vetoes, so basis = chart + vetoed. The Department of Education is split across three chart departments using its printed recap and program totals, which add to the printed DOE total.",
+ "tol_usd": 2,
+ "basis": {
+  "all": [
+   "chart",
+   "vetoed"
+  ],
+  "gf": [
+   "chart",
+   "vetoed"
+  ]
+ },
+ "rows": [
+  {
+   "printed_name": "AGENCY FOR HEALTH CARE ADMINISTRATION",
+   "dept_ids": [
+    "fl-agency-for-health-care-administration"
+   ],
+   "locator": "p. 87, 'TOTAL: AGENCY FOR HEALTH CARE ADMINISTRATION' (text line 7490, Section 3); GR $13,536,731,335, Trust Funds $24,516,844,787; summary by department $38,053.6M",
+   "values": {
+    "all": 38053576122,
+    "gf": 13536731335
+   }
+  },
+  {
+   "printed_name": "AGENCY FOR PERSONS WITH DISABILITIES",
+   "dept_ids": [
+    "fl-agency-for-persons-with-disabilities"
+   ],
+   "locator": "p. 96, 'TOTAL: AGENCY FOR PERSONS WITH DISABILITIES' (text line 8220, Section 3); GR $1,244,916,036, Trust Funds $149,122,582; summary by department $1,394.0M",
+   "values": {
+    "all": 1394038618,
+    "gf": 1244916036
+   }
+  },
+  {
+   "printed_name": "CHILDREN AND FAMILIES, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-children-and-families"
+   ],
+   "locator": "p. 123, 'TOTAL: CHILDREN AND FAMILIES, DEPARTMENT OF' (text line 10585, Section 3); GR $3,024,088,857, Trust Funds $1,837,547,745; summary by department $4,861.6M",
+   "values": {
+    "all": 4861636602,
+    "gf": 3024088857
+   }
+  },
+  {
+   "printed_name": "ELDER AFFAIRS, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-elder-affairs"
+   ],
+   "locator": "p. 130, 'TOTAL: ELDER AFFAIRS, DEPARTMENT OF' (text line 11215, Section 3); GR $279,968,503, Trust Funds $233,430,285; summary by department $513.4M",
+   "values": {
+    "all": 513398788,
+    "gf": 279968503
+   }
+  },
+  {
+   "printed_name": "HEALTH, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-health"
+   ],
+   "locator": "p. 159, 'TOTAL: HEALTH, DEPARTMENT OF' (text line 13711, Section 3); GR $1,098,592,493, Trust Funds $3,066,769,994; summary by department $4,165.4M",
+   "values": {
+    "all": 4165362487,
+    "gf": 1098592493
+   }
+  },
+  {
+   "printed_name": "VETERANS' AFFAIRS, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-veterans-affairs"
+   ],
+   "locator": "p. 164, 'TOTAL: VETERANS' AFFAIRS, DEPARTMENT OF' (text line 14169, Section 3); GR $59,637,704, Trust Funds $181,154,024; summary by department $240.8M",
+   "values": {
+    "all": 240791728,
+    "gf": 59637704
+   }
+  },
+  {
+   "printed_name": "CORRECTIONS, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-corrections"
+   ],
+   "locator": "p. 188, 'TOTAL: CORRECTIONS, DEPARTMENT OF' (text line 16139, Section 4); GR $3,971,867,346, Trust Funds $79,126,777; summary by department $4,051.0M",
+   "values": {
+    "all": 4050994123,
+    "gf": 3971867346
+   }
+  },
+  {
+   "printed_name": "FLORIDA COMMISSION ON OFFENDER REVIEW",
+   "dept_ids": [
+    "fl-commission-on-offender-review"
+   ],
+   "locator": "p. 189, 'TOTAL: FLORIDA COMMISSION ON OFFENDER REVIEW' (text line 16210, Section 4); GR $17,667,097, Trust Funds $0; summary by department $17.7M",
+   "values": {
+    "all": 17667097,
+    "gf": 17667097
+   }
+  },
+  {
+   "printed_name": "JUSTICE ADMINISTRATION",
+   "dept_ids": [
+    "fl-justice-administration"
+   ],
+   "locator": "p. 235, 'TOTAL: JUSTICE ADMINISTRATION' (text line 20149, Section 4); GR $1,159,859,735, Trust Funds $252,590,107; summary by department $1,412.4M",
+   "values": {
+    "all": 1412449842,
+    "gf": 1159859735
+   }
+  },
+  {
+   "printed_name": "JUVENILE JUSTICE, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-juvenile-justice"
+   ],
+   "locator": "p. 245, 'TOTAL: JUVENILE JUSTICE, DEPARTMENT OF' (text line 21025, Section 4); GR $646,212,343, Trust Funds $167,684,797; summary by department $813.9M",
+   "values": {
+    "all": 813897140,
+    "gf": 646212343
+   }
+  },
+  {
+   "printed_name": "LAW ENFORCEMENT, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-law-enforcement"
+   ],
+   "locator": "p. 260, 'TOTAL: LAW ENFORCEMENT, DEPARTMENT OF' (text line 22337, Section 4); GR $375,217,253, Trust Funds $194,266,298; summary by department $569.5M",
+   "values": {
+    "all": 569483551,
+    "gf": 375217253
+   }
+  },
+  {
+   "printed_name": "LEGAL AFFAIRS, DEPARTMENT OF, AND ATTORNEY GENERAL",
+   "dept_ids": [
+    "fl-department-of-legal-affairs-attorney-general"
+   ],
+   "locator": "p. 272, 'TOTAL: LEGAL AFFAIRS, DEPARTMENT OF, AND ATTORNEY GENERAL' (text line 23331, Section 4); GR $112,362,903, Trust Funds $248,011,385; summary by department $360.4M",
+   "values": {
+    "all": 360374288,
+    "gf": 112362903
+   }
+  },
+  {
+   "printed_name": "AGRICULTURE AND CONSUMER SERVICES, DEPARTMENT OF, AND COMMISSIONER OF AGRICULTURE",
+   "dept_ids": [
+    "fl-department-of-agriculture-consumer-services"
+   ],
+   "locator": "p. 294, 'TOTAL: AGRICULTURE AND CONSUMER SERVICES, DEPARTMENT OF, AND COMMISSIONER OF AGRICULTURE' (text line 25203, Section 5); GR $678,010,531, Trust Funds $2,204,138,688; summary by department $2,882.1M",
+   "values": {
+    "all": 2882149219,
+    "gf": 678010531
+   }
+  },
+  {
+   "printed_name": "ENVIRONMENTAL PROTECTION, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-environmental-protection"
+   ],
+   "locator": "p. 331, 'TOTAL: ENVIRONMENTAL PROTECTION, DEPARTMENT OF' (text line 28417, Section 5); GR $480,678,777, Trust Funds $1,976,814,006; summary by department $2,457.5M",
+   "values": {
+    "all": 2457492783,
+    "gf": 480678777
+   }
+  },
+  {
+   "printed_name": "FISH AND WILDLIFE CONSERVATION COMMISSION",
+   "dept_ids": [
+    "fl-fish-and-wildlife-conservation-commission"
+   ],
+   "locator": "p. 347, 'TOTAL: FISH AND WILDLIFE CONSERVATION COMMISSION' (text line 29740, Section 5); GR $177,350,078, Trust Funds $410,543,256; summary by department $587.9M",
+   "values": {
+    "all": 587893334,
+    "gf": 177350078
+   }
+  },
+  {
+   "printed_name": "TRANSPORTATION, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-transportation"
+   ],
+   "locator": "p. 360, 'TOTAL: TRANSPORTATION, DEPARTMENT OF' (text line 30899, Section 5); GR $8,335,550, Trust Funds $13,243,403,463; summary by department $13,251.7M",
+   "values": {
+    "all": 13251739013,
+    "gf": 8335550
+   }
+  },
+  {
+   "printed_name": "ADMINISTERED FUNDS",
+   "dept_ids": [
+    "fl-administered-funds"
+   ],
+   "locator": "p. 362, 'TOTAL: PROGRAM: ADMINISTERED FUNDS' (text line 31015, Section 6); GR $182,677,742, Trust Funds $30,793,060; summary by department $213.5M",
+   "values": {
+    "all": 213470802,
+    "gf": 182677742
+   }
+  },
+  {
+   "printed_name": "BUSINESS AND PROFESSIONAL REGULATION, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-business-professional-regulation"
+   ],
+   "locator": "p. 374, 'TOTAL: BUSINESS AND PROFESSIONAL REGULATION, DEPARTMENT OF' (text line 32075, Section 6); GR $7,024,597, Trust Funds $299,693,060; summary by department $306.7M",
+   "values": {
+    "all": 306717657,
+    "gf": 7024597
+   }
+  },
+  {
+   "printed_name": "CITRUS, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-citrus"
+   ],
+   "locator": "p. 376, 'TOTAL: PROGRAM: CITRUS, DEPARTMENT OF' (text line 32238, Section 6); GR $17,650,000, Trust Funds $21,914,201; summary by department $39.6M",
+   "values": {
+    "all": 39564201,
+    "gf": 17650000
+   }
+  },
+  {
+   "printed_name": "COMMERCE, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-commerce"
+   ],
+   "locator": "p. 393, 'TOTAL: COMMERCE, DEPARTMENT OF' (text line 33704, Section 6); GR $307,794,633, Trust Funds $1,015,919,838; summary by department $1,323.7M",
+   "values": {
+    "all": 1323714471,
+    "gf": 307794633
+   }
+  },
+  {
+   "printed_name": "FINANCIAL SERVICES, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-financial-services"
+   ],
+   "locator": "p. 424, 'TOTAL: FINANCIAL SERVICES, DEPARTMENT OF' (text line 36353, Section 6); GR $98,153,959, Trust Funds $567,806,608; summary by department $666.0M",
+   "values": {
+    "all": 665960567,
+    "gf": 98153959
+   }
+  },
+  {
+   "printed_name": "GOVERNOR, EXECUTIVE OFFICE OF THE",
+   "dept_ids": [
+    "fl-executive-office-of-the-governor"
+   ],
+   "locator": "p. 431, 'TOTAL: GOVERNOR, EXECUTIVE OFFICE OF THE' (text line 36992, Section 6); GR $117,838,286, Trust Funds $153,888,286; summary by department $271.7M",
+   "values": {
+    "all": 271726572,
+    "gf": 117838286
+   }
+  },
+  {
+   "printed_name": "HIGHWAY SAFETY AND MOTOR VEHICLES, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-highway-safety-motor-vehicles"
+   ],
+   "locator": "p. 438, 'TOTAL: HIGHWAY SAFETY AND MOTOR VEHICLES, DEPARTMENT OF' (text line 37604, Section 6); GR $50,000, Trust Funds $669,790,708; summary by department $669.8M",
+   "values": {
+    "all": 669840708,
+    "gf": 50000
+   }
+  },
+  {
+   "printed_name": "LEGISLATIVE BRANCH",
+   "dept_ids": [
+    "fl-legislative-branch"
+   ],
+   "locator": "p. 440, 'TOTAL: LEGISLATIVE BRANCH' (text line 37749, Section 6); GR $255,552,332, Trust Funds $2,822,123; summary by department $258.4M",
+   "values": {
+    "all": 258374455,
+    "gf": 255552332
+   }
+  },
+  {
+   "printed_name": "LOTTERY, DEPARTMENT OF THE",
+   "dept_ids": [
+    "fl-department-of-the-lottery"
+   ],
+   "locator": "p. 442, 'TOTAL: LOTTERY, DEPARTMENT OF THE' (text line 37940, Section 6); GR $0, Trust Funds $240,150,952; summary by department $240.2M",
+   "values": {
+    "all": 240150952,
+    "gf": 0
+   }
+  },
+  {
+   "printed_name": "MANAGEMENT SERVICES, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-management-services"
+   ],
+   "locator": "p. 466, 'TOTAL: MANAGEMENT SERVICES, DEPARTMENT OF' (text line 39948, Section 6); GR $139,695,266, Trust Funds $701,599,083; summary by department $841.3M",
+   "values": {
+    "all": 841294349,
+    "gf": 139695266
+   }
+  },
+  {
+   "printed_name": "MILITARY AFFAIRS, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-military-affairs"
+   ],
+   "locator": "p. 469, 'TOTAL: MILITARY AFFAIRS, DEPARTMENT OF' (text line 40254, Section 6); GR $63,513,050, Trust Funds $46,043,936; summary by department $109.6M",
+   "values": {
+    "all": 109556986,
+    "gf": 63513050
+   }
+  },
+  {
+   "printed_name": "PUBLIC SERVICE COMMISSION",
+   "dept_ids": [
+    "fl-public-service-commission"
+   ],
+   "locator": "p. 472, 'TOTAL: PUBLIC SERVICE COMMISSION' (text line 40488, Section 6); GR $0, Trust Funds $32,202,022; summary by department $32.2M",
+   "values": {
+    "all": 32202022,
+    "gf": 0
+   }
+  },
+  {
+   "printed_name": "REVENUE, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-revenue"
+   ],
+   "locator": "p. 478, 'TOTAL: REVENUE, DEPARTMENT OF' (text line 40988, Section 6); GR $341,381,295, Trust Funds $503,681,123; summary by department $845.1M",
+   "values": {
+    "all": 845062418,
+    "gf": 341381295
+   }
+  },
+  {
+   "printed_name": "STATE, DEPARTMENT OF",
+   "dept_ids": [
+    "fl-department-of-state"
+   ],
+   "locator": "p. 486, 'TOTAL: STATE, DEPARTMENT OF' (text line 41719, Section 6); GR $150,425,873, Trust Funds $28,166,036; summary by department $178.6M",
+   "values": {
+    "all": 178591909,
+    "gf": 150425873
+   }
+  },
+  {
+   "printed_name": "STATE COURT SYSTEM",
+   "dept_ids": [
+    "fl-state-court-system"
+   ],
+   "locator": "p. 494, 'TOTAL: STATE COURT SYSTEM' (text line 42381, Section 7); GR $705,616,576, Trust Funds $127,145,428; summary by department $832.8M",
+   "values": {
+    "all": 832762004,
+    "gf": 705616576
+   }
+  },
+  {
+   "printed_name": "Education: EDUCATION - FIXED CAPITAL OUTLAY (Section 1)",
+   "dept_ids": [
+    "fl-department-of-education"
+   ],
+   "locator": "p. 2, 'TOTAL: PROGRAM: EDUCATION - FIXED CAPITAL OUTLAY' (text line 145, Section 1); GR $0, Trust Funds $78,888,148",
+   "values": {
+    "all": 78888148,
+    "gf": 0
+   }
+  },
+  {
+   "printed_name": "Education: EDUCATION - FIXED CAPITAL OUTLAY (Section 2)",
+   "dept_ids": [
+    "fl-department-of-education"
+   ],
+   "locator": "p. 9, 'TOTAL: PROGRAM: EDUCATION - FIXED CAPITAL OUTLAY' (text line 750, Section 2); GR $28,909,129, Trust Funds $1,771,734,709",
+   "values": {
+    "all": 1800643838,
+    "gf": 28909129
+   }
+  },
+  {
+   "printed_name": "Education: STATE BOARD OF EDUCATION (Section 2)",
+   "dept_ids": [
+    "fl-department-of-education"
+   ],
+   "locator": "p. 54, 'TOTAL: STATE BOARD OF EDUCATION' (text line 4629, Section 2); GR $167,708,130, Trust Funds $148,426,444",
+   "values": {
+    "all": 316134574,
+    "gf": 167708130
+   }
+  },
+  {
+   "printed_name": "Education: BOARD OF GOVERNORS (Section 2)",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 64, 'TOTAL: BOARD OF GOVERNORS' (text line 5469, Section 2); GR $11,124,145, Trust Funds $1,298,006",
+   "values": {
+    "all": 12422151,
+    "gf": 11124145
+   }
+  },
+  {
+   "printed_name": "Education: PRIVATE COLLEGES AND UNIVERSITIES (Section 2)",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 16, 'TOTAL: PROGRAM: PRIVATE COLLEGES AND UNIVERSITIES' (text line 1350, Section 2); GR $205,344,635, Trust Funds $0",
+   "values": {
+    "all": 205344635,
+    "gf": 205344635
+   }
+  },
+  {
+   "printed_name": "Education: STUDENT FINANCIAL AID PROGRAM - STATE (Section 1)",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 2, 'TOTAL: PROGRAM: STUDENT FINANCIAL AID PROGRAM - STATE' (text line 199, Section 1); GR $0, Trust Funds $808,135,656",
+   "values": {
+    "all": 808135656,
+    "gf": 0
+   }
+  },
+  {
+   "printed_name": "Education: STUDENT FINANCIAL AID PROGRAM - STATE (Section 2)",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 19, 'TOTAL: PROGRAM: STUDENT FINANCIAL AID PROGRAM - STATE' (text line 1565, Section 2); GR $316,408,080, Trust Funds $1,393,506",
+   "values": {
+    "all": 317801586,
+    "gf": 316408080
+   }
+  },
+  {
+   "printed_name": "Education: STUDENT FINANCIAL AID PROGRAM - FEDERAL (Section 2)",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 19, 'TOTAL: PROGRAM: STUDENT FINANCIAL AID PROGRAM - FEDERAL' (text line 1583, Section 2); GR $0, Trust Funds $105,000",
+   "values": {
+    "all": 105000,
+    "gf": 0
+   }
+  },
+  {
+   "printed_name": "Education: VOCATIONAL REHABILITATION (Section 2)",
+   "dept_ids": [
+    "fl-voc-rehab-blind-doe"
+   ],
+   "locator": "p. 12, 'TOTAL: VOCATIONAL REHABILITATION' (text line 982, Section 2); GR $62,662,737, Trust Funds $207,547,020",
+   "values": {
+    "all": 270209757,
+    "gf": 62662737
+   }
+  },
+  {
+   "printed_name": "Education: BLIND SERVICES, DIVISION OF (Section 2)",
+   "dept_ids": [
+    "fl-voc-rehab-blind-doe"
+   ],
+   "locator": "p. 14, 'TOTAL: BLIND SERVICES, DIVISION OF' (text line 1171, Section 2); GR $27,484,119, Trust Funds $56,817,957",
+   "values": {
+    "all": 84302076,
+    "gf": 27484119
+   }
+  },
+  {
+   "printed_name": "Education recap: EDUCATION/EARLY LEARNING",
+   "dept_ids": [
+    "fl-department-of-education"
+   ],
+   "locator": "p. 64, 'TOTAL: EDUCATION, DEPARTMENT OF (SECTIONS 1 AND 2)' block, EDUCATION RECAP line EDUCATION/EARLY LEARNING (text line 5486+); GR $605,775,330, Trust Funds $1,048,439,675",
+   "values": {
+    "all": 1654215005,
+    "gf": 605775330
+   }
+  },
+  {
+   "printed_name": "Education recap: EDUCATION/PUBLIC SCHOOLS",
+   "dept_ids": [
+    "fl-department-of-education"
+   ],
+   "locator": "p. 64, 'TOTAL: EDUCATION, DEPARTMENT OF (SECTIONS 1 AND 2)' block, EDUCATION RECAP line EDUCATION/PUBLIC SCHOOLS (text line 5486+); GR $15,905,684,790, Trust Funds $3,982,488,770",
+   "values": {
+    "all": 19888173560,
+    "gf": 15905684790
+   }
+  },
+  {
+   "printed_name": "Education recap: EDUCATION/FL COLLEGES",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 64, 'TOTAL: EDUCATION, DEPARTMENT OF (SECTIONS 1 AND 2)' block, EDUCATION RECAP line EDUCATION/FL COLLEGES (text line 5486+); GR $1,625,714,367, Trust Funds $239,728,417",
+   "values": {
+    "all": 1865442784,
+    "gf": 1625714367
+   }
+  },
+  {
+   "printed_name": "Education recap: EDUCATION/UNIVERSITIES",
+   "dept_ids": [
+    "fl-higher-education-doe"
+   ],
+   "locator": "p. 64, 'TOTAL: EDUCATION, DEPARTMENT OF (SECTIONS 1 AND 2)' block, EDUCATION RECAP line EDUCATION/UNIVERSITIES (text line 5486+); GR $4,080,140,724, Trust Funds $617,621,108",
+   "values": {
+    "all": 4697761832,
+    "gf": 4080140724
+   }
+  }
+ ],
+ "exempt": []
+}

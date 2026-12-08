@@ -16,6 +16,1399 @@
           "filename": "oh_agency_names.pdf",
           "role": "Ohio OBM/LSC 3-letter agency code lookup",
           "sha256": "d1f669020f2a04ed2e459979fb570e75be5875e35ea3ddae824af004fb5abb4b"
+        },
+        {
+          "filename": "oh_hb96_enrolled.pdf",
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/pdf/",
+          "retrieved": "2026-12-08",
+          "sha256": "017afcd3fef334845f743dbc6ea0c7a64ef5638b1888f7f94ad48d084ea2cacc",
+          "role": "Am. Sub. H.B. 96 as enrolled (Ohio General Assembly); agency tables print TOTAL ALL BUDGET FUND GROUPS and fund-group totals per agency; source of benchmarks_agency/oh.json"
+        },
+        {
+          "filename": "oh_hb96_enrolled.txt",
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/pdf/",
+          "retrieved": "2026-12-08",
+          "sha256": "66fe0338704e1f08e264aa22cf74c285cc0dd7b45e84bced5deb221a15f86e7c",
+          "role": "pdftotext -layout of oh_hb96_enrolled.pdf (read by scripts/agency_checks/oh.py)"
+        },
+        {
+          "filename": "oh_hb96_comparison_doc_enacted.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-comparison-document-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1222ce4826ac1f705e51d4168a73bb4288981f2475ceabd9f185084e16c1f64e",
+          "role": "LSC Comparison Document as enacted (updated for veto override, Oct 2, 2025); its Index of Vetoed Items shows the 67 vetoes struck provisions and earmark language, not appropriation amounts"
+        },
+        {
+          "filename": "oh_hb96_comparison_doc_enacted.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-comparison-document-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0c2ba722f06a9385a550f603654865c57bc5cfc248bf7716986e2cf532bf4e06",
+          "role": "pdftotext -layout of oh_hb96_comparison_doc_enacted.pdf"
+        },
+        {
+          "filename": "oh_cobli_2026.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2026-catalog-of-budget-line-items.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9af2fa36583e8b7e1bce94c1bca620b8dc63b19169e08824fc306e63a8e7ced7",
+          "role": "LSC Catalog of Budget Line Items, 2026 edition (Nov 2026); ALI Purpose text for click-to-explain line nodes"
+        },
+        {
+          "filename": "oh_cobli_2026.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2026-catalog-of-budget-line-items.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d2776d4708ca3a60d8f95c375b9d782599a5bc44cf34afef66b64dad91d8aa86",
+          "role": "pdftotext -layout of oh_cobli_2026.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_obm_bluebook_fy2026_27.pdf",
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_finance_1/meetings/cmte_h_finance_1_2025-02-04-1030_15/submissions/fy2026-27obmbluebook.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "08286003a0f4199feaa21c98b0a9d6a3b6a4f164c0709806cb6a8d62af321bce",
+          "role": "OBM Executive Budget for FY 2026-2027 (Blue Book), as submitted to House Finance 2025-02-04; p. 17 defines the budget fund groups; also the RAPIDS expansion"
+        },
+        {
+          "filename": "oh_obm_bluebook_fy2026_27.txt",
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_finance_1/meetings/cmte_h_finance_1_2025-02-04-1030_15/submissions/fy2026-27obmbluebook.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e43603920f4afe1cebe77fe759747341fa1be69dc5373b7ea1dd1a494a086ce2",
+          "role": "pdftotext -layout of oh_obm_bluebook_fy2026_27.pdf"
+        },
+        {
+          "filename": "oh_obm_bluebook_fy2026_27_p17.txt",
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_finance_1/meetings/cmte_h_finance_1_2025-02-04-1030_15/submissions/fy2026-27obmbluebook.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1fd0a3dceb1d5ac8899996a15fcda90f9ff896d0a2b9097faeb8440c4a54944a",
+          "role": "pdftotext (reading order, no -layout) of p. 17 of oh_obm_bluebook_fy2026_27.pdf; the two-column fund-group page"
+        },
+        {
+          "filename": "oh_gb_acc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-acc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e64ce1b60103f11ea8ebd5529aaae0d58c85778a2ae45573a4469934a21af784",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ACC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_acc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-acc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "364db80fac9ac7d9567ee2a88e0d8b579ba9eb2b988c20c34c0261a7e7fa6ea6",
+          "role": "pdftotext -layout of oh_gb_acc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_adj.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-adj-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "19ac5e327b096f7b6333d1b0216ac448bba3850734833926445e423f62b6c7ee",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ADJ; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_adj.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-adj-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d0cebc445a014fdfb5030b3aec519fb185bb9b69da1f538c2c13bfccbf9495df",
+          "role": "pdftotext -layout of oh_gb_adj.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_age.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-age-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "fd9010c4a7199e798f888886ab5ba7feaccbb34a1b3d63c2a4368fba28dbec03",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for AGE; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_age.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-age-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "44277bf89005e56f9d26ea8c7b00d36bf2dcaf44be117152928818f4c8b2575a",
+          "role": "pdftotext -layout of oh_gb_age.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ago.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ago-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "102145f205b8baa95917df0856b102d585c48d7a67a9f526888e783d845c500e",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for AGO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ago.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ago-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "24998b38192f7c1eca70764b66e563d5ba19bfc2a8c59d69504dbbe42069c917",
+          "role": "pdftotext -layout of oh_gb_ago.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_agr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-agr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "06e0b285910c2d66c110e62ae00c419690ed01f78e909777d47f991b1fa0f5f5",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for AGR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_agr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-agr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9478304772759c0e0fdabae9a2364dab78162a01166b9c68f18aa3a548a7f76e",
+          "role": "pdftotext -layout of oh_gb_agr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_air.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-air-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1a550647cd1d2d0ac7bed9ac732ded6c6df3c66ac7775bb39262e59f71ebbe7b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for AIR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_air.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-air-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e736e530d52e6adc6d22e616afc719cad60ad829db8d52706995b6e8fa35754b",
+          "role": "pdftotext -layout of oh_gb_air.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_arc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-arc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "497ae868e5c38b8dac9cc42f979048251cafc595cbf92534082f25e7776ee34c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ARC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_arc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-arc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "043ffcd82548d2ae2082678f3de3db92424fea8b4895ef6b2676d0aa4ac86e63",
+          "role": "pdftotext -layout of oh_gb_arc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_art.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-art-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1123b91ac1a49de4388f34edfdf33ed878a9e2b37afe211239abf2bd66485927",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ART; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_art.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-art-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8142ea3e27c4986330dc0965c2bfe7d22bff6df3958784c0775958f0769d4fdc",
+          "role": "pdftotext -layout of oh_gb_art.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ath.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ath-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "319a46ca044fac1b3b5b463ff39d85bffbbe8465ccaa037fb0aea590b9bffb40",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ATH; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ath.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ath-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "4259fd8332905b2570e50bd4d498094a84c4d4f74eb08de83c2725272411ac2f",
+          "role": "pdftotext -layout of oh_gb_ath.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_aud.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-aud-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f317b05f9f9a71a717566d1249cccf2ada7fd3c367579c2f9b64aa33f56b8064",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for AUD; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_aud.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-aud-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "076d5b8a919a482fc1ba4978431de3aba3b64f6bc2223c4b6e497ca03632c7d2",
+          "role": "pdftotext -layout of oh_gb_aud.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_bdp.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bdp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "766bef6f0d7e85c33141b0033db4d2527a843cff6a7d54f5c121c63d87dc124e",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for BDP; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_bdp.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bdp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8f89f1d815d120a1ef74460db15839ce0e790c7f79f1376aa0085737cd1f14f1",
+          "role": "pdftotext -layout of oh_gb_bdp.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_bor.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bor-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a7c34cb4197c82d6403103ad4de5fd0812a02afbdbba834ed8305141a4eb96b5",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for BOR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_bor.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bor-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "526fb656324d95e49781843f1a89ceac241480c8ce9959b8d1eb4ad9f322fe6c",
+          "role": "pdftotext -layout of oh_gb_bor.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_bta.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bta-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b836736fdc43bc356035f1c00cbfc8b41cecb15bec872152b65c60d99268a653",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for BTA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_bta.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bta-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "513caccae5c89441037fee0b8a6f8bf527419c6636f45570b917a23e37e0da19",
+          "role": "pdftotext -layout of oh_gb_bta.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_cac.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cac-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "7833352b502796538735c9c322cdf6e64cdadb8a3a4c1d65072519373fe27b4c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CAC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_cac.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cac-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "50cc6653e385ccdc47489b75be5b61241e6cd4772f9f9669ff8a5baccafc7471",
+          "role": "pdftotext -layout of oh_gb_cac.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_cdp.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cdp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "daeca2416eeb677f891f720af1e45df376002757863d17562f40d22253cdb0ec",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CDP; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_cdp.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cdp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "16b20076dc6546c5566be553a018fb1b76cc5649a3b89115d2977000389523d4",
+          "role": "pdftotext -layout of oh_gb_cdp.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_chr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-chr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "41b0f1968a3e28a8e28041529d08f0bf12ec9b3d993140df0b1244bdb0afb95d",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CHR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_chr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-chr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "214b051d9e1b96fc1b18c1c3015895ed87b35f534e412b6efd3a85fb00b7ddd7",
+          "role": "pdftotext -layout of oh_gb_chr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_civ.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-civ-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5557ca2fed8b9cc3167ca383716afc265b6bcdc6dbd00c50f5e0e1f83b26558a",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CIV; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_civ.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-civ-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "23b34bfb9ac0d0c46510a179e2aa3f3ad89e1479d5e92b82c1392ae43b54d11c",
+          "role": "pdftotext -layout of oh_gb_civ.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_cla.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cla-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "97dfa377e4b5f55ff709c76fbbb4b44582588f5686101d451ac2c2a7f7f3ca64",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CLA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_cla.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cla-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "af0f1dfd6cf20525f6529bd0d060de29d2f2777413e74038d55148960d8144ba",
+          "role": "pdftotext -layout of oh_gb_cla.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_com.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-com-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "dfcd7c6801daaea46e4a24d77ec9f1aaa877d2bfdfc1412f657ab7bbc84287ea",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for COM; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_com.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-com-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "54b96fbd1f23e3623a1f613af9e5eb381fead7d63c3c8da83eb822ef06656a18",
+          "role": "pdftotext -layout of oh_gb_com.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_cos.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "c1d5e453eaa443ce403e3d633fa18680a1af95549ef7c0b8bd01d040bcbbb545",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for COS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_cos.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-cos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "52fd6558f8b07ecbb961dde4671f09e8ae207b0276bce2ed5b560c63f220cd4b",
+          "role": "pdftotext -layout of oh_gb_cos.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_crb.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-crb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "7a9bf28c6767d8fbdaf5ef0b7edcbf1d36fd36284752f0547a3f13f8d3060af2",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CRB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_crb.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-crb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "732347ebe8639f3a112cd968714955ed5f840b666ce978f159dd04c2c010595c",
+          "role": "pdftotext -layout of oh_gb_crb.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_csf.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csf-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "4e4e23a9854cc3d256fc0417274a7c1ade1786ed8583d0aaddb3d89318381a8d",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CSF; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_csf.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csf-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "99c0dd7ab857b8b75e759de9d60ed64bb97af1d1f9f0cccbeee2a3e0524694cc",
+          "role": "pdftotext -layout of oh_gb_csf.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_csr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "80ff65c72e8a438226ee88ace7f61ea026d114cf82d26e99044aeafa019be03c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CSR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_csr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a13d4d0d8fdfeaae66d495eb6e2ca2045d9776fa4864560c3e8dc4274476a308",
+          "role": "pdftotext -layout of oh_gb_csr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_csv.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csv-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "41ee21430438b79d74c712cdbc4d377a40f203991798d7cedcad51e53ca97797",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CSV; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_csv.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csv-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9a2383721a65e0f697e5c6feeea4a214dbaf7ba275b3a45bafce18203f846c2d",
+          "role": "pdftotext -layout of oh_gb_csv.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_csw.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csw-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "4e435641d389a50988af4c83b6b713a3ea03a04d7e59ec5b7ca340df90e117d3",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for CSW; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_csw.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-csw-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "21b2997e11d1381470d7ba63a1a4672890f6225fb5fb09527ae3b078e05eb42b",
+          "role": "pdftotext -layout of oh_gb_csw.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_das.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-das-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5fba7d1365f9d827b21bfd9398a93d321b4cd3790a0b6da753f811775bc7d080",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DAS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_das.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-das-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "2afaffce9b9555ffdc4ba04f7f508ff4ba74373534e3527b79be58d766a12c3f",
+          "role": "pdftotext -layout of oh_gb_das.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ddd.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ddd-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "25bb10def85c02b8b9cfc31c20c6eefc3e492653e5d55697a5b9a0bb9ae15608",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DDD; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ddd.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ddd-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ecbe04a19fb18dadb719c6fbf2b4031fc4dbc22430de58a55d759434222bba47",
+          "role": "pdftotext -layout of oh_gb_ddd.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_den.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-den-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e8df48c501c51e48f1ceaec0660c35db8fae7d2d95b0f0ab284679b5531b99bd",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DEN; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_den.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-den-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "99a0e5707b7ef11c6503b5ae0e99a89edbd6c189fc10b1bee78cbbed5a95fb5d",
+          "role": "pdftotext -layout of oh_gb_den.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dev.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dev-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5fdd4369f84c35e90945c88d27c79876f01a2fbdfca687f9d23ca4fe31874faa",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DEV; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dev.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dev-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a1b076ebb964c9d54f8f1a558cea1b785243b5352d8a8674564badcbbb835982",
+          "role": "pdftotext -layout of oh_gb_dev.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dnr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dnr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8c06de6643a6f7c6e55377c1139078edecb27ad413698f53163d57c5da2d4725",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DNR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dnr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dnr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "38576e601377b7518d62429d7b0d0f5b5e5c5df2b48e981d5641d3a8b0ffabb7",
+          "role": "pdftotext -layout of oh_gb_dnr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_doh.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-doh-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "987597432310b36fae64e047a23a30144a2558a1505029dd0cbded56fcf44ff9",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DOH; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_doh.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-doh-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a9b036c1175ad854d2a097974681136b059c96d4dbaf23c3d740c0be5ac60030",
+          "role": "pdftotext -layout of oh_gb_doh.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dot.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dot-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9eb8999c7d5687cfc5241b6607094e6772bccba9203badb748853770eb8abf8f",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DOT; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dot.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dot-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "4f8b47f317c8409a641fe75198951d8914dfb4111f0aed8b1002dd906beb5346",
+          "role": "pdftotext -layout of oh_gb_dot.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dps.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dps-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0e543dd0e85f4f04d829da49864cc78126afd2654ded175317bedcb6594f0f0a",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DPS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dps.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dps-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "28d274ea8f8dc8a544aad4e4ef1451974609626173558782c1162506beea96ce",
+          "role": "pdftotext -layout of oh_gb_dps.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_drc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-drc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "edb10f566dbcb8fbb386d60393259b53ceaca7db171443e24123e2b756d480d2",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DRC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_drc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-drc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "976ef5b9a22759ba4fa8268395283186c289428fd7a6a5755a7d3bf93be8415e",
+          "role": "pdftotext -layout of oh_gb_drc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dvm.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dvm-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "98364cb9b269479a70801a6131a5278b89e248df1a2c3c544a40a93b7a141118",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DVM; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dvm.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dvm-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b86a4391b43957e1cdac6fae3bece81a5078c0903a25b0dc656b07be736e1a3a",
+          "role": "pdftotext -layout of oh_gb_dvm.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dvs.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dvs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "65a358b62c6a50e5db0b27fa874fe2ad4758a7da286a31143d1823e860319845",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DVS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dvs.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dvs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "760003693c0bc3b6820a7df446a92f4961c82b72224b0122237bcab0f33059c0",
+          "role": "pdftotext -layout of oh_gb_dvs.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_dys.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dys-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6ea7a0dcd2450a818f86113e37c0d9a19263aac33b9d8f6f8c16305f7f72c520",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for DYS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_dys.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-dys-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "fcbad5b316bc63dedd68973a47160e55284b49f7c114bbf81fce4b2bd4fda746",
+          "role": "pdftotext -layout of oh_gb_dys.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ebr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ebr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "372e33561c2bb1edb2563e9798ddf96786d0724f3555a6fa9ba7b34eab4f565b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for EBR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ebr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ebr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "18b4f4ee2480932055b89e03e2d8445a576f15408a24b7cf17fcf3231b8e9bd1",
+          "role": "pdftotext -layout of oh_gb_ebr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_edu.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "18987fbd3ac399cfde10d0b4849ab1433daf3a0084c356146183b97b6593612b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for EDU; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_edu.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6069d7315b19513f28015e0d9a87163adf075081a83954d5b64a464cc62d2247",
+          "role": "pdftotext -layout of oh_gb_edu.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_elc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-elc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "2bc6b591ccd7f9637ad7dc5e69113aff9a75f68dd7fe8fe334b9981bfa25e867",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ELC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_elc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-elc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "cc7795fa284e6d9985be7283e68f6a2df7722679eb6d723541eda74a915d3a2d",
+          "role": "pdftotext -layout of oh_gb_elc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_eng.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-eng-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "cdf32c3f693240017eee227d99b974f75ae5a46fafab04ff445fa5d15fe1861c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ENG; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_eng.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-eng-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5a2f6dff22c76e45e97ce2493728006e347becc53750697b01b4118da8b8997a",
+          "role": "pdftotext -layout of oh_gb_eng.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_epa.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-epa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "367376e60f1f67ec5abb0946c847636df5788c97bb771c368043bf1e952a2e69",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for EPA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_epa.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-epa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5ed03713849b6f0e821825fb31cc35ca0b01598db006e65f2825904160af2e72",
+          "role": "pdftotext -layout of oh_gb_epa.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_erb.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-erb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "16315ae43b9c054a2a75214ed3628965f7ff19562f636493fc27de8adf9598a1",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ERB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_erb.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-erb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "862805a6de580e20e8d97f2396dcd96f0503462bdd9c8ee4671828b453524b8d",
+          "role": "pdftotext -layout of oh_gb_erb.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_etc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-etc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a1e3deb2be7dd4e98ef25f18a62f475883a09e66928431838a65e30111de3c5b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ETC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_etc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-etc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1cfe03fd827a4eeeb7f7b034e2a49ac2d09a7e21203b6013677cd6af84818694",
+          "role": "pdftotext -layout of oh_gb_etc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_eth.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-eth-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1b247edb4aef8e9b142aeac5ff1a15a102eee387ff01be23ec1595891c5a608b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for ETH; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_eth.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-eth-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9d64ec72d8497a7294a3b5c637042c23c307a22da1d12dd78796d1efe806a14b",
+          "role": "pdftotext -layout of oh_gb_eth.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_exp.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-exp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8514965a32e1835f30a0b66c47c14287f7111ae25ada3a7efed4709d96cca33c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for EXP; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_exp.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-exp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "3314511c9069fd5752139319ef3cfa58994e0c93e73d9d3ca7801d3fbe679397",
+          "role": "pdftotext -layout of oh_gb_exp.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_fcc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-fcc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d99929bcb8b3b82eab896463c133012a8190c4349678e431ce008fe3a37339d9",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for FCC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_fcc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-fcc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "bf9a2e1c1f66031f9815900066823aa0dc744c9da62e29a93c734b365a86cfba",
+          "role": "pdftotext -layout of oh_gb_fcc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_fun.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-fun-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d55fd1d85809f5c5c5490fecb6c5778b373cac03ced16ab4941fa45393f5d906",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for FUN; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_fun.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-fun-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "dcbc965c15824954b430ed5393515f4c3696ef4dfc59ad8505d9cdc5beb1146e",
+          "role": "pdftotext -layout of oh_gb_fun.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_gov.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-gov-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "228aac55e4f10d9c37e89c6fb340a0797ae64f656e70eaf60e1d33288a0b6d6f",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for GOV; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_gov.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-gov-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6bbbd4297b58b6dd8a2b2c7a2b0fb34a1c1f6bcb9f47965dc7a7a24b1a94a080",
+          "role": "pdftotext -layout of oh_gb_gov.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_hef.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-hef-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "82b0e1d5d6882ded5791c353cebe771f8f06d4175edb8a8e9708e2cd95faf68f",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for HEF; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_hef.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-hef-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "86de497622d5d78d133fb073f1324a7eca0907a29f59c5e36f942e7c42f5e85f",
+          "role": "pdftotext -layout of oh_gb_hef.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_hfa.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-hfa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "045dfcf54043861924a11bbae7dd5041b5b1a90503d116de4aedeb821d1c487d",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for HFA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_hfa.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-hfa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6b8ab8f245c392194893327d841086467a2c38289d300944c4c33bee5b75f043",
+          "role": "pdftotext -layout of oh_gb_hfa.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_igo.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-igo-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8fcfd5cbf4f8a4372b95ba8847397371534033366c8f037d6168f3617054b7d2",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for IGO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_igo.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-igo-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f7d18941ae7c8e107a64ffd386cb6909beca277a86d320eabe0938d3c342f6d1",
+          "role": "pdftotext -layout of oh_gb_igo.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ins.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ins-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "787ff1358a81be41a34a5496b390877e02152126128a1e5c7abb8dfe3d9aec41",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for INS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ins.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ins-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "3063574e20ca058b048b5f9864d0db7b29ed1656fb11e3f30896e2a980ddc832",
+          "role": "pdftotext -layout of oh_gb_ins.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jco.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jco-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "595c68e3dcc604a8c71e34a1f1f36095666cb68e63355c680fbecdce4639f5e5",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JCO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jco.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jco-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "596582a10980eae0111d107c9273f8367b7535a8a7875540ad13616a86b2e461",
+          "role": "pdftotext -layout of oh_gb_jco.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jcr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jcr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e73a10ee7582b86b2e874a5d9c666ab9ae0459d2b341e380ff054481d5e23683",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JCR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jcr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jcr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a582680a2b87f59346242caf02507b16c4a25b5bac7686e5f5ff37415e736e20",
+          "role": "pdftotext -layout of oh_gb_jcr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jfs.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jfs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "3f57cde06f5a5a895c5779250135b045808503b34880f105f68744d704c208d4",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JFS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jfs.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jfs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a4160f5babdb0919d80ee6aa981cc4181b8e79395b5744e759fcf3ea1f1c3705",
+          "role": "pdftotext -layout of oh_gb_jfs.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jle.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jle-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "259108af927ba308a5cb4890be8df185e1f9af61455f1c4fdfd1ef9238a6d127",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JLE; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jle.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jle-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "493bca36e76bdfe60161b51c8b6ca8b25a9109149666d2fcd6360192178514fe",
+          "role": "pdftotext -layout of oh_gb_jle.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jmo.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jmo-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0d445ea887bebddc26dc9cdc1513cd6e33f8838b65d205e5096f1525eb1930e7",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JMO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jmo.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jmo-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0f9e2e81d5bce604fa98cd3a9ae582070c7a2d3e9e7fb44127e9e5e97b51b579",
+          "role": "pdftotext -layout of oh_gb_jmo.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_jsc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jsc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d30ed573685713e11659cc8eeb41c95fc3aa882898e53bd537a75c1c62382b8b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for JSC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_jsc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-jsc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "dfd90f930d1659a5b2790af31b8f96452aa9d613d9acdde1df61b1a39dc191c0",
+          "role": "pdftotext -layout of oh_gb_jsc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_kid.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-kid-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8ae8fa16bc6b9e76cdaab362e1295e8aacc90c13f8e502487715c46eb65eb1eb",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for KID; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_kid.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-kid-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "fe4b49f013c78b295dd64565a1f3f29ddc90725d806f60bcef578392b921d2e3",
+          "role": "pdftotext -layout of oh_gb_kid.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_lco.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lco-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ca8ebc4334012ff26ebec9893016f196420af347b50f5e003ecf97a9a4444168",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for LCO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_lco.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lco-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "09916bd0347e63f97598720f77850b15677d72997416862ac0331053b3d09666",
+          "role": "pdftotext -layout of oh_gb_lco.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_lec.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lec-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "91f99021bb0084dbf6011690d7e5a0f38452c4d125ca9bb60594e1d6965ca4c4",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for LEC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_lec.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lec-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "4fa2a0be0cfe4e0753f928e022e70aa7fa0e7f178b18b64e2fc759debf9cf5a4",
+          "role": "pdftotext -layout of oh_gb_lec.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_lib.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lib-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "23333678c749625959305f8505f8ec249046ae4850ed31e12086226525e924aa",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for LIB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_lib.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lib-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5a4f27dd87a8ca5d7ae1832a08ddfe44acba8541a4814a4cfc4a08b1092abf34",
+          "role": "pdftotext -layout of oh_gb_lib.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_lot.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lot-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "c18f7274817c5c04f30a10b8887ad0beaa9b4270f38adc61694c3c897efa34d3",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for LOT; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_lot.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lot-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f805b253ac19cf904eb939b197b0a6bdb93609a5162ec0a053c24822cfeea895",
+          "role": "pdftotext -layout of oh_gb_lot.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_lsc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lsc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "98e4cd31b97fc0ad65120f6a4b2da230f03bcb9c07f812d369c68219e70ab42b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for LSC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_lsc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-lsc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "efe3c4c982800280070205ffa8e502d95825f168f4fbb8b62f63770082d70747",
+          "role": "pdftotext -layout of oh_gb_lsc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_mcd.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mcd-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1980e97e473e6deb194de212d1860d33f6d9afd1083edbc26369dcfac760b294",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for MCD; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_mcd.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mcd-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "2c1c6f8bc6699f3aa343869ffc3454de56714ec82d42b1850818a87e4b601211",
+          "role": "pdftotext -layout of oh_gb_mcd.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_med.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-med-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d97f168d1e8e0bb92ce40ca34eedb0ee8f93dbfd6c9ea91e55498272be17704c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for MED; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_med.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-med-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6223a2e07089de118944012b38ab11b3db35eb619ec915f01231565a1197634e",
+          "role": "pdftotext -layout of oh_gb_med.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_mha.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mha-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "07163e8966e1c56fc2e3a2f8113d1e49957cb789ea590b6f01f70071c5eb04a4",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for MHA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_mha.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mha-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "33e4304500b8ccc03da3a24074f0fd6591395748c81df02fd4eb763023af0513",
+          "role": "pdftotext -layout of oh_gb_mha.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_mih.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mih-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d064604821da8c1c64a4708575b2068b64c901c08a6927544762947437f5d92c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for MIH; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_mih.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-mih-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "900dfcd2b49212baa8435166abdb6419484339fe296d78a9775d7edeaa30f35c",
+          "role": "pdftotext -layout of oh_gb_mih.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_nai.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-nai-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f3c882741c087b07e5ca57c5511c043109034370abda8332aec6f45beffdacef",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for NAI; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_nai.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-nai-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "eef86d30642eb45c7eba8f79dce3db2cfc49b295511690f42caf14400e87f46f",
+          "role": "pdftotext -layout of oh_gb_nai.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_nur.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-nur-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8878d3a34fe73443fb962101e73a218b65983f935933726ed1e36e294be2cc36",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for NUR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_nur.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-nur-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ee82a784ff6a01bf776d2c98d48c69d7a874b606a79edd376845879fbbc98ba3",
+          "role": "pdftotext -layout of oh_gb_nur.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_obm.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-obm-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d562aac545bcb18fc99ed4943b74560bfaad44134ef710e535d16a369deebb97",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for OBM; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_obm.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-obm-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "c15b15fe1ccb4ce9621e7165d8c78d505c45cbf8a1476d0aadc67010f4b3a42e",
+          "role": "pdftotext -layout of oh_gb_obm.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_occ.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-occ-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f9dd7f4d0ca6357441700f7b84a32c27191d93753499e92b2c27fbb8f7dbfc5c",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for OCC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_occ.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-occ-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e43060c44e22ef335bf34725e7647498cb5f23077083127f5bc62206b18b0ae2",
+          "role": "pdftotext -layout of oh_gb_occ.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ohs.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ohs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "109ec103fc7fc46bc001a51ff6e4afe7210bdbc7b5410619cb8489a8be9f1d41",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for OHS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ohs.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ohs-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1c7c6613240e87e5480e5b96273507a0abf41767304cb1a61189e96beb22b6a0",
+          "role": "pdftotext -layout of oh_gb_ohs.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ood.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ood-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1fdbec0a8993dd2f45aed96934dc4cf9acf3d1effea4c1390698b0f14ea11868",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for OOD; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ood.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ood-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f7a76182a4aa37fc10f9d4bf920f33a07a3e63b036d0805083bf2da5e6e77cf7",
+          "role": "pdftotext -layout of oh_gb_ood.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_osb.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-osb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ea7676fdecf5926a3b16aef37a372cd8412b885ae341d69441f740b9081afefb",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for OSB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_osb.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-osb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "40c4b1b8adb9e07509472df8c2d761363ffb9574174fadbc5998af1d474f932d",
+          "role": "pdftotext -layout of oh_gb_osb.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_prx.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-prx-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ac2b0e322ea44c8311db34cfe18be21eb4d90584b87f43e9a93574d166f70691",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PRX; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_prx.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-prx-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6360c5136d31b32c94e2aa04f0fd3a4cf123b0df00e7fa7a7f9901f4c50f7491",
+          "role": "pdftotext -layout of oh_gb_prx.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_psy.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-psy-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b1f1f986d77ade62d35c0a389d09a065aaf86391418f2966fabbfcfbdf0c4af8",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PSY; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_psy.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-psy-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "2ec5c2bbe7c89ad95f03b5d396d706cfbee23ea33dc57bf0a45d6f15b62ff9e3",
+          "role": "pdftotext -layout of oh_gb_psy.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_pub.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pub-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b2ee86bd657f7eeb69af20bbd94da72ff5405f703791498cfd0f5c0d3bca0f0e",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PUB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_pub.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pub-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "df6130d22a5c2c61598f0231fcba53dec6e1ce9bb0869f133df43db664c0048a",
+          "role": "pdftotext -layout of oh_gb_pub.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_puc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-puc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "98c61afdc0cd3f389df3ff02462c8fee50f99a48170f91db169cc207124ed2f9",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PUC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_puc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-puc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ff5454ee68f9e443fd4e6818859a0f24f4f0c44dfd5e687f46205d8452674587",
+          "role": "pdftotext -layout of oh_gb_puc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_pwc.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pwc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0f7f4f00c6d6c58e17d8dd675d2c447aa0a8ee5db1118c96bc22b83f4e6313b6",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PWC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_pwc.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pwc-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "488918f2f9be102e449dfa90f47af1d793cf2cd0dc2c4bd9c2514b08fab8380a",
+          "role": "pdftotext -layout of oh_gb_pwc.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_pyt.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pyt-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "891ac5de9899637920018cfc35b2923732a7be0674e90bc33b90d5f32bdd834e",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for PYT; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_pyt.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-pyt-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e5c53579ac225b104ffb41c333601feb0e3b47d86170fdc06ec1c19a32838368",
+          "role": "pdftotext -layout of oh_gb_pyt.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_rac.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-rac-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "ae41c531be0a6dba9a1bcf50ac17749d38dcbecf98b66ce2318dd6366d27df0b",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for RAC; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_rac.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-rac-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "69dc8d4c006f1a4ffe21fffdcb2ffd5b8b44a8833e221d0d377c758a1df7bf0d",
+          "role": "pdftotext -layout of oh_gb_rac.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_rep.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-rep-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "27e29fc47b6d66534448503404584f20bb5b1be1d4701b39533c03fbeb0d741d",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for REP; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_rep.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-rep-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d92192fff3b32378a050b5baeff402c471ea99799e53c03a9ee11f41962d718e",
+          "role": "pdftotext -layout of oh_gb_rep.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_sbe.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sbe-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "74bb582f457c4202e55c6839e3b7cd54505ffdca87b52c6fa00270a73d1165cb",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SBE; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_sbe.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sbe-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d580e4155293604bbfebbf3c52fab02cb5d12ee3373d01a9cfedbee2f8c77b2f",
+          "role": "pdftotext -layout of oh_gb_sbe.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_scr.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-scr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e93cdbba43aa0748c67292a7644a67b874d9ee0cf14aa5c66cea7d20c00fc5ee",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SCR; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_scr.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-scr-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "bb800dc3827bc472165b0086110a4443538aad7f27fcf8096d736ef327f0d4ed",
+          "role": "pdftotext -layout of oh_gb_scr.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_sen.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sen-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1ec63dbfe9c903114866ba67c62152703a3cf5d6a73547409d4ecf4040a82dd6",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SEN; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_sen.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sen-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6a01db94845ccfa4b2092e15fad77bae1c76cfb741b8f6f8fe41ef04bdecedf7",
+          "role": "pdftotext -layout of oh_gb_sen.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_shp.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-shp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "9d31e069629b0c5e1f6074c0f4a8c1cc365908e61f3cae3bbc1b0997e18497cf",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SHP; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_shp.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-shp-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "83dc7fa01689aab4b1eb56794e0eceb43312dcc9367a3e988feb8c80b784bcd6",
+          "role": "pdftotext -layout of oh_gb_shp.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_sos.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "d79d465d9336a04995cb9508350da863e8873c6bfdd5e644b83f0df7fcec60b0",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SOS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_sos.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "48dc3d6e8320a639980d112bf8a6268ef207b1a70bdaaceeccd4f03eaa77a502",
+          "role": "pdftotext -layout of oh_gb_sos.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_spa.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-spa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "c1879cc97364b6c6e61b014589711300136e95273530878ec52e0e97fd32bc7f",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for SPA; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_spa.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-spa-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "012202a27bf31bf33416a105ea93ef3cbe8de0c50123360c646f01239c6f6485",
+          "role": "pdftotext -layout of oh_gb_spa.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_tax.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tax-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "3e2b5645735df87a7c751be48afc4cca0ab7ef77cbfbc0d9d6e03de1078f8501",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for TAX; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_tax.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tax-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "c190a3fef11e6d8c4681e5910f62d8a4031ed5f08882f8a51c20dff1f42f7a9f",
+          "role": "pdftotext -layout of oh_gb_tax.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_tos.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "37afecae20c97d09a991aba1253a2c7015fd9248c651bdbbbc6597fa9ea474c7",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for TOS; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_tos.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tos-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "7dbe2579098829d2dcdc4c324b8aca1c8821b2e98b4d0a3ccbcc70656eebe7f9",
+          "role": "pdftotext -layout of oh_gb_tos.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_ust.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ust-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "266f81b0ada483490f83925c7155bacdb2b099ff0be169b9675f25509ad1ecf2",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for UST; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_ust.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-ust-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "f2af97dab06574800cbb8f9756bb4b7aec567738a534807156255dafe9a08351",
+          "role": "pdftotext -layout of oh_gb_ust.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_vpb.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-vpb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "a88020aeec2065467d26c79b7a053bd7b196ad9b4b6e11d0a7c8e5d5dcd40e02",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for VPB; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_vpb.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-vpb-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "daf0e68b1664017ca6d458aa97db5802c183b40f5e5b8ef2bf0d57118896c6b9",
+          "role": "pdftotext -layout of oh_gb_vpb.pdf (read by scripts/explain/oh.py)"
+        },
+        {
+          "filename": "oh_gb_vto.pdf",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-vto-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "1dd9b2f8fa433c23e337490952d71a2b7943fc411d27e6607af137f27cfb0f15",
+          "role": "LSC Greenbook (LBO Analysis of Enacted Budget, H.B. 96) for VTO; agency description for click-to-explain"
+        },
+        {
+          "filename": "oh_gb_vto.txt",
+          "source_url": "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-vto-greenbook-as-enacted-136th-general-assembly.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "6508f2189a22bb21667b53f00d03e1d5015b6a7bd9a88492414f09934000323d",
+          "role": "pdftotext -layout of oh_gb_vto.pdf (read by scripts/explain/oh.py)"
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (11,883,304)"
@@ -41,6 +1434,55 @@
           "filename": "tx_mof_gr.pdf",
           "role": "LBB 2026-27 Biennium Fiscal Size-Up General Revenue by Article chart (reference only; not read by the current parser)",
           "sha256": "77aa6e1227d598f35f6809048bef9f764679ed9070168ea348c02fe3b6a46320"
+        },
+        {
+          "filename": "tx_lbb_fiscal_sizeup_2026_27.pdf",
+          "source_url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "5d38447541296146dceb2f5f2c7f4ae279b3c87273739e8a5087000b288091d8",
+          "role": "LBB Fiscal Size-up 2026-27 Biennium (December 2025); agency PURPOSE statements and program descriptions for click-to-explain"
+        },
+        {
+          "filename": "tx_lbb_fiscal_sizeup_2026_27.txt",
+          "source_url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b4bd570f4e15bdec0a2cf3bc652313c0ffbfb79fddc84de98e1a5287680a309e",
+          "role": "pdftotext -layout of the Fiscal Size-up (saved per contract; columns interleave, not quoted)"
+        },
+        {
+          "filename": "tx_lbb_fiscal_sizeup_2026_27.flow.txt",
+          "source_url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0582546e3aa58669fbaa69d7e5b996c61bd6386dc630b1077a114098f5b76c01",
+          "role": "pdftotext (default reading order) of the Fiscal Size-up; quote source"
+        },
+        {
+          "filename": "tx_lbb_fiscal_sizeup_2026_27.rawmode.txt",
+          "source_url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b3820bc323160660e27fdc776f96ebb2c028073e0cb3a77253fa395521ea6e62",
+          "role": "pdftotext -raw (content-stream order) of the Fiscal Size-up; quote source where reading order is broken by page headers or sidebars"
+        },
+        {
+          "filename": "tx_statute_hr_ch32.htm",
+          "source_url": "https://tcss.legis.texas.gov/resources/HR/htm/HR.32.htm",
+          "retrieved": "2026-12-08",
+          "sha256": "9842bb40f46da4bcc7a0c255396129163d7191a3e8803d993754979cca4acdbe",
+          "role": "Texas Human Resources Code Ch. 32 (Medical Assistance Program), Texas Legislative Council statutes HTML (statutes.capitol.texas.gov serves the same document through a script-only page)"
+        },
+        {
+          "filename": "tx_statute_hr_ch32.txt",
+          "source_url": "https://tcss.legis.texas.gov/resources/HR/htm/HR.32.htm",
+          "retrieved": "2026-12-08",
+          "sha256": "91a043faf5df55e0efec04e4b4cc8252572703755ea4fe50e981e938df5016b4",
+          "role": "Cleaned text of the HTML (tags stripped, entities decoded); quote source for Sec. 32.001"
+        },
+        {
+          "filename": "tx_lbb_fiscal_sizeup_2026_27.mupdf.txt",
+          "source_url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "8b60ba18fdfe6e3eaea492a28e0c4872d9113c6cf827c156764b4b89b6570775",
+          "role": "Derived text: PyMuPDF page.get_text('text') of the Fiscal Size-up PDF (keeps line-end hyphens); one of three text versions explain/tx.py picks the cleanest run from"
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (31,290,831)"
@@ -63,6 +1505,41 @@
           "retrieved": "2026-12-08",
           "role": "LFB Summary of Provisions, 2025 Act 15: Table 1 post-veto all-funds benchmark",
           "sha256": "e086a284197737aeede3e3696bb89d49d4d5c7a1b6073ee5d4a26018d8d211d2"
+        },
+        {
+          "filename": "wi_stats_ch20.pdf",
+          "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/20.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "384bad488419fec9d6dd55855fef9525eaa329a27f7c77e686cd20eaeaf60215",
+          "role": "Wis. Stat. ch. 20, 2023-24 statutes updated through 2025 Wis. Act 247 (published 2026-12-04): appropriation paragraph text for click-to-explain line quotes; wi_stats_ch20.txt is pdftotext in reading order (two-column PDF) with running heads, footers and blank lines removed (scripts/explain/wi.py build_text)"
+        },
+        {
+          "filename": "wi_bluebook_2025_26_executive.pdf",
+          "source_url": "https://docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/050_executive.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "0a37b3fcfc082dfc9ce9606a702435f6ea130487b838cf47614d84b50025d081",
+          "role": "Wisconsin Blue Book 2025-2026 (LRB), Executive chapter: agency descriptions for click-to-explain; .txt via pdftotext (reading order)"
+        },
+        {
+          "filename": "wi_bluebook_2025_26_judiciary.pdf",
+          "source_url": "https://docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/060_judiciary.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "292a44b127bd84c2f6f10e32ca13118e8ff787e75f5ded5b85b8984820e1e5c3",
+          "role": "Wisconsin Blue Book 2025-2026 (LRB), Judiciary chapter: court descriptions for click-to-explain; .txt via pdftotext (reading order)"
+        },
+        {
+          "filename": "wi_lfb_act15_summary.txt",
+          "source_url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/202_summary_of_provisions_2025_act_15_july_2025_entire_document.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "e086a284197737aeede3e3696bb89d49d4d5c7a1b6073ee5d4a26018d8d211d2",
+          "role": "pdftotext -layout of wi_lfb_act15_summary.pdf (already listed; sha256 is the PDF's): read by scripts/agency_checks/wi.py for Tables 2 and 7 and the agency Budget Summary boxes (per-agency agency check)"
+        },
+        {
+          "filename": "wi_act15_flow.txt",
+          "source_url": "https://docs.legis.wisconsin.gov/2025/related/acts/15.pdf",
+          "retrieved": "2026-12-08",
+          "sha256": "b94b6ecfae9805df246778b9a4027499d05189a805a825a62271e5be884ad7da",
+          "role": "pdftotext (reading order) of wi_act15.pdf (already listed; sha256 is the PDF's): Act 15's own text of s. 20.485 (2) (a), created and repealed by the Act, for one line quote. parse_wi.py now also reads wi_act15.pdf itself (pdfplumber) for the partial-veto shading"
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (5,960,975)"
@@ -79,6 +1556,62 @@
           "source_url": "https://opb.georgia.gov/document/appropriations-bills-current-year/hb-974-fy-2027-appropriations-bill/download",
           "role": "HB 974 (FY 2027) Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in; converted to ga_hb974_fy27.txt",
           "sha256": "97a139643fec7ce2ce15bfb208399a583a566f46be474d5a7a2f411657bb65f4"
+        },
+        {
+          "filename": "ga_budget_in_brief_fy27.pdf",
+          "source_url": "https://opb.georgia.gov/document/budget-briefs/fiscal-year-2027-budget-brief/download",
+          "retrieved": "2026-12-08",
+          "sha256": "e52137e5ffb592bb94370d5542c400ce6e777aa9ddd1e07b0aa5baaf4fb75ca7",
+          "role": "Governor's Office of Planning and Budget, Budget in Brief, Amended FY 2026 and FY 2027 (PDF dated August 26, 2026; post-enactment, opens with the Governor's vetoes and disregards). Georgia agency checks (Department Financial Summaries, FY 2027 Budget column) and agency explanations (Roles and Responsibilities)."
+        },
+        {
+          "filename": "ga_budget_in_brief_fy27.txt",
+          "source_url": "https://opb.georgia.gov/document/budget-briefs/fiscal-year-2027-budget-brief/download",
+          "retrieved": "2026-12-08",
+          "sha256": "06dc4ca05fd41f9b37844b09fc677588281776bbe54fe180eee5daf6ed7d2413",
+          "role": "pdftotext -layout of ga_budget_in_brief_fy27.pdf; read by scripts/agency_checks/ga.py."
+        },
+        {
+          "filename": "ga_budget_in_brief_fy27_reading.txt",
+          "source_url": "https://opb.georgia.gov/document/budget-briefs/fiscal-year-2027-budget-brief/download",
+          "retrieved": "2026-12-08",
+          "sha256": "8a7a21e3294ee51fe3f864e5d3ffa8b5c32dcb997e25b9ae13a6368f2203795a",
+          "role": "pdftotext (reading order, no -layout) of ga_budget_in_brief_fy27.pdf, so two-column Roles and Responsibilities pages read in order; read by scripts/explain/ga.py."
+        },
+        {
+          "filename": "ga_hb974_fy27_body.txt",
+          "source_url": "https://opb.georgia.gov/document/appropriations-bills-current-year/hb-974-fy-2027-appropriations-bill/download",
+          "retrieved": "2026-12-08",
+          "sha256": "963ca8a6f98b6e005ddd83d72fc041ebe100cd6c055a9b67c3bef8b5a70ac22a",
+          "role": "pdftotext -layout -x 0 -y 36 -W 612 -H 940 of the existing ga_hb974_fy27.pdf (page body only, running header and footer cropped) so program purposes that cross a page break are contiguous; read by scripts/explain/ga.py. Not a new download."
+        },
+        {
+          "filename": "us_grantsgov_grant_terminology.html",
+          "source_url": "https://www.grants.gov/learn-grants/grant-terminology",
+          "retrieved": "2026-12-08",
+          "sha256": "22ee2c440b7117307911da0b0e5e688b7232ee80622a035faddbfe6c0aea5b9c",
+          "role": "Grants.gov (HHS) Grant Terminology page, saved as served; source of the CFDA expansion."
+        },
+        {
+          "filename": "us_grantsgov_grant_terminology.txt",
+          "source_url": "https://www.grants.gov/learn-grants/grant-terminology",
+          "retrieved": "2026-12-08",
+          "sha256": "97444af2f74241f5f3bb21d6d3803f8809cc14d8200859c882dce160a2dc6f6e",
+          "role": "Tag-stripped text of us_grantsgov_grant_terminology.html."
+        },
+        {
+          "filename": "us_irs_taxtopic_751.html",
+          "source_url": "https://www.irs.gov/taxtopics/tc751",
+          "retrieved": "2026-12-08",
+          "sha256": "6d608e0173ed06ebcd884e876c8ea76f5325646d290bd5eac9427d4702343b88",
+          "role": "IRS Topic no. 751 page, saved as served; source of the FICA expansion."
+        },
+        {
+          "filename": "us_irs_taxtopic_751.txt",
+          "source_url": "https://www.irs.gov/taxtopics/tc751",
+          "retrieved": "2026-12-08",
+          "sha256": "92bbaee2b92450efcc2152276405155aaaf5a4112f0c6358905f2c298e045a4b",
+          "role": "Tag-stripped text of us_irs_taxtopic_751.html."
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (11,180,878)"
@@ -101,6 +1634,524 @@
           "retrieved": "2026-12-08",
           "role": "EDR Fiscal Analysis in Brief 2026: Chart 8 fund-source summary and the itemized FY 2026-27 Vetoed Appropriations list (converted with pdftotext -layout to fl_edr_fiscal_analysis_in_brief_2026.txt)",
           "sha256": "6defb7c06b87a845419731a9742558e9055e95bf64974ea637698fdda5e2d1e4"
+        },
+        {
+          "filename": "fl_lrpp_ahca.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28198&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "1282780b44d516a5556b564bc76eefd734d4ae839b9de2abd588dcd31855ff13",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_ahca.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_ahca.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28198&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "c0b7a263827248d66ae1b438561e1497646a6cacce0cf0f5def11c22051b1169",
+          "role": "pdftotext -layout of fl_lrpp_ahca.pdf"
+        },
+        {
+          "filename": "fl_lrpp_apd.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28201&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "e7e319e118c33252dfa51ef0549ee0107e28f7e5cee6c031681155298b5c4ed3",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_apd.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_apd.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28201&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "cf3e83b80464a64a66a195f68d7336700dd08bbb3338525bdf2bc3af80e27d8d",
+          "role": "pdftotext -layout of fl_lrpp_apd.pdf"
+        },
+        {
+          "filename": "fl_lrpp_fdacs.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28204&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "cfbe991ef498c2986539f84e3b1c8b7d3f200c04070c23862a90086a15778dc2",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_fdacs.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_fdacs.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28204&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "0a7f6e6feac650b0d83e12bf993eb69efe3d15801ca4e6ae6a8d78882e4b2a63",
+          "role": "pdftotext -layout of fl_lrpp_fdacs.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dbpr.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28207&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "cb70ec5aac7c4de560c5d3cdf1ab012273ce8d7c29c0b263ad2db77b590fbe30",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dbpr.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dbpr.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28207&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "21df11cef1e3c5247d10cef377d44b6fa74597d9186b363d7d1c34b5c23fc5a9",
+          "role": "pdftotext -layout of fl_lrpp_dbpr.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dcf.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28210&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "16cd99b71dfd63370d5581c7dd78ab7b8172e0f135bb109bc6a44e9a66d7ca78",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dcf.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dcf.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28210&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "d0427619b72d767ae979809c3dc85f4a72d66731ea5a5b98eee2b1c890d39acc",
+          "role": "pdftotext -layout of fl_lrpp_dcf.pdf"
+        },
+        {
+          "filename": "fl_lrpp_citrus.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28213&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "6b616467e1481a4815bece90f0b09df6c44e99a9ddfb4c0532ccf0bd548c6e66",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_citrus.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_citrus.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28213&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "d0442568a2d7e7c21a0ef7c531b6e12b2ef62bd455025d5677a5e7a422593062",
+          "role": "pdftotext -layout of fl_lrpp_citrus.pdf"
+        },
+        {
+          "filename": "fl_lrpp_commerce.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28219&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "6bb6039a150178c348b6041a45c01c184e5831ea82e0acc8bf015f9d0baa8197",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_commerce.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_commerce.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28219&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "7621c2f25cf2ffbc3ed56970a6824380c2e7b29478ce3c85d6c43ee5acee3190",
+          "role": "pdftotext -layout of fl_lrpp_commerce.pdf"
+        },
+        {
+          "filename": "fl_lrpp_doc.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28216&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "5e553caf06a265d3f1b920857dc5f8535dbcecb14a9ccd0ef3177639ff088ddd",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_doc.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_doc.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28216&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "58756cba6294430b4a4f2ff36469b33db84051bc34a611bca373cfba6713829c",
+          "role": "pdftotext -layout of fl_lrpp_doc.pdf"
+        },
+        {
+          "filename": "fl_lrpp_doe.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=33561&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "bb490c7fdbeffb027fb8ceca438cf0809d47789afa734465d2bcca24242b8dc6",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_doe.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_doe.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=33561&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "6723287640ca773b42864ef16cc3dd775c74ad1127a3612f122e63e1e95c23bb",
+          "role": "pdftotext -layout of fl_lrpp_doe.pdf"
+        },
+        {
+          "filename": "fl_lrpp_elder.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28234&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "9ffbbdf9b1b72c77432058e68988b2923f840ca922fb1792665a38903e1bb29f",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_elder.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_elder.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28234&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "032a8b3cb26dcb4bbcf51df61c764c58539533affcdca711944b103c29f869c5",
+          "role": "pdftotext -layout of fl_lrpp_elder.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dep.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28237&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "8fab893acc86aaea8bbca24248852163f6ad65bfaf1587144c9fd1a6a7e11a82",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dep.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dep.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28237&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "5a48e1bcbfe7f1932d79d8ccecdf36e8b0bab04a4a25a9313ead2db7e6656072",
+          "role": "pdftotext -layout of fl_lrpp_dep.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dfs.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28240&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "0e691d66ddb2236f9e4ed64d483d0801ac3a5e61c10ba57561879aade65ec2a5",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dfs.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dfs.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28240&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "0e18d33be0ec6044ed29f74757d7b07e6e31d7eb6f7ec438e5b77b64797dca0f",
+          "role": "pdftotext -layout of fl_lrpp_dfs.pdf"
+        },
+        {
+          "filename": "fl_lrpp_fwc.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28243&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "8e8ee4ee2aac1c1f21dfe806fe0969e5a8bc31a6b81443c26a855b8ae1e6ae7b",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_fwc.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_fwc.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28243&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "42708761e9949f04cdab7f4d772cf7bdc5d8c7f325c30f5345537102f6016d0b",
+          "role": "pdftotext -layout of fl_lrpp_fwc.pdf"
+        },
+        {
+          "filename": "fl_lrpp_fcor.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28246&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "d0b3bc6188c72e5c4892df4f5ccc8539450ab0acf0ac8c795ff01e6914478737",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_fcor.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_fcor.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28246&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "ff2d77306b6f5c3578b1b27ac9dc25830d929434de962d0a16008b70de59f832",
+          "role": "pdftotext -layout of fl_lrpp_fcor.pdf"
+        },
+        {
+          "filename": "fl_lrpp_eog.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28249&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "0f1017502b1de1c67c7b6ac9a1325ed3a43c6d65a7bd837ec3438b01136fe801",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_eog.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_eog.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28249&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "84e8ec0d5948d1be3b3934fcab37c9289b7b106447230dd1f646458f4572c57d",
+          "role": "pdftotext -layout of fl_lrpp_eog.pdf"
+        },
+        {
+          "filename": "fl_lrpp_hsmv.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28255&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "8d188a61d554e3e040a70aaae2e461e1b963c40ccbd5dd50ab5ad47bb730e183",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_hsmv.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_hsmv.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28255&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "8be6566b50e888eeeca23450cd058e46bf38938c2b737e310a6fde2f82b57618",
+          "role": "pdftotext -layout of fl_lrpp_hsmv.pdf"
+        },
+        {
+          "filename": "fl_lrpp_jac.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28258&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "e381174791a158ea678a7dbdb873908e6eb08e2ba0f15563b0db5df81fd66d7c",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_jac.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_jac.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28258&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "ef6a4188e7b7d1bf71d91f7a81270f990851e4cf0cfe1c97eb99ad7a8239cfba",
+          "role": "pdftotext -layout of fl_lrpp_jac.pdf"
+        },
+        {
+          "filename": "fl_lrpp_djj.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=33573&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "c464e6dcde74c5b68be158d9eb425e992fccc35f524ca83707a110dac73bd0f2",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_djj.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_djj.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=33573&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "53727bfe4fdda9ef72e1456449c20f26e063c4a1f34a98161b07ea812cd25775",
+          "role": "pdftotext -layout of fl_lrpp_djj.pdf"
+        },
+        {
+          "filename": "fl_lrpp_fdle.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28264&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "c305978ddff84124caf9be8d94bb32e0d7d250a6e1b9698e9814244643986bbd",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_fdle.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_fdle.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28264&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "f6b5273cb066a82034eaaecf75f8b67a245014d489fe8bf3e86ad65f6529fa51",
+          "role": "pdftotext -layout of fl_lrpp_fdle.pdf"
+        },
+        {
+          "filename": "fl_lrpp_oag.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28267&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "6aafd5af6c3e801428356860885d936099aaf67c7c2af86ba24e8c2d13e190aa",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_oag.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_oag.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28267&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "ff00e74e4d33b9f6c67ab3330bca06227175d4827bdc025164938fe9a3693d1c",
+          "role": "pdftotext -layout of fl_lrpp_oag.pdf"
+        },
+        {
+          "filename": "fl_lrpp_lottery.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28276&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "a4bab572d57272953375c219dfc3e85d51aecbd96f354507e715faf032064a52",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_lottery.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_lottery.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28276&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "394cbb4b18d25c05801a2422bef34c03a40b5b7a5a4e15462cf4043e6eeee11a",
+          "role": "pdftotext -layout of fl_lrpp_lottery.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dms.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28279&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "e13ba900b4fc7aeb1600e22ec91b037be1810a01cf1ab7839256f1b2c698fdc2",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dms.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dms.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28279&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "a612b293fce60d6a30212eb302e00c818cf4196f862b69ab2806a884c6904f1f",
+          "role": "pdftotext -layout of fl_lrpp_dms.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dma.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28285&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "f3919d2123e1724cc39184ac6303aafd10266233cb20e5c831f31a69c3d04c32",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dma.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dma.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28285&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "38c8eb75aeb52d0c09c77eac5bececca6017b4765b53cc3d038fd52cde98e072",
+          "role": "pdftotext -layout of fl_lrpp_dma.pdf"
+        },
+        {
+          "filename": "fl_lrpp_psc.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28288&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "1f278c3cbf53bf48fc81437f21117cc009db6d46948701fc2ffbbf6b583b0b4b",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_psc.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_psc.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28288&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "fffa8b2615ac24fae1076e5f0bad087a1821894d4f64c71f7ab85b34e1e9c91a",
+          "role": "pdftotext -layout of fl_lrpp_psc.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dor.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28291&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "bb3f1b9b5bb699405781f3d7c5ad5611975377dda1b1f0e85476c573e274ef61",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dor.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dor.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28291&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "2bd2932e412c14b2ea90b74dc3e346d7a7d8fa1d7e3f5d52f787ef0539d785a0",
+          "role": "pdftotext -layout of fl_lrpp_dor.pdf"
+        },
+        {
+          "filename": "fl_lrpp_dos.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28294&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "10c8c9be1990bad7487c79ba8cdafcbc782b8f0eb0e1b68a114fadc483b58647",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_dos.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_dos.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28294&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "489aef4fc7b52f496fc3c386946ec4a13e7b721e7aafc190e397e2b45b4e47b9",
+          "role": "pdftotext -layout of fl_lrpp_dos.pdf"
+        },
+        {
+          "filename": "fl_lrpp_courts.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28297&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "52ae30c56fbfe0c61f795ec337d3bafd614a1b4ace57a9c0b9bc5bc4e4df50f1",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_courts.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_courts.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28297&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "cc102cf0a29039f02bfb7a76584f5d8bcb02d2e529872ed0451d8e724f414902",
+          "role": "pdftotext -layout of fl_lrpp_courts.pdf"
+        },
+        {
+          "filename": "fl_lrpp_fdva.pdf",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28303&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "fb7f265820830fd7e46f580e3622bb3acba9c12c5447f6446f9ee757b3a2d18c",
+          "role": "Agency Long-Range Program Plan (FY 2024-25 through 2028-29), click-to-explain quotes; text in fl_lrpp_fdva.txt (pdftotext -layout)"
+        },
+        {
+          "filename": "fl_lrpp_fdva.txt",
+          "source_url": "https://floridafiscalportal.laspbs.state.fl.us/Document.aspx?ID=28303&DocType=PDF",
+          "retrieved": "2026-12-08",
+          "sha256": "85b49f8164ff388d7c6e61a85d7d2207a4596c47b390d1e52f93807e9ea752e6",
+          "role": "pdftotext -layout of fl_lrpp_fdva.pdf"
+        },
+        {
+          "filename": "fl_stat_20.43.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0020/Sections/0020.43.html",
+          "retrieved": "2026-12-08",
+          "sha256": "73eb16ab328a75ce1b58cbf9aacefb7b2ef5a0f6f6b2a1ea17eefd1a177adc66",
+          "role": "s. 20.43, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_20.43.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0020/Sections/0020.43.html",
+          "retrieved": "2026-12-08",
+          "sha256": "13f35622846aac3e912430f86efe20c276d79baada64b695ce3947811f71904b",
+          "role": "s. 20.43, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_154.01.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0154/Sections/0154.01.html",
+          "retrieved": "2026-12-08",
+          "sha256": "808f18998a4b41151b20c420bec312dc0da4fa17f67b562598e40073dd4c98a6",
+          "role": "s. 154.01, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_154.01.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0154/Sections/0154.01.html",
+          "retrieved": "2026-12-08",
+          "sha256": "abc6d98802e8e3d2e40d5fcb80dbaeb7671afe2177a366a42c5d1b51d9230d86",
+          "role": "s. 154.01, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_391.016.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0391/Sections/0391.016.html",
+          "retrieved": "2026-12-08",
+          "sha256": "5e6c033594bd110e40918229bc9401fc6df5295db6f4efd4db31bf0721dd5ea0",
+          "role": "s. 391.016, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_391.016.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0391/Sections/0391.016.html",
+          "retrieved": "2026-12-08",
+          "sha256": "bb8389b4132652ee0fe008a2c343c49cf99ba3ca0a9032423a8f11ee8bf389ef",
+          "role": "s. 391.016, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_1004.01.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/Sections/1004.01.html",
+          "retrieved": "2026-12-08",
+          "sha256": "e8a6e6bc16f40599121119f401361de69f4578269e1e65085f531a88ad493884",
+          "role": "s. 1004.01, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_1004.01.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/Sections/1004.01.html",
+          "retrieved": "2026-12-08",
+          "sha256": "c077687095a757d9f7e4d2995b56197b6d83f331b88772e6303bfc1faa8cac28",
+          "role": "s. 1004.01, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_1011.685.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.685.html",
+          "retrieved": "2026-12-08",
+          "sha256": "135807c6d47bda41d7ed673839eb0d83b30635dda0c410ab5e37ed7f23e1ab20",
+          "role": "s. 1011.685, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_1011.685.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.685.html",
+          "retrieved": "2026-12-08",
+          "sha256": "c4dcf56c1f3c90ba8ed816e858652d1b77e69e570ac3868003552d98ffa26f19",
+          "role": "s. 1011.685, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_332.007.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0332/Sections/0332.007.html",
+          "retrieved": "2026-12-08",
+          "sha256": "3ad1bcedd4884ef275637e5ff643f5cc207d639c68af91bddb2957d3a03e7fed",
+          "role": "s. 332.007, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_332.007.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0332/Sections/0332.007.html",
+          "retrieved": "2026-12-08",
+          "sha256": "01ebf7e024b21cc77069fb4ec08da656ea11c284cd33a770166c113d1173a679",
+          "role": "s. 332.007, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_570.71.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0570/Sections/0570.71.html",
+          "retrieved": "2026-12-08",
+          "sha256": "33ae91c15acd2bebfaba2263a0d7dbecc8cb3c9598cb3359b5864f733378a636",
+          "role": "s. 570.71, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_570.71.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0570/Sections/0570.71.html",
+          "retrieved": "2026-12-08",
+          "sha256": "d58a16d48b8d1bd0d70968daaed5697377ff14fc3e58b22d7268afb8649e25c9",
+          "role": "s. 570.71, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_stat_420.9072.html",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0420/Sections/0420.9072.html",
+          "retrieved": "2026-12-08",
+          "sha256": "5a7fa692db1332414d1d0ecf455071791d5eb65f976a765b02ba900c7aa7bce1",
+          "role": "s. 420.9072, F.S.: Florida Statutes section page as downloaded"
+        },
+        {
+          "filename": "fl_stat_420.9072.txt",
+          "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0420/Sections/0420.9072.html",
+          "retrieved": "2026-12-08",
+          "sha256": "0d74bde3f9a75bde67bddb0e8902481861dac9fecae0a7ee074d5c92c42700a2",
+          "role": "s. 420.9072, F.S.: cleaned text of the statute page (tags stripped), click-to-explain quotes"
+        },
+        {
+          "filename": "fl_const_art3.html",
+          "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?submenu=3",
+          "retrieved": "2026-12-08",
+          "sha256": "2ea58ac158456726ab459c9d0550dfddd6665f51e53f7f57f6f9a67deaaccaa1",
+          "role": "Florida Constitution Article III page as downloaded"
+        },
+        {
+          "filename": "fl_const_art3.txt",
+          "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?submenu=3",
+          "retrieved": "2026-12-08",
+          "sha256": "9e39b5b8d693b8e9abb34e2e3fe09c8609c76bc494c901719580e4c405e498fa",
+          "role": "cleaned text, click-to-explain quotes (Legislative Branch)"
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (23,372,215)",
@@ -121,6 +2172,34 @@
           "filename": "va_ch1_operating.xlsx",
           "role": "Virginia DPB Chapter 1 Operating Details workbook",
           "sha256": "9e10bda317328dbf1cc1ca00fec8fade664194271fc4476760fbebf8a66784cf"
+        },
+        {
+          "filename": "va_ch1_act.pdf",
+          "source_url": "https://budget.lis.virginia.gov/get/budget/5311/HB30/",
+          "retrieved": "2026-12-08",
+          "sha256": "b170dc35367cd78925e7e3ad00f9a0096d06837b46bb62c20b11a17f92ba00d1",
+          "role": "Enacted Appropriation Act, 2026 Special Session I, Chapter 1 (HB 30), approved June 29, 2026; 'Full PDF' link on the LIS State Budget page https://budget.lis.virginia.gov/bill/2026/2/HB30/Chapter/. Per-agency 'Total for' lines and Fund Sources (Part 1) are the agency benchmarks (benchmarks_agency/va.json); also the source for USDA, VDOT, DOC, DJJ expansions."
+        },
+        {
+          "filename": "va_ch1_act.txt",
+          "source_url": "https://budget.lis.virginia.gov/get/budget/5311/HB30/",
+          "retrieved": "2026-12-08",
+          "sha256": "a790a05e67a6cdeec7dac3f4260b9f875f01380e439e08a875bc3285f7618100",
+          "role": "pdftotext -layout of va_ch1_act.pdf; read by scripts/agency_checks/va.py and used for abbreviation checks."
+        },
+        {
+          "filename": "va_dpb_coa30_programs_service_areas.csv",
+          "source_url": "https://reports.dpb.virginia.gov/coa30",
+          "retrieved": "2026-12-08",
+          "sha256": "d473f1c54875f2e0a3f9d46d8da2f39c0823412b5f42f4f53b8a18e2f5f495be",
+          "role": "DPB Chart of Accounts report COA3.0 (Programs and Service Areas), 'Export to CSV' with fields Program Code, Program Name, Program Description, Service Area Code, Service Area Name, Service Area Description (1,057 rows). Program and service area descriptions quoted by scripts/explain/va.py; abbreviation expansions."
+        },
+        {
+          "filename": "va_dpb_p510_agency_missions.txt",
+          "source_url": "https://reports.dpb.virginia.gov/p510?AgencyCode=<code>",
+          "retrieved": "2026-12-08",
+          "sha256": "f5c163b450cef93ca61225ccea020b67811c3bc2320d63d522c96b23b8a6e15c",
+          "role": "Cleaned text (tags removed, whitespace collapsed) of DPB Strategic Planning Agency Display pages, one block per agency with its URL, from the agency heading through the mission statement. Fetched for all 181 agency codes; 79 returned a page (the other 102 return HTTP 500, i.e. no strategic-planning page). Agency mission quotes for scripts/explain/va.py."
         }
       ],
       "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (8,811,195)",

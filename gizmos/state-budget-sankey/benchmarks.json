@@ -336,11 +336,11 @@
    "checks": [
     {
      "metric": "gross",
-     "value": 110563575600,
+     "value": 110568891500,
      "tol_usd": 1,
      "kind": "derived_from_official",
      "document": "LFB, Summary of Provisions, 2025 Act 15 (July 2025), Table 1",
-     "locator": "Subtotal Appropriations 2025-27 $110,571,491,500, less an untraced $7,915,900 the parse sits below LFB (pinned so any other drift fails)"
+     "locator": "Subtotal Appropriations 2025-27 $110,571,491,500, less the $2,600,000 GPR Program Supplements item LFB's footnote (PDF p. 241) says 'was inadvertently not included in the Chapter 20 schedule of appropriations'; the chart follows the schedule"
     },
     {
      "metric": "gf",
@@ -348,7 +348,7 @@
      "tol_usd": 1,
      "kind": "derived_from_official",
      "document": "LFB, Summary of Provisions, 2025 Act 15 (July 2025), Table 1",
-     "locator": "General Purpose Revenue Appropriations 2025-27 $45,691,420,300, less an untraced $2,600,000 (pinned)"
+     "locator": "General Purpose Revenue Appropriations 2025-27 $45,691,420,300, less the same $2,600,000 Program Supplements item left out of the Chapter 20 schedule (LFB footnote, PDF p. 241)"
     },
     {
      "metric": "fed",
@@ -360,7 +360,7 @@
     },
     {
      "metric": "net_all",
-     "value": 108160020700,
+     "value": 108160060700,
      "tol_usd": 1,
      "kind": "parse_completeness",
      "document": "2025 Wisconsin Act 15, Figure 20.005(3) (wi_act15.txt, the file the parser reads)",
@@ -368,7 +368,7 @@
     },
     {
      "metric": "excluded",
-     "value": 2403554900,
+     "value": 2408830800,
      "tol_usd": 1,
      "kind": "parse_completeness",
      "document": "2025 Wisconsin Act 15, Figure 20.005(3)",

@@ -1,0 +1,15 @@
+{
+ "_about": "Program and department text from agency Long-Range Program Plans that describes only one division of a node that funds several. Found by the independent review, 2026-12-08.",
+ "d:fl-department-of-education": "LRPP text covers the Division of Public Schools only",
+ "d:fl-department-of-legal-affairs-attorney-general": "covers the Civil Litigation Division only",
+ "p:fl-department-of-legal-affairs-attorney-general-office-of-attorney-general": "covers Civil Litigation; the program is mostly victim assistance, claims, antitrust, consumer protection",
+ "p:fl-agency-for-health-care-administration-administration-and-support": "covers the IT division only",
+ "p:fl-department-of-environmental-protection-environmental-law-enforcement": "covers Emergency Response; most of the program is a transfer to FWC for law enforcement",
+ "p:fl-department-of-financial-services-financial-accountability-for-public-funds": "covers accounting and auditing; about half is the FLAIR replacement",
+ "p:fl-department-of-financial-services-fire-marshal": "covers firefighter training standards; most of the program is grants",
+ "p:fl-department-of-financial-services-investigative-and-forensic-services": "covers the Bureau of Insurance Fraud only",
+ "p:fl-department-of-financial-services-licensing-and-consumer-protection": "covers consumer services; licensing left out",
+ "p:fl-department-of-law-enforcement-investigations-and-forensic-science": "covers investigations; forensic science left out",
+ "p:fl-fish-and-wildlife-conservation-commission-marine-fisheries": "lists side activities; half the program is oyster restoration",
+ "l:fl-sa-67": "describes the Florida Student Assistance Grant only; the line funds several awards"
+}

@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, ChevronRight, GitCompare, RotateCcw, SlidersHorizontal } from "lucide-react";
+import { ArrowRight, ChevronRight, RotateCcw, SlidersHorizontal } from "lucide-react";
 import {
   type DepartmentNode,
   type DisplayBasis,
+  type ExplainRef,
   type FundLens,
   FUND_META,
   type LineItemNode,
@@ -15,6 +16,7 @@ import {
   fundAmount,
   scaleBasis,
 } from "@/config/stateBudgetSankey";
+import ExplainBlock from "@/components/sbs/ExplainBlock";
 
 export type ZoomState =
   | { level: "statewide" }
@@ -40,6 +42,27 @@ export interface InspectableNode {
   color: string;
 }
 
+/**
+ * Which official description an inspected node gets. Rollups ("Other programs in X") have no
+ * text of their own, so they resolve to the program or agency they sit in, labeled "Part of".
+ */
+export function toExplainRef(node: InspectableNode | null): ExplainRef | null {
+  if (!node) return null;
+  const isRollup = node.id.startsWith("rollup-");
+  if (node.kind === "line") return { kind: "line", id: node.id, deptId: node.deptId, programId: node.programId };
+  if (node.kind === "program") {
+    return isRollup
+      ? { kind: "line", id: node.id, deptId: node.deptId, programId: node.programId }
+      : { kind: "program", id: node.id, deptId: node.deptId, programId: node.id };
+  }
+  if (node.kind === "department" && node.deptId) {
+    return isRollup
+      ? { kind: "program", id: node.id, deptId: node.deptId }
+      : { kind: "department", id: node.deptId, deptId: node.deptId };
+  }
+  return null;
+}
+
 interface Props {
   stateData: StateBudgetDetail;
   lens: FundLens;
@@ -47,10 +70,8 @@ interface Props {
   zoom: ZoomState;
   onZoomChange: (next: ZoomState) => void;
   highlightedLineId?: string | null;
-  onPinCompare: (node: InspectableNode) => void;
   onModelTradeoff: (deptId: string) => void;
   onResetLens?: () => void;
-  pinnedIds: Set<string>;
 }
 
 interface ColNode {
@@ -198,14 +219,13 @@ export default function SankeyCanvas({
   zoom,
   onZoomChange,
   highlightedLineId,
-  onPinCompare,
   onModelTradeoff,
   onResetLens,
-  pinnedIds,
 }: Props) {
   const [hoverNodeId, setHoverNodeId] = useState<string | null>(null);
   const [hoverRibbonId, setHoverRibbonId] = useState<string | null>(null);
   const [selectedNode, setSelectedNode] = useState<InspectableNode | null>(null);
+  const selectedExplainRef = useMemo(() => toExplainRef(selectedNode), [selectedNode]);
   const [showAllTail, setShowAllTail] = useState(false);
 
   const isWideDesktop = useIsWideDesktop();
@@ -219,6 +239,37 @@ export default function SankeyCanvas({
   useEffect(() => {
     setSelectedNode(null);
   }, [stateData.meta.abbr]);
+
+  // A line reached from quick search or the ledger opens in the inspector, so its
+  // "What this is" text is right there without a second click.
+  useEffect(() => {
+    if (!highlightedLineId) return;
+    for (const d of stateData.departments) {
+      for (const pr of d.programs) {
+        const ln = pr.lines.find((x) => x.id === highlightedLineId);
+        if (!ln) continue;
+        const pm = POLICY_AREAS[d.policy_area];
+        setSelectedNode({
+          id: ln.id,
+          kind: "line",
+          name: ln.name,
+          subtitle: `${d.short_name} › ${pr.name}`,
+          policyArea: d.policy_area,
+          deptId: d.id,
+          programId: pr.id,
+          citation: ln.citation,
+          all_funds: ln.all_funds,
+          general_fund: ln.general_fund,
+          federal_funds: ln.federal_funds,
+          other_funds: ln.other_funds,
+          fy1: ln.fy1,
+          fy2: ln.fy2,
+          color: pm.color,
+        });
+        return;
+      }
+    }
+  }, [highlightedLineId, stateData]);
 
   const meta = stateData.meta;
   // Ohio's middle level is the fund group (GRF, FED, DPF), not a program; label it honestly.
@@ -1310,7 +1361,7 @@ export default function SankeyCanvas({
             id: rId,
             kind: "rollup",
             name: `${tailLines.length} smaller line items`,
-            subtitle: "Search or scroll to the Line Item Ledger below to inspect every line.",
+            subtitle: "Search, or open the Line-Item Ledger below, to inspect every line.",
             policyArea: activeDept.policy_area,
             deptId: activeDept.id,
             programId: activeProg.id,
@@ -2342,7 +2393,7 @@ export default function SankeyCanvas({
       {/* Selected Node Inspector Strip */}
       {selectedNode && (
         <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-slate-50/80 px-4 py-3 text-xs">
-          <div className="min-w-0 flex-1">
+          <div className="min-w-0 flex-1 basis-72">
             <div className="flex flex-wrap items-center gap-2">
               <span
                 className="inline-block h-2.5 w-2.5 rounded-full"
@@ -2380,6 +2431,16 @@ export default function SankeyCanvas({
                 </span>
               )}
             </div>
+            {selectedExplainRef && (
+              <div className="mt-2.5 border-t border-slate-200 pt-2.5">
+                <ExplainBlock
+                  key={selectedNode.id}
+                  stateData={stateData}
+                  explainRef={selectedExplainRef}
+                  name={selectedNode.name}
+                />
+              </div>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -2407,20 +2468,6 @@ export default function SankeyCanvas({
               >
                 Zoom into program
                 <ArrowRight className="h-3.5 w-3.5" />
-              </button>
-            )}
-            {selectedNode.kind !== "fund" && selectedNode.kind !== "rollup" && (
-              <button
-                type="button"
-                onClick={() => onPinCompare(selectedNode)}
-                className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1.5 font-semibold transition-colors ${
-                  pinnedIds.has(selectedNode.id)
-                    ? "border-cobalt bg-cobalt/10 text-cobalt"
-                    : "border-slate-300 bg-white text-slate-700 hover:border-slate-400"
-                }`}
-              >
-                <GitCompare className="h-3.5 w-3.5" />
-                {pinnedIds.has(selectedNode.id) ? "Pinned to Compare" : "Pin to Compare"}
               </button>
             )}
             {selectedNode.deptId && (

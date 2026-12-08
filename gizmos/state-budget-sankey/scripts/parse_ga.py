@@ -84,6 +84,8 @@ def parse_ga() -> dict:
     # Parse sections -> programs -> funding blocks (stop each program at "The above amounts include")
     raw_lines = []
     excluded_intra = 0.0
+    # dept_id -> (dept_name, policy_area, intra-state amount) for the adj="excluded" rows below
+    excluded_by_dept: dict[str, list] = {}
     cur_sec_num = None
     cur_dept_name = None
     cur_prog_id = None
@@ -149,9 +151,9 @@ def parse_ga() -> dict:
         for p_cat, label, amt in raw_items:
             if amt == 0:
                 continue
-            if p_cat == "Intra-State Government Transfers":
+            is_intra = p_cat == "Intra-State Government Transfers"
+            if is_intra:
                 excluded_intra += amt
-                continue  # Avoid double counting inter-agency transfers
             if p_cat in ("Federal Funds and Grants", "Federal Recovery Funds"):
                 f_gf, f_fed, f_oth = 0.0, amt, 0.0
             elif p_cat == "State Funds" and label == "State General Funds":
@@ -189,6 +191,14 @@ def parse_ga() -> dict:
                 p_area = "human_services"
             elif cur_dept_name and "Public Defender" in cur_dept_name:
                 p_area = "public_safety"
+
+            if is_intra:
+                # Avoid double counting inter-agency transfers: not a chart line, but recorded
+                # against the department it came from (adj="excluded" rows, emitted after the loop
+                # so chart line ids do not shift).
+                ent = excluded_by_dept.setdefault(dept_id_out, [dept_name_out, p_area, 0.0])
+                ent[2] += amt
+                continue
 
             raw_lines.append({
                 "dept_id": dept_id_out,
@@ -274,11 +284,26 @@ def parse_ga() -> dict:
     new_go["general_fund"] -= ga_vetoed
     new_go["line_name"] = "GO Bonds New (after line-item vetoes)"
 
+    # Adjustment rows (not chart lines) so agency checks can rebuild each section's printed
+    # header totals: the intra-state transfers taken out of each department (Georgia classes
+    # them as their own fund group, recorded here under other_funds), and the vetoes against
+    # Section 51 (state general funds).
+    for d_id, (d_name, p_area, amt) in excluded_by_dept.items():
+        raw_lines.append({
+            "adj": "excluded", "dept_id": d_id, "dept_name": d_name, "policy_area": p_area,
+            "general_fund": 0.0, "federal_funds": 0.0, "other_funds": amt,
+        })
+    raw_lines.append({
+        "adj": "vetoed", "dept_id": new_go["dept_id"], "dept_name": new_go["dept_name"],
+        "policy_area": new_go["policy_area"], "general_fund": ga_vetoed, "federal_funds": 0.0, "other_funds": 0.0,
+    })
+
     # Note: QBE net (Section 22 / program 22.17 vs 22.18 — check actual section if negative line exists)
-    net_all = sum(x["general_fund"] + x["federal_funds"] + x["other_funds"] for x in raw_lines)
-    net_gf = sum(x["general_fund"] for x in raw_lines)
-    net_fed = sum(x["federal_funds"] for x in raw_lines)
-    net_oth = sum(x["other_funds"] for x in raw_lines)
+    chart_rows = [x for x in raw_lines if not x.get("adj")]
+    net_all = sum(x["general_fund"] + x["federal_funds"] + x["other_funds"] for x in chart_rows)
+    net_gf = sum(x["general_fund"] for x in chart_rows)
+    net_fed = sum(x["federal_funds"] for x in chart_rows)
+    net_oth = sum(x["other_funds"] for x in chart_rows)
     gross_all = net_all + excluded_intra
 
     meta = {

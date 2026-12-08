@@ -1,0 +1,101 @@
+{
+ "_about": "Virginia abbreviations. Expansions are copied from DPB's Chart of Accounts report COA3.0 or the enacted Chapter 1 text. None needs fix_case: Virginia's names keep acronyms in capitals. HIV, LLC and STARBASE appear in names but no expansion is printed in these sources (HIV, LLC are left as common usage; STARBASE is a program name).",
+ "sources": {
+  "va_coa30": {
+   "doc": "Virginia Department of Planning and Budget, Chart of Accounts report COA3.0: Programs and Service Areas (program and service area descriptions)",
+   "url": "https://reports.dpb.virginia.gov/coa30",
+   "raw": [
+    "va_dpb_coa30_programs_service_areas.csv"
+   ]
+  },
+  "va_ch1_act": {
+   "doc": "Virginia Acts of Assembly, 2026 Special Session I, Chapter 1 (HB 30), the enacted Appropriation Act",
+   "url": "https://budget.lis.virginia.gov/get/budget/5311/HB30/",
+   "raw": [
+    "va_ch1_act.txt"
+   ]
+  }
+ },
+ "terms": {
+  "CHIP": {
+   "x": "Children's Health Insurance Program",
+   "src": "va_coa30",
+   "loc": "COA3.0, program 446 name"
+  },
+  "TANF": {
+   "x": "Temporary Assistance for Needy Families",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 45201 name"
+  },
+  "SOQ": {
+   "x": "Standards of Quality",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 17801 name"
+  },
+  "MS4": {
+   "x": "Municipal Separate Storm Sewer System",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 51410 name"
+  },
+  "SNAP": {
+   "x": "Supplemental Nutrition Assistance Program",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 45222 name"
+  },
+  "SNAPET": {
+   "x": "Supplemental Nutrition Assistance Program Employment and Training",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 45213 name"
+  },
+  "WIC": {
+   "x": "Women, Infants, and Children",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 43017 name"
+  },
+  "HEAT": {
+   "x": "Help Eliminate Auto Theft",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 31004 name"
+  },
+  "STARS": {
+   "x": "Telecommunications and Statewide Agencies Radio System",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 30204 name"
+  },
+  "ABLE": {
+   "x": "Achieving a Better Life Experience",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 79952 name"
+  },
+  "IRA": {
+   "x": "individual retirement account",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 79953 description"
+  },
+  "AIDS": {
+   "x": "Acquired Immune Deficiency Syndrome",
+   "src": "va_coa30",
+   "loc": "COA3.0, service area 40506 description"
+  },
+  "USDA": {
+   "x": "United States Department of Agriculture",
+   "src": "va_ch1_act",
+   "loc": "Chapter 1, Item 329"
+  },
+  "VDOT": {
+   "x": "Virginia Department of Transportation",
+   "src": "va_ch1_act",
+   "loc": "Chapter 1, Item 103 (first use)"
+  },
+  "DOC": {
+   "x": "Department of Corrections",
+   "src": "va_ch1_act",
+   "loc": "Chapter 1, § 1-114 heading DEPARTMENT OF CORRECTIONS (799)"
+  },
+  "DJJ": {
+   "x": "Department of Juvenile Justice",
+   "src": "va_ch1_act",
+   "loc": "Chapter 1, § 1-119 heading DEPARTMENT OF JUVENILE JUSTICE (777)"
+  }
+ }
+}

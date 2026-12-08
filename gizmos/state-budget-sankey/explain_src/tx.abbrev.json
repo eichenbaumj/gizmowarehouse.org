@@ -1,0 +1,412 @@
+{
+ "sources": {
+  "sizeup": {
+   "doc": "Legislative Budget Board, Fiscal Size-up 2026-27 Biennium (December 2025)",
+   "url": "https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/Fiscal_SizeUp.pdf",
+   "raw": [
+    "tx_lbb_fiscal_sizeup_2026_27.flow.txt",
+    "tx_lbb_fiscal_sizeup_2026_27.rawmode.txt",
+    "tx_lbb_fiscal_sizeup_2026_27.mupdf.txt"
+   ],
+   "hyphens": "keep"
+  },
+  "gaa": {
+   "doc": "General Appropriations Act for the 2026-27 Biennium (SB 1, 89th Legislature), as printed by the LBB",
+   "url": "https://www.lbb.texas.gov/Documents/GAA/General_Appropriations_Act_2026_2027.pdf",
+   "raw": [
+    "tx_gaa_2026_27.txt"
+   ],
+   "hyphens": "keep"
+  }
+ },
+ "terms": {
+  "APS": {
+   "x": "Adult Protective Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "BDO": {
+   "x": "Broadband Development Office",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "BRP": {
+   "x": "Benefit Replacement Pay",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CAPPS": {
+   "x": "Centralized Accounting and Payroll/Personnel System",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CBC": {
+   "x": "Community-based Care",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CCA": {
+   "x": "Court of Criminal Appeals",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CPA": {
+   "x": "Comptroller of Public Accounts",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CPC": {
+   "x": "Child Protection Court",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CPS": {
+   "x": "Child Protective Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CRS": {
+   "x": "Comprehensive Rehabilitation Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CSC": {
+   "x": "Child Support Court",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CSEC": {
+   "x": "Commission on State Emergency Communications",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CVC": {
+   "x": "Compensation to Victims of Crime",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CYD": {
+   "x": "Community Youth Development",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "DDS": {
+   "x": "Disability Determination Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "DFPS": {
+   "x": "Department of Family and Protective Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "ECI": {
+   "x": "Early Childhood Intervention",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "EDAP": {
+   "x": "Economically Distressed Areas Program",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "EMS": {
+   "x": "emergency medical services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "FSP": {
+   "x": "Foundation School Program",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "GME": {
+   "x": "graduate medical education",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "HHS": {
+   "x": "health and human services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "HIV": {
+   "x": "human immunodeficiency virus",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "HSC": {
+   "x": "Health Science Center",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "HTF": {
+   "x": "housing trust fund",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "IDD": {
+   "x": "intellectual and developmental disability",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "IL": {
+   "x": "Independent Living",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "IR": {
+   "x": "information resources",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "LECOS": {
+   "x": "Law Enforcement and Custodial Officer Supplemental",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "MDL": {
+   "x": "multidistrict litigation",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "MRB": {
+   "x": "Mortgage Revenue Bond",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "PCA": {
+   "x": "permanency care assistance",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "PRA": {
+   "x": "Project Rental Assistance",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "RGV": {
+   "x": "Rio Grande Valley",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "RWAF": {
+   "x": "Rural Water Assistance Fund",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "SORM": {
+   "x": "State Office of Risk Management",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "STD": {
+   "x": "sexually transmitted disease",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TANF": {
+   "x": "Temporary Assistance for Needy Families",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TB": {
+   "x": "tuberculosis",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TCCO": {
+   "x": "Texas Civil Commitment Office",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TEOG": {
+   "x": "Texas Educational Opportunity Grant",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TRS": {
+   "x": "Teacher Retirement System of Texas",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TSTC": {
+   "x": "Texas State Technical College",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "TWC": {
+   "x": "Texas Workforce Commission",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UC": {
+   "x": "unemployment compensation",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UGME": {
+   "x": "undergraduate medical education",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UH": {
+   "x": "University of Houston",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UNT": {
+   "x": "University of North Texas",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UTHSC": {
+   "x": "University of Texas Health Science Center",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UTMB": {
+   "x": "University of Texas Medical Branch",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "VR": {
+   "x": "vocational rehabilitation",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "WIC": {
+   "x": "Special Supplemental Nutrition Program for Women, Infants, and Children",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "WIF": {
+   "x": "Water Infrastructure Fund",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CHIP": {
+   "x": "Children's Health Insurance Program",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "CLASS": {
+   "x": "Community Living Assistance and Support Services",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "UT": {
+   "x": "University of Texas",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "SW": {
+   "x": "Southwestern",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "IT": {
+   "x": "information technology",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text",
+   "fix_case": true
+  },
+  "SHF": {
+   "x": "State Highway Fund",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "TTC": {
+   "x": "Texas Transportation Commission",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "GO": {
+   "x": "General Obligation",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "ERCOT": {
+   "x": "Electric Reliability Council of Texas",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "TxEF": {
+   "x": "Texas Energy Fund",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "PUC": {
+   "x": "Public Utility Commission of Texas",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "HHSC": {
+   "x": "Health and Human Services Commission",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  },
+  "ERS": {
+   "x": "Employees Retirement System",
+   "src": "sizeup",
+   "loc": "Fiscal Size-up acronym list or text"
+  }
+ }
+}

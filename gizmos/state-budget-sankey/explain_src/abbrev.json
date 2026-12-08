@@ -1,0 +1,5 @@
+{
+  "_about": "Abbreviations shared across states. Each term: x = expansion as printed in the source, src = key in sources, loc = where it is spelled out, fix_case = true when a parser's title-casing turns it into a word ('Fsp') and names should get it back in capitals. The expansion must appear in the source's raw text (verify_budgets.py checks this when pipeline/raw/ is present). State-specific terms go in <st>.abbrev.json.",
+  "sources": {},
+  "terms": {}
+}

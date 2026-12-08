@@ -1,0 +1,1216 @@
+{
+ "state": "OH",
+ "document": "Am. Sub. H.B. 96 (136th General Assembly) as enrolled, operating appropriations, Sections 203.10 to 4xx.10",
+ "short_doc": "the HB 96 enrolled Act's printed agency totals",
+ "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/pdf/",
+ "kind": "official_printed",
+ "tol_usd": 2,
+ "basis": {
+  "all": [
+   "chart",
+   "excluded"
+  ],
+  "gf": [
+   "chart",
+   "excluded"
+  ],
+  "fed": [
+   "chart",
+   "excluded"
+  ]
+ },
+ "note": "Each agency's FY 2026 + FY 2027 totals as printed in the enrolled Act. The parser reads LSC's line-item workbook, never the Act. The Governor's line-item vetoes struck provisions and earmark language, not appropriation amounts (LSC Comparison Document as enacted, Index of Vetoed Items), so the enrolled totals are the enacted totals. Excluded lines (fiduciary, internal service, holding accounts, MCD 651655, CSF GO bond-retirement mirrors) are added back per agency.",
+ "rows": [
+  {
+   "printed_name": "ACC ACCOUNTANCY BOARD OF OHIO",
+   "dept_ids": [
+    "oh-acc"
+   ],
+   "locator": "Sec. 203.10, p. 2711, line F TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,619,075; FY 2027 $1,675,531",
+   "values": {
+    "all": 3294606,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ADJ ADJUTANT GENERAL",
+   "dept_ids": [
+    "oh-adj"
+   ],
+   "locator": "Sec. 205.10, p. 2711, line W TOTAL ALL BUDGET FUND GROUPS: FY 2026 $60,690,469; FY 2027 $62,447,887; General Revenue Fund Total $15,495,803 / $16,557,534; Federal Fund Group Total $43,038,318 / $43,723,534",
+   "values": {
+    "all": 123138356,
+    "gf": 32053337,
+    "fed": 86761852
+   }
+  },
+  {
+   "printed_name": "DAS DEPARTMENT OF ADMINISTRATIVE SERVICES",
+   "dept_ids": [
+    "oh-das"
+   ],
+   "locator": "Sec. 207.10, p. 2713, line AT TOTAL ALL BUDGET FUND GROUPS: FY 2026 $935,811,436; FY 2027 $804,346,163; General Revenue Fund Total $108,325,833 / $123,902,404",
+   "values": {
+    "all": 1740157599,
+    "gf": 232228237,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "AGE DEPARTMENT OF AGING",
+   "dept_ids": [
+    "oh-age"
+   ],
+   "locator": "Sec. 209.10, p. 2722, line X TOTAL ALL BUDGET FUND GROUPS: FY 2026 $127,930,872; FY 2027 $131,571,109; General Revenue Fund Total $26,326,887 / $26,090,126; Federal Fund Group Total $84,457,626 / $88,299,625",
+   "values": {
+    "all": 259501981,
+    "gf": 52417013,
+    "fed": 172757251
+   }
+  },
+  {
+   "printed_name": "AGR DEPARTMENT OF AGRICULTURE",
+   "dept_ids": [
+    "oh-agr"
+   ],
+   "locator": "Sec. 211.10, p. 2725, line BJ TOTAL ALL BUDGET FUND GROUPS: FY 2026 $175,003,900; FY 2027 $174,588,700; General Revenue Fund Total $48,231,500 / $48,625,900; Federal Fund Group Total $26,663,000 / $25,246,000",
+   "values": {
+    "all": 349592600,
+    "gf": 96857400,
+    "fed": 51909000
+   }
+  },
+  {
+   "printed_name": "AIR AIR QUALITY DEVELOPMENT AUTHORITY",
+   "dept_ids": [
+    "oh-air"
+   ],
+   "locator": "Sec. 213.10, p. 2729, line G TOTAL ALL BUDGET FUND GROUPS: FY 2026 $3,996,000; FY 2027 $4,773,000",
+   "values": {
+    "all": 8769000,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ARC ARCHITECTS BOARDS",
+   "dept_ids": [
+    "oh-arc"
+   ],
+   "locator": "Sec. 215.10, p. 2730, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $674,000; FY 2027 $690,001",
+   "values": {
+    "all": 1364001,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ART OHIO ARTS COUNCIL",
+   "dept_ids": [
+    "oh-art"
+   ],
+   "locator": "Sec. 217.10, p. 2730, line M TOTAL ALL BUDGET FUND GROUPS: FY 2026 $28,570,595; FY 2027 $28,476,201; General Revenue Fund Total $26,710,595 / $26,781,201; Federal Fund Group Total $1,350,000 / $1,350,000",
+   "values": {
+    "all": 57046796,
+    "gf": 53491796,
+    "fed": 2700000
+   }
+  },
+  {
+   "printed_name": "ATH ATHLETIC COMMISSION",
+   "dept_ids": [
+    "oh-ath"
+   ],
+   "locator": "Sec. 219.10, p. 2731, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $367,022; FY 2027 $371,995",
+   "values": {
+    "all": 739017,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "AGO ATTORNEY GENERAL",
+   "dept_ids": [
+    "oh-ago"
+   ],
+   "locator": "Sec. 221.10, p. 2732, line BH TOTAL ALL BUDGET FUND GROUPS: FY 2026 $475,733,197; FY 2027 $489,382,659; General Revenue Fund Total $177,460,419 / $182,405,663; Federal Fund Group Total $77,780,069 / $78,808,904",
+   "values": {
+    "all": 965115856,
+    "gf": 359866082,
+    "fed": 156588973
+   }
+  },
+  {
+   "printed_name": "AUD AUDITOR OF STATE",
+   "dept_ids": [
+    "oh-aud"
+   ],
+   "locator": "Sec. 223.10, p. 2741, line Q TOTAL ALL BUDGET FUND GROUPS: FY 2026 $125,733,176; FY 2027 $126,245,454; General Revenue Fund Total $50,139,278 / $48,727,204",
+   "values": {
+    "all": 251978630,
+    "gf": 98866482,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "OBM OFFICE OF BUDGET AND MANAGEMENT",
+   "dept_ids": [
+    "oh-obm"
+   ],
+   "locator": "Sec. 229.10, p. 2743, line O TOTAL ALL BUDGET FUND GROUPS: FY 2026 $34,174,976; FY 2027 $33,715,309; General Revenue Fund Total $4,400,000 / $4,842,000",
+   "values": {
+    "all": 67890285,
+    "gf": 9242000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CSR CAPITOL SQUARE REVIEW AND ADVISORY BOARD",
+   "dept_ids": [
+    "oh-csr"
+   ],
+   "locator": "Sec. 231.10, p. 2746, line N TOTAL ALL BUDGET FUND GROUPS: FY 2026 $20,183,357; FY 2027 $12,464,041; General Revenue Fund Total $13,003,530 / $7,212,135",
+   "values": {
+    "all": 32647398,
+    "gf": 20215665,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "SCR STATE BOARD OF CAREER COLLEGES AND SCHOOLS",
+   "dept_ids": [
+    "oh-scr"
+   ],
+   "locator": "Sec. 233.10, p. 2749, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $581,189; FY 2027 $593,979",
+   "values": {
+    "all": 1175168,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CAC CASINO CONTROL COMMISSION",
+   "dept_ids": [
+    "oh-cac"
+   ],
+   "locator": "Sec. 235.10, p. 2749, line G TOTAL ALL BUDGET FUND GROUPS: FY 2026 $21,512,608; FY 2027 $22,549,742",
+   "values": {
+    "all": 44062350,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CDP CHEMICAL DEPENDENCY PROFESSIONALS BOARD",
+   "dept_ids": [
+    "oh-cdp"
+   ],
+   "locator": "Sec. 237.10, p. 2749, line F TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,629,644; FY 2027 $1,517,262",
+   "values": {
+    "all": 3146906,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CHR STATE CHIROPRACTIC BOARD",
+   "dept_ids": [
+    "oh-chr"
+   ],
+   "locator": "Sec. 239.10, p. 2750, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $625,713; FY 2027 $639,017",
+   "values": {
+    "all": 1264730,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CIV OHIO CIVIL RIGHTS COMMISSION",
+   "dept_ids": [
+    "oh-civ"
+   ],
+   "locator": "Sec. 241.10, p. 2750, line K TOTAL ALL BUDGET FUND GROUPS: FY 2026 $11,084,119; FY 2027 $11,444,241; General Revenue Fund Total $7,464,880 / $7,763,235; Federal Fund Group Total $3,614,239 / $3,676,006",
+   "values": {
+    "all": 22528360,
+    "gf": 15228115,
+    "fed": 7290245
+   }
+  },
+  {
+   "printed_name": "COM DEPARTMENT OF COMMERCE",
+   "dept_ids": [
+    "oh-com"
+   ],
+   "locator": "Sec. 243.10, p. 2751, line AO TOTAL ALL BUDGET FUND GROUPS: FY 2026 $335,093,464; FY 2027 $328,859,578; Federal Fund Group Total $2,678,636 / $2,678,636",
+   "values": {
+    "all": 663953042,
+    "gf": 0,
+    "fed": 5357272
+   }
+  },
+  {
+   "printed_name": "OCC OFFICE OF CONSUMERS' COUNSEL",
+   "dept_ids": [
+    "oh-occ"
+   ],
+   "locator": "Sec. 245.10, p. 2758, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $6,720,220; FY 2027 $6,972,030",
+   "values": {
+    "all": 13692250,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CEB CONTROLLING BOARD",
+   "dept_ids": [
+    "oh-ceb"
+   ],
+   "locator": "Sec. 247.10, p. 2759, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $10,000,000; FY 2027 $10,000,000",
+   "values": {
+    "all": 20000000,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "COS COSMETOLOGY AND BARBER BOARD",
+   "dept_ids": [
+    "oh-cos"
+   ],
+   "locator": "Sec. 249.10, p. 2759, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $5,523,412; FY 2027 $5,841,066",
+   "values": {
+    "all": 11364478,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CSW COUNSELOR, SOCIAL WORKER, AND MARRIAGE AND FAMILY THERAPIST",
+   "dept_ids": [
+    "oh-csw"
+   ],
+   "locator": "Sec. 251.10, p. 2760, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,161,054; FY 2027 $2,291,375",
+   "values": {
+    "all": 4452429,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CLA COURT OF CLAIMS",
+   "dept_ids": [
+    "oh-cla"
+   ],
+   "locator": "Sec. 253.10, p. 2760, line J TOTAL ALL BUDGET FUND GROUPS: FY 2026 $5,088,274; FY 2027 $5,320,888; General Revenue Fund Total $4,463,374 / $4,668,266",
+   "values": {
+    "all": 10409162,
+    "gf": 9131640,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DEN STATE DENTAL BOARD",
+   "dept_ids": [
+    "oh-den"
+   ],
+   "locator": "Sec. 255.10, p. 2761, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,281,030; FY 2027 $2,372,258",
+   "values": {
+    "all": 4653288,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "BDP BOARD OF DEPOSIT",
+   "dept_ids": [
+    "oh-bdp"
+   ],
+   "locator": "Sec. 257.10, p. 2761, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,688,400; FY 2027 $1,688,400",
+   "values": {
+    "all": 3376800,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DEV DEPARTMENT OF DEVELOPMENT",
+   "dept_ids": [
+    "oh-dev"
+   ],
+   "locator": "Sec. 259.10, p. 2762, line CS TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,467,452,667; FY 2027 $710,264,244; General Revenue Fund Total $139,189,660 / $143,837,245; Federal Fund Group Total $1,375,101,691 / $216,713,916",
+   "values": {
+    "all": 3177716911,
+    "gf": 283026905,
+    "fed": 1591815607
+   }
+  },
+  {
+   "printed_name": "DDD DEPARTMENT OF DEVELOPMENTAL DISABILITIES",
+   "dept_ids": [
+    "oh-ddd"
+   ],
+   "locator": "Sec. 261.10, p. 2779, line AH TOTAL ALL BUDGET FUND GROUPS: FY 2026 $5,510,584,341; FY 2027 $5,750,142,180; General Revenue Fund Total $1,178,005,217 / $1,188,021,000; Federal Fund Group Total $3,495,974,740 / $3,661,251,154",
+   "values": {
+    "all": 11260726521,
+    "gf": 2366026217,
+    "fed": 7157225894
+   }
+  },
+  {
+   "printed_name": "SBE STATE BOARD OF EDUCATION",
+   "dept_ids": [
+    "oh-sbe"
+   ],
+   "locator": "Sec. 263.10, p. 2785, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $16,365,991; FY 2027 $16,874,872; Federal Fund Group Total $1,355,000 / $1,355,000",
+   "values": {
+    "all": 33240863,
+    "gf": 0,
+    "fed": 2710000
+   }
+  },
+  {
+   "printed_name": "EDU DEPARTMENT OF EDUCATION AND WORKFORCE",
+   "dept_ids": [
+    "oh-edu"
+   ],
+   "locator": "Sec. 265.10, p. 2786, line CB TOTAL ALL BUDGET FUND GROUPS: FY 2026 $14,881,272,733; FY 2027 $15,300,066,884; General Revenue Fund Total $9,971,602,583 / $10,334,860,007; Federal Fund Group Total $2,434,508,250 / $2,528,027,837",
+   "values": {
+    "all": 30181339617,
+    "gf": 20306462590,
+    "fed": 4962536087
+   }
+  },
+  {
+   "printed_name": "ELC OHIO ELECTIONS COMMISSION",
+   "dept_ids": [
+    "oh-elc"
+   ],
+   "locator": "Sec. 267.10, p. 2823, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $440,000; FY 2027 $0; General Revenue Fund Total $214,400 / $0",
+   "values": {
+    "all": 440000,
+    "gf": 214400,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "FUN STATE BOARD OF EMBALMERS AND FUNERAL DIRECTORS",
+   "dept_ids": [
+    "oh-fun"
+   ],
+   "locator": "Sec. 269.10, p. 2823, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,406,000; FY 2027 $1,463,000; General Revenue Fund Total $250,000 / $250,000",
+   "values": {
+    "all": 2869000,
+    "gf": 500000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "PAY EMPLOYEE BENEFITS FUNDS",
+   "dept_ids": [
+    "oh-pay"
+   ],
+   "locator": "Sec. 271.10, p. 2824, line M TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,288,610,951; FY 2027 $2,389,615,657",
+   "values": {
+    "all": 4678226608,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ERB STATE EMPLOYMENT RELATIONS BOARD",
+   "dept_ids": [
+    "oh-erb"
+   ],
+   "locator": "Sec. 273.10, p. 2826, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $4,671,029; FY 2027 $4,793,995; General Revenue Fund Total $4,533,029 / $4,655,023",
+   "values": {
+    "all": 9465024,
+    "gf": 9188052,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ENG STATE BOARD OF ENGINEERS AND SURVEYORS",
+   "dept_ids": [
+    "oh-eng"
+   ],
+   "locator": "Sec. 275.10, p. 2826, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,378,866; FY 2027 $1,465,930",
+   "values": {
+    "all": 2844796,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "EPA ENVIRONMENTAL PROTECTION AGENCY",
+   "dept_ids": [
+    "oh-epa"
+   ],
+   "locator": "Sec. 277.10, p. 2827, line BK TOTAL ALL BUDGET FUND GROUPS: FY 2026 $254,991,706; FY 2027 $259,182,367; General Revenue Fund Total $13,232,534 / $13,265,775; Federal Fund Group Total $51,674,302 / $52,250,985",
+   "values": {
+    "all": 514174073,
+    "gf": 26498309,
+    "fed": 103925287
+   }
+  },
+  {
+   "printed_name": "EBR ENVIRONMENTAL REVIEW APPEALS COMMISSION",
+   "dept_ids": [
+    "oh-ebr"
+   ],
+   "locator": "Sec. 279.10, p. 2831, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $730,000; FY 2027 $765,000; General Revenue Fund Total $730,000 / $765,000",
+   "values": {
+    "all": 1495000,
+    "gf": 1495000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ETC BROADCAST EDUCATIONAL MEDIA COMMISSION",
+   "dept_ids": [
+    "oh-etc"
+   ],
+   "locator": "Sec. 281.10, p. 2831, line P TOTAL ALL BUDGET FUND GROUPS: FY 2026 $10,383,765; FY 2027 $9,728,169; General Revenue Fund Total $10,264,106 / $9,663,969",
+   "values": {
+    "all": 20111934,
+    "gf": 19928075,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "ETH OHIO ETHICS COMMISSION",
+   "dept_ids": [
+    "oh-eth"
+   ],
+   "locator": "Sec. 283.10, p. 2833, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $3,130,525; FY 2027 $3,273,935; General Revenue Fund Total $2,480,744 / $2,603,142",
+   "values": {
+    "all": 6404460,
+    "gf": 5083886,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "EXP OHIO EXPOSITIONS COMMISSION",
+   "dept_ids": [
+    "oh-exp"
+   ],
+   "locator": "Sec. 285.10, p. 2833, line J TOTAL ALL BUDGET FUND GROUPS: FY 2026 $21,030,000; FY 2027 $21,030,000; General Revenue Fund Total $380,000 / $380,000",
+   "values": {
+    "all": 42060000,
+    "gf": 760000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "FCC OHIO FACILITIES CONSTRUCTION COMMISSION",
+   "dept_ids": [
+    "oh-fcc"
+   ],
+   "locator": "Sec. 287.10, p. 2834, line M TOTAL ALL BUDGET FUND GROUPS: FY 2026 $332,840,355; FY 2027 $288,483,822; General Revenue Fund Total $303,250,000 / $278,250,000",
+   "values": {
+    "all": 621324177,
+    "gf": 581500000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "GOV OFFICE OF THE GOVERNOR",
+   "dept_ids": [
+    "oh-gov"
+   ],
+   "locator": "Sec. 289.10, p. 2838, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $4,196,821; FY 2027 $4,315,066; General Revenue Fund Total $3,481,221 / $3,580,624",
+   "values": {
+    "all": 8511887,
+    "gf": 7061845,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DOH DEPARTMENT OF HEALTH",
+   "dept_ids": [
+    "oh-doh"
+   ],
+   "locator": "Sec. 291.10, p. 2839, line BW TOTAL ALL BUDGET FUND GROUPS: FY 2026 $978,611,642; FY 2027 $989,732,031; General Revenue Fund Total $90,643,957 / $90,066,764; Federal Fund Group Total $685,614,077 / $694,453,004",
+   "values": {
+    "all": 1968343673,
+    "gf": 180710721,
+    "fed": 1380067081
+   }
+  },
+  {
+   "printed_name": "HEF HIGHER EDUCATIONAL FACILITY COMMISSION",
+   "dept_ids": [
+    "oh-hef"
+   ],
+   "locator": "Sec. 293.10, p. 2848, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $15,513; FY 2027 $15,513",
+   "values": {
+    "all": 31026,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "SPA COMMISSION ON HISPANIC/LATINO AFFAIRS",
+   "dept_ids": [
+    "oh-spa"
+   ],
+   "locator": "Sec. 295.10, p. 2848, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $516,248; FY 2027 $533,670; General Revenue Fund Total $466,248 / $483,670",
+   "values": {
+    "all": 1049918,
+    "gf": 949918,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "OHS OHIO HISTORY CONNECTION",
+   "dept_ids": [
+    "oh-ohs"
+   ],
+   "locator": "Sec. 297.10, p. 2849, line Q TOTAL ALL BUDGET FUND GROUPS: FY 2026 $30,287,807; FY 2027 $23,895,527; General Revenue Fund Total $30,127,807 / $23,735,527",
+   "values": {
+    "all": 54183334,
+    "gf": 53863334,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "REP OHIO HOUSE OF REPRESENTATIVES",
+   "dept_ids": [
+    "oh-rep"
+   ],
+   "locator": "Sec. 299.10, p. 2850, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $36,583,664; FY 2027 $37,693,664; General Revenue Fund Total $35,100,000 / $36,210,000",
+   "values": {
+    "all": 74277328,
+    "gf": 71310000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "HFA OHIO HOUSING FINANCE AGENCY",
+   "dept_ids": [
+    "oh-hfa"
+   ],
+   "locator": "Sec. 301.10, p. 2852, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $19,760,000; FY 2027 $20,485,000",
+   "values": {
+    "all": 40245000,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "IGO OFFICE OF THE INSPECTOR GENERAL",
+   "dept_ids": [
+    "oh-igo"
+   ],
+   "locator": "Sec. 303.10, p. 2852, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,904,000; FY 2027 $2,983,000; General Revenue Fund Total $2,079,000 / $2,158,000",
+   "values": {
+    "all": 5887000,
+    "gf": 4237000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "INS DEPARTMENT OF INSURANCE",
+   "dept_ids": [
+    "oh-ins"
+   ],
+   "locator": "Sec. 305.10, p. 2853, line J TOTAL ALL BUDGET FUND GROUPS: FY 2026 $51,172,453; FY 2027 $52,750,313; Federal Fund Group Total $3,050,000 / $3,050,000",
+   "values": {
+    "all": 103922766,
+    "gf": 0,
+    "fed": 6100000
+   }
+  },
+  {
+   "printed_name": "JFS DEPARTMENT OF JOB AND FAMILY SERVICES",
+   "dept_ids": [
+    "oh-jfs"
+   ],
+   "locator": "Sec. 307.10, p. 2853, line BB TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,480,990,756; FY 2027 $3,138,395,044; General Revenue Fund Total $505,424,268 / $507,368,199; Federal Fund Group Total $1,773,986,488 / $2,092,041,882",
+   "values": {
+    "all": 5619385800,
+    "gf": 1012792467,
+    "fed": 3866028370
+   }
+  },
+  {
+   "printed_name": "JCR JOINT COMMITTEE ON AGENCY RULE REVIEW",
+   "dept_ids": [
+    "oh-jcr"
+   ],
+   "locator": "Sec. 309.10, p. 2863, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $570,000; FY 2027 $570,000; General Revenue Fund Total $570,000 / $570,000",
+   "values": {
+    "all": 1140000,
+    "gf": 1140000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "JMO JOINT MEDICAID OVERSIGHT COMMITTEE",
+   "dept_ids": [
+    "oh-jmo"
+   ],
+   "locator": "Sec. 313.10, p. 2864, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $133,000; FY 2027 $0; General Revenue Fund Total $133,000 / $0",
+   "values": {
+    "all": 133000,
+    "gf": 133000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "JCO JUDICIAL CONFERENCE OF OHIO",
+   "dept_ids": [
+    "oh-jco"
+   ],
+   "locator": "Sec. 315.10, p. 2865, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,144,265; FY 2027 $2,290,030; General Revenue Fund Total $1,398,265 / $1,475,131",
+   "values": {
+    "all": 4434295,
+    "gf": 2873396,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "JSC THE JUDICIARY/SUPREME COURT",
+   "dept_ids": [
+    "oh-jsc"
+   ],
+   "locator": "Sec. 317.10, p. 2866, line T TOTAL ALL BUDGET FUND GROUPS: FY 2026 $233,982,455; FY 2027 $245,279,088; General Revenue Fund Total $220,667,165 / $232,609,466; Federal Fund Group Total $1,810,907 / $1,157,600",
+   "values": {
+    "all": 479261543,
+    "gf": 453276631,
+    "fed": 2968507
+   }
+  },
+  {
+   "printed_name": "LEC LAKE ERIE COMMISSION",
+   "dept_ids": [
+    "oh-lec"
+   ],
+   "locator": "Sec. 319.10, p. 2869, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,172,000; FY 2027 $2,212,000; Federal Fund Group Total $1,140,000 / $1,140,000",
+   "values": {
+    "all": 4384000,
+    "gf": 0,
+    "fed": 2280000
+   }
+  },
+  {
+   "printed_name": "JLE JOINT LEGISLATIVE ETHICS COMMITTEE",
+   "dept_ids": [
+    "oh-jle"
+   ],
+   "locator": "Sec. 321.10, p. 2870, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $873,000; FY 2027 $873,000; General Revenue Fund Total $713,000 / $713,000",
+   "values": {
+    "all": 1746000,
+    "gf": 1426000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "LSC LEGISLATIVE SERVICE COMMISSION",
+   "dept_ids": [
+    "oh-lsc"
+   ],
+   "locator": "Sec. 323.10, p. 2871, line K TOTAL ALL BUDGET FUND GROUPS: FY 2026 $42,937,000; FY 2027 $42,712,000; General Revenue Fund Total $42,937,000 / $42,712,000",
+   "values": {
+    "all": 85649000,
+    "gf": 85649000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "LIB STATE LIBRARY BOARD",
+   "dept_ids": [
+    "oh-lib"
+   ],
+   "locator": "Sec. 325.10, p. 2873, line P TOTAL ALL BUDGET FUND GROUPS: FY 2026 $24,484,683; FY 2027 $24,593,875; Federal Fund Group Total $5,554,767 / $5,609,015",
+   "values": {
+    "all": 49078558,
+    "gf": 0,
+    "fed": 11163782
+   }
+  },
+  {
+   "printed_name": "LCO LIQUOR CONTROL COMMISSION",
+   "dept_ids": [
+    "oh-lco"
+   ],
+   "locator": "Sec. 327.10, p. 2876, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,177,114; FY 2027 $1,241,735",
+   "values": {
+    "all": 2418849,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "LOT STATE LOTTERY COMMISSION",
+   "dept_ids": [
+    "oh-lot"
+   ],
+   "locator": "Sec. 329.10, p. 2876, line J TOTAL ALL BUDGET FUND GROUPS: FY 2026 $447,833,702; FY 2027 $453,469,441",
+   "values": {
+    "all": 901303143,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "MCD DEPARTMENT OF MEDICAID",
+   "dept_ids": [
+    "oh-mcd"
+   ],
+   "locator": "Sec. 333.10, p. 2878, line AD TOTAL ALL BUDGET FUND GROUPS: FY 2026 $39,812,972,368; FY 2027 $41,890,552,013; General Revenue Fund Total $21,053,495,090 / $22,119,628,644; Federal Fund Group Total $13,344,375,652 / $14,161,485,838",
+   "values": {
+    "all": 81703524381,
+    "gf": 13232216162,
+    "fed": 57446769062
+   },
+   "kind": "derived_from_official",
+   "note": "gf and fed move the federal part of GRF ALI 651525 out of GRF and into Federal, as the chart does, using the Act's own printed rows 'Medicaid Health Care Services - Federal' (FY 2026 $14,579,248,389; FY 2027 $15,361,659,183; State $5,613,156,377 / $5,839,046,648; Total $20,192,404,766 / $21,200,705,831). gf = General Revenue Fund Total - 651525 Federal; fed = Federal Fund Group Total + 651525 Federal. all is printed as is."
+  },
+  {
+   "printed_name": "MED STATE MEDICAL BOARD",
+   "dept_ids": [
+    "oh-med"
+   ],
+   "locator": "Sec. 335.10, p. 2891, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $14,315,005; FY 2027 $14,891,225",
+   "values": {
+    "all": 29206230,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "MHA DEPARTMENT OF BEHAVIORAL HEALTH",
+   "dept_ids": [
+    "oh-mha"
+   ],
+   "locator": "Sec. 337.10, p. 2892, line AT TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,226,503,674; FY 2027 $1,251,939,132; General Revenue Fund Total $643,516,524 / $650,435,424; Federal Fund Group Total $362,700,000 / $355,700,000",
+   "values": {
+    "all": 2478442806,
+    "gf": 1293951948,
+    "fed": 718400000
+   }
+  },
+  {
+   "printed_name": "MIH COMMISSION ON MINORITY HEALTH",
+   "dept_ids": [
+    "oh-mih"
+   ],
+   "locator": "Sec. 339.10, p. 2905, line N TOTAL ALL BUDGET FUND GROUPS: FY 2026 $8,319,577; FY 2027 $8,334,944; General Revenue Fund Total $7,284,577 / $7,299,944; Federal Fund Group Total $1,000,000 / $1,000,000",
+   "values": {
+    "all": 16654521,
+    "gf": 14584521,
+    "fed": 2000000
+   }
+  },
+  {
+   "printed_name": "CRB MOTOR VEHICLE REPAIR BOARD",
+   "dept_ids": [
+    "oh-crb"
+   ],
+   "locator": "Sec. 341.10, p. 2905, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $781,067; FY 2027 $821,804",
+   "values": {
+    "all": 1602871,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DNR DEPARTMENT OF NATURAL RESOURCES",
+   "dept_ids": [
+    "oh-dnr"
+   ],
+   "locator": "Sec. 343.10, p. 2906, line CI TOTAL ALL BUDGET FUND GROUPS: FY 2026 $650,201,181; FY 2027 $686,765,966; General Revenue Fund Total $128,190,238 / $166,988,727; Federal Fund Group Total $131,790,446 / $147,040,531",
+   "values": {
+    "all": 1336967147,
+    "gf": 295178965,
+    "fed": 278830977
+   }
+  },
+  {
+   "printed_name": "NUR STATE BOARD OF NURSING",
+   "dept_ids": [
+    "oh-nur"
+   ],
+   "locator": "Sec. 345.10, p. 2913, line F TOTAL ALL BUDGET FUND GROUPS: FY 2026 $14,383,034; FY 2027 $14,841,425",
+   "values": {
+    "all": 29224459,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "PYT OCCUPATIONAL THERAPY, PHYSICAL THERAPY, AND ATHLETIC TRAINERS",
+   "dept_ids": [
+    "oh-pyt"
+   ],
+   "locator": "Sec. 347.10, p. 2914, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,352,852; FY 2027 $1,434,859",
+   "values": {
+    "all": 2787711,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "OOD OPPORTUNITIES FOR OHIOANS WITH DISABILITIES AGENCY",
+   "dept_ids": [
+    "oh-ood"
+   ],
+   "locator": "Sec. 353.10, p. 2914, line AF TOTAL ALL BUDGET FUND GROUPS: FY 2026 $339,746,705; FY 2027 $347,422,372; General Revenue Fund Total $43,370,000 / $43,370,000; Federal Fund Group Total $272,654,883 / $279,868,994",
+   "values": {
+    "all": 687169077,
+    "gf": 86740000,
+    "fed": 552523877
+   }
+  },
+  {
+   "printed_name": "PEN PENSION SUBSIDIES",
+   "dept_ids": [
+    "oh-pen"
+   ],
+   "locator": "Sec. 361.10, p. 2917, line H TOTAL ALL BUDGET FUND GROUPS: FY 2026 $40,152,300; FY 2027 $40,152,300; General Revenue Fund Total $40,152,300 / $40,152,300",
+   "values": {
+    "all": 80304600,
+    "gf": 80304600,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "UST PETROLEUM UNDERGROUND STORAGE TANK RELEASE COMPENSATION",
+   "dept_ids": [
+    "oh-ust"
+   ],
+   "locator": "Sec. 363.10, p. 2919, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,778,594; FY 2027 $1,910,092",
+   "values": {
+    "all": 3688686,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "PRX STATE BOARD OF PHARMACY",
+   "dept_ids": [
+    "oh-prx"
+   ],
+   "locator": "Sec. 367.10, p. 2919, line L TOTAL ALL BUDGET FUND GROUPS: FY 2026 $19,594,201; FY 2027 $20,372,670; Federal Fund Group Total $2,736,760 / $2,757,351",
+   "values": {
+    "all": 39966871,
+    "gf": 0,
+    "fed": 5494111
+   }
+  },
+  {
+   "printed_name": "PSY STATE BOARD OF PSYCHOLOGY",
+   "dept_ids": [
+    "oh-psy"
+   ],
+   "locator": "Sec. 369.10, p. 2920, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $975,010; FY 2027 $1,011,722",
+   "values": {
+    "all": 1986732,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "PUB OHIO PUBLIC DEFENDER COMMISSION",
+   "dept_ids": [
+    "oh-pub"
+   ],
+   "locator": "Sec. 371.10, p. 2920, line W TOTAL ALL BUDGET FUND GROUPS: FY 2026 $257,980,516; FY 2027 $259,203,241; General Revenue Fund Total $190,296,460 / $195,747,940; Federal Fund Group Total $388,300 / $123,621",
+   "values": {
+    "all": 517183757,
+    "gf": 386044400,
+    "fed": 511921
+   }
+  },
+  {
+   "printed_name": "DPS DEPARTMENT OF PUBLIC SAFETY",
+   "dept_ids": [
+    "oh-dps"
+   ],
+   "locator": "Sec. 373.10, p. 2924, line CC TOTAL ALL BUDGET FUND GROUPS: FY 2026 $1,080,883,634; FY 2027 $1,098,962,163; General Revenue Fund Total $82,033,983 / $91,819,862; Federal Fund Group Total $310,120,000 / $310,627,000",
+   "values": {
+    "all": 2179845797,
+    "gf": 173853845,
+    "fed": 620747000
+   }
+  },
+  {
+   "printed_name": "PUC PUBLIC UTILITIES COMMISSION OF OHIO",
+   "dept_ids": [
+    "oh-puc"
+   ],
+   "locator": "Sec. 375.10, p. 2937, line X TOTAL ALL BUDGET FUND GROUPS: FY 2026 $83,594,508; FY 2027 $85,898,671; Federal Fund Group Total $25,959,479 / $26,194,844",
+   "values": {
+    "all": 169493179,
+    "gf": 0,
+    "fed": 52154323
+   }
+  },
+  {
+   "printed_name": "PWC PUBLIC WORKS COMMISSION",
+   "dept_ids": [
+    "oh-pwc"
+   ],
+   "locator": "Sec. 377.10, p. 2938, line J TOTAL ALL BUDGET FUND GROUPS: FY 2026 $272,799,072; FY 2027 $280,321,500; General Revenue Fund Total $271,500,000 / $279,000,000",
+   "values": {
+    "all": 553120572,
+    "gf": 550500000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "RAC STATE RACING COMMISSION",
+   "dept_ids": [
+    "oh-rac"
+   ],
+   "locator": "Sec. 379.10, p. 2940, line O TOTAL ALL BUDGET FUND GROUPS: FY 2026 $32,920,561; FY 2027 $32,953,499",
+   "values": {
+    "all": 65874060,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "BOR DEPARTMENT OF HIGHER EDUCATION",
+   "dept_ids": [
+    "oh-bor"
+   ],
+   "locator": "Sec. 381.10, p. 2941, line CG TOTAL ALL BUDGET FUND GROUPS: FY 2026 $3,163,026,458; FY 2027 $3,029,719,909; General Revenue Fund Total $3,016,188,191 / $2,994,470,701; Federal Fund Group Total $26,852,738 / $7,872,525",
+   "values": {
+    "all": 6192746367,
+    "gf": 6010658892,
+    "fed": 34725263
+   }
+  },
+  {
+   "printed_name": "DRC DEPARTMENT OF REHABILITATION AND CORRECTION",
+   "dept_ids": [
+    "oh-drc"
+   ],
+   "locator": "Sec. 383.10, p. 2987, line AI TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,545,285,316; FY 2027 $2,595,554,169; General Revenue Fund Total $2,395,260,316 / $2,520,529,169; Federal Fund Group Total $4,800,000 / $4,800,000",
+   "values": {
+    "all": 5140839485,
+    "gf": 4915789485,
+    "fed": 9600000
+   }
+  },
+  {
+   "printed_name": "RDF STATE REVENUE DISTRIBUTIONS",
+   "dept_ids": [
+    "oh-rdf"
+   ],
+   "locator": "Sec. 387.10, p. 2991, line AK TOTAL ALL BUDGET FUND GROUPS: FY 2026 $9,927,791,721; FY 2027 $10,043,156,108; General Revenue Fund Total $2,029,929,521 / $2,057,283,908",
+   "values": {
+    "all": 19970947829,
+    "gf": 4087213429,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "OSB DEAF AND BLIND EDUCATION SERVICES",
+   "dept_ids": [
+    "oh-osb"
+   ],
+   "locator": "Sec. 391.10, p. 2996, line S TOTAL ALL BUDGET FUND GROUPS: FY 2026 $36,105,225; FY 2027 $36,870,309; General Revenue Fund Total $32,700,258 / $33,454,668; Federal Fund Group Total $2,362,500 / $2,362,500",
+   "values": {
+    "all": 72975534,
+    "gf": 66154926,
+    "fed": 4725000
+   }
+  },
+  {
+   "printed_name": "SOS SECRETARY OF STATE",
+   "dept_ids": [
+    "oh-sos"
+   ],
+   "locator": "Sec. 395.10, p. 2997, line X TOTAL ALL BUDGET FUND GROUPS: FY 2026 $51,161,357; FY 2027 $52,661,471; General Revenue Fund Total $15,705,147 / $16,210,274; Federal Fund Group Total $100,000 / $100,000",
+   "values": {
+    "all": 103822828,
+    "gf": 31915421,
+    "fed": 200000
+   }
+  },
+  {
+   "printed_name": "SEN THE OHIO SENATE",
+   "dept_ids": [
+    "oh-sen"
+   ],
+   "locator": "Sec. 397.10, p. 3000, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $23,460,297; FY 2027 $23,460,297; General Revenue Fund Total $23,000,000 / $23,000,000",
+   "values": {
+    "all": 46920594,
+    "gf": 46000000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "CSV COMMISSION ON SERVICE AND VOLUNTEERISM",
+   "dept_ids": [
+    "oh-csv"
+   ],
+   "locator": "Sec. 399.10, p. 3001, line K TOTAL ALL BUDGET FUND GROUPS: FY 2026 $14,627,794; FY 2027 $14,652,606; General Revenue Fund Total $694,000 / $694,000; Federal Fund Group Total $13,923,794 / $13,956,503",
+   "values": {
+    "all": 29280400,
+    "gf": 1388000,
+    "fed": 27880297
+   }
+  },
+  {
+   "printed_name": "CSF COMMISSIONERS OF THE SINKING FUND",
+   "dept_ids": [
+    "oh-csf"
+   ],
+   "locator": "Sec. 401.10, p. 3002, line M TOTAL ALL BUDGET FUND GROUPS: FY 2026 $959,325,000; FY 2027 $912,325,000",
+   "values": {
+    "all": 1871650000,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "SHP STATE SPEECH AND HEARING PROFESSIONALS BOARD",
+   "dept_ids": [
+    "oh-shp"
+   ],
+   "locator": "Sec. 404.10, p. 3003, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $649,200; FY 2027 $665,400",
+   "values": {
+    "all": 1314600,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "BTA BOARD OF TAX APPEALS",
+   "dept_ids": [
+    "oh-bta"
+   ],
+   "locator": "Sec. 407.10, p. 3004, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,110,000; FY 2027 $2,160,000; General Revenue Fund Total $2,110,000 / $2,160,000",
+   "values": {
+    "all": 4270000,
+    "gf": 4270000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "TAX DEPARTMENT OF TAXATION",
+   "dept_ids": [
+    "oh-tax"
+   ],
+   "locator": "Sec. 409.10, p. 3004, line AG TOTAL ALL BUDGET FUND GROUPS: FY 2026 $3,231,898,106; FY 2027 $3,237,289,645; General Revenue Fund Total $63,163,000 / $67,166,271",
+   "values": {
+    "all": 6469187751,
+    "gf": 130329271,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DOT DEPARTMENT OF TRANSPORTATION",
+   "dept_ids": [
+    "oh-dot"
+   ],
+   "locator": "Sec. 411.10, p. 3007, line L TOTAL ALL BUDGET FUND GROUPS: FY 2026 $75,664,636; FY 2027 $65,164,636; General Revenue Fund Total $64,664,636 / $60,164,636",
+   "values": {
+    "all": 140829272,
+    "gf": 124829272,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "TOS TREASURER OF STATE",
+   "dept_ids": [
+    "oh-tos"
+   ],
+   "locator": "Sec. 413.10, p. 3009, line R TOTAL ALL BUDGET FUND GROUPS: FY 2026 $38,460,428; FY 2027 $37,201,026; General Revenue Fund Total $5,432,000 / $5,432,000",
+   "values": {
+    "all": 75661454,
+    "gf": 10864000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "VTO VETERANS' ORGANIZATIONS",
+   "dept_ids": [
+    "oh-vto"
+   ],
+   "locator": "Sec. 414.10, p. 3011, line Q TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,788,000; FY 2027 $2,788,000; General Revenue Fund Total $2,788,000 / $2,788,000",
+   "values": {
+    "all": 5576000,
+    "gf": 5576000,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DVS DEPARTMENT OF VETERANS SERVICES",
+   "dept_ids": [
+    "oh-dvs"
+   ],
+   "locator": "Sec. 415.10, p. 3012, line T TOTAL ALL BUDGET FUND GROUPS: FY 2026 $108,226,397; FY 2027 $109,517,275; General Revenue Fund Total $59,893,989 / $60,064,297; Federal Fund Group Total $33,480,404 / $34,580,978",
+   "values": {
+    "all": 217743672,
+    "gf": 119958286,
+    "fed": 68061382
+   }
+  },
+  {
+   "printed_name": "DVM STATE VETERINARY MEDICAL LICENSING BOARD",
+   "dept_ids": [
+    "oh-dvm"
+   ],
+   "locator": "Sec. 417.10, p. 3014, line I TOTAL ALL BUDGET FUND GROUPS: FY 2026 $652,551; FY 2027 $674,811",
+   "values": {
+    "all": 1327362,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "VPB STATE VISION PROFESSIONALS BOARD",
+   "dept_ids": [
+    "oh-vpb"
+   ],
+   "locator": "Sec. 419.10, p. 3014, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $609,659; FY 2027 $668,146",
+   "values": {
+    "all": 1277805,
+    "gf": 0,
+    "fed": 0
+   }
+  },
+  {
+   "printed_name": "DYS DEPARTMENT OF YOUTH SERVICES",
+   "dept_ids": [
+    "oh-dys"
+   ],
+   "locator": "Sec. 421.10, p. 3015, line X TOTAL ALL BUDGET FUND GROUPS: FY 2026 $284,918,564; FY 2027 $297,519,965; General Revenue Fund Total $269,926,593 / $282,146,118; Federal Fund Group Total $9,103,662 / $9,250,163",
+   "values": {
+    "all": 582438529,
+    "gf": 552072711,
+    "fed": 18353825
+   }
+  },
+  {
+   "printed_name": "KID DEPARTMENT OF CHILDREN AND YOUTH",
+   "dept_ids": [
+    "oh-kid"
+   ],
+   "locator": "Sec. 423.10, p. 3017, line BB TOTAL ALL BUDGET FUND GROUPS: FY 2026 $2,651,027,401; FY 2027 $2,592,311,828; General Revenue Fund Total $940,943,531 / $946,543,566; Federal Fund Group Total $1,663,655,784 / $1,609,281,500",
+   "values": {
+    "all": 5243339229,
+    "gf": 1887487097,
+    "fed": 3272937284
+   }
+  },
+  {
+   "printed_name": "NAI NEW AFRICAN IMMIGRANTS COMMISSION",
+   "dept_ids": [
+    "oh-nai"
+   ],
+   "locator": "Sec. 425.10, p. 3030, line E TOTAL ALL BUDGET FUND GROUPS: FY 2026 $250,000; FY 2027 $250,000; General Revenue Fund Total $250,000 / $250,000",
+   "values": {
+    "all": 500000,
+    "gf": 500000,
+    "fed": 0
+   }
+  }
+ ],
+ "exempt": []
+}

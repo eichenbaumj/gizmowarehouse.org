@@ -34,6 +34,11 @@
       "excluded_passthroughs": 28342035112.0,
       "gross_bill_total": 200692832360.0,
       "offsets_total": 0.0,
+      "adj_totals": {
+        "excluded": 28342035112.0,
+        "vetoed": 0.0,
+        "offsets": 0.0
+      },
       "dept_count": 97,
       "program_count": 189,
       "line_item_count": 1142
@@ -70,6 +75,11 @@
       "excluded_passthroughs": 3002917970.0,
       "gross_bill_total": 341171353364.94,
       "offsets_total": 0.0,
+      "adj_totals": {
+        "excluded": 3002917970.0,
+        "vetoed": 0.0,
+        "offsets": 0.0
+      },
       "dept_count": 223,
       "program_count": 416,
       "line_item_count": 1152
@@ -88,22 +98,27 @@
       "enacted_date": "2025-07-03",
       "population": 5960975,
       "note_figures": {
-        "lfb_table1_gap": 7915900.0
+        "lfb_table1_gap": 2600000.0
       },
       "gf_definition": "General Purpose Revenue (GPR) per 2025 Wisconsin Act 15 (\u00a7 20.005(3)).",
-      "scope_note": "Post-veto Chapter 20 appropriations schedule ($108.16B net of $2.40B internal service PR-S/SEG-S; $110.56B gross; excludes separate compensation reserves).",
+      "scope_note": "Post-veto Chapter 20 appropriations schedule ($108.16B net of $2.41B internal service PR-S/SEG-S; $110.57B gross; excludes separate compensation reserves).",
       "source_name": "Wisconsin Legislature (2025 Act 15, \u00a7 20.005(3))",
       "source_url": "https://docs.legis.wisconsin.gov/2025/related/acts/15",
-      "total_all_funds": 108160020700.0,
+      "total_all_funds": 108160060700.0,
       "total_general_fund": 45688820300.0,
       "total_federal_funds": 33654312300.0,
-      "total_other_funds": 28816888100.0,
-      "excluded_passthroughs": 2403554900.0,
-      "gross_bill_total": 110563575600.0,
+      "total_other_funds": 28816928100.0,
+      "excluded_passthroughs": 2408830800.0,
+      "gross_bill_total": 110568891500.0,
       "offsets_total": 0.0,
+      "adj_totals": {
+        "excluded": 2408830800.0,
+        "vetoed": 0.0,
+        "offsets": 0.0
+      },
       "dept_count": 55,
       "program_count": 129,
-      "line_item_count": 1355
+      "line_item_count": 1356
     },
     {
       "abbr": "GA",
@@ -131,6 +146,11 @@
       "excluded_passthroughs": 5794163087.0,
       "gross_bill_total": 76560588996.0,
       "offsets_total": 0.0,
+      "adj_totals": {
+        "excluded": 5794163087.0,
+        "vetoed": 14812054.0,
+        "offsets": 0.0
+      },
       "dept_count": 51,
       "program_count": 367,
       "line_item_count": 765
@@ -170,8 +190,13 @@
       "excluded_passthroughs": 0.0,
       "gross_bill_total": 113801517909.0,
       "offsets_total": 0.0,
+      "adj_totals": {
+        "excluded": 0.0,
+        "vetoed": 659997501.0,
+        "offsets": 0.0
+      },
       "dept_count": 34,
-      "program_count": 189,
+      "program_count": 191,
       "line_item_count": 3486
     },
     {
@@ -204,6 +229,11 @@
       "excluded_passthroughs": 5410584732.0,
       "gross_bill_total": 203531715585.0,
       "offsets_total": -24409004.0,
+      "adj_totals": {
+        "excluded": 5410584732.0,
+        "vetoed": 0.0,
+        "offsets": -24409004.0
+      },
       "dept_count": 181,
       "program_count": 460,
       "line_item_count": 1235

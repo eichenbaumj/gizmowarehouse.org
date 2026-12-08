@@ -1,14 +1,17 @@
-import { useEffect, useMemo, useState } from "react";
-import { ArrowDown, ArrowUp, Download, Search, X } from "lucide-react";
+import { Fragment, useEffect, useMemo, useState } from "react";
+import { ArrowDown, ArrowUp, ChevronDown, Download, Info, Search, X } from "lucide-react";
 import {
   type DisplayBasis,
   POLICY_AREAS,
   type PolicyAreaId,
   type StateBudgetDetail,
   fmtDollars,
+  resolveExplain,
   scaleBasis,
 } from "@/config/stateBudgetSankey";
 import type { ZoomState } from "@/components/sbs/SankeyCanvas";
+import ExplainBlock from "@/components/sbs/ExplainBlock";
+import { loadExplain } from "@/components/sbs/useExplain";
 
 interface FlatRow {
   deptId: string;
@@ -47,6 +50,9 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
   const [sortKey, setSortKey] = useState<SortKey>("all_funds");
   const [sortAsc, setSortAsc] = useState(false);
   const [pageSize, setPageSize] = useState(40);
+  const [openRow, setOpenRow] = useState<string | null>(null);
+  // Collapsed by default (Joe, 2026-12-08): the Sankey is the main event; the ledger is a click away.
+  const [ledgerOpen, setLedgerOpen] = useState(false);
 
   useEffect(() => {
     setPageSize(40);
@@ -70,6 +76,8 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
       setProgramFilter(zoom.programId);
     }
   }, [zoom, stateData.departments, stateData.meta.abbr]);
+
+  useEffect(() => setOpenRow(null), [stateData.meta.abbr]);
 
   const meta = stateData.meta;
   const fmt = (raw: number) => fmtDollars(scaleBasis(raw, meta, basis), basis);
@@ -152,7 +160,9 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
     }
   };
 
-  const handleDownloadCsv = () => {
+  const handleDownloadCsv = async () => {
+    // Descriptions ride along when they load; the CSV still downloads if they don't.
+    const explain = await loadExplain(meta.abbr).catch(() => null);
     const esc = (v: string | number) => {
       const s = String(v);
       return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
@@ -172,13 +182,20 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
       "FundSplitBasis",
       "BillAmountUSD",
       "AmountBasis",
+      "Description",
+      "DescribedLevel",
+      "DescriptionSource",
     ].join(",");
     const splitBasisLabel = meta.line_fund_splits_estimated
       ? "Agency-ratio estimate (SB 1 MOF)"
       : "Enacted line fund";
     const body = filtered
-      .map((r) =>
-        [
+      .map((r) => {
+        const ex = explain
+          ? resolveExplain(explain, { kind: "line", id: r.lineId, deptId: r.deptId, programId: r.programId }, stateData, r.lineName)
+          : null;
+        const exSrc = ex?.entry ? `${ex.source?.doc ?? ex.entry.src}${ex.entry.loc ? `, ${ex.entry.loc}` : ""}` : "";
+        return [
           meta.abbr,
           meta.fiscal_period,
           POLICY_AREAS[r.policyArea].label,
@@ -193,10 +210,13 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
           splitBasisLabel,
           Math.round(r.billTotal ?? r.all_funds),
           r.billTotal !== undefined ? (meta.bill_amount_basis ?? "Adjusted; BillAmountUSD is the bill amount") : "As enacted",
+          ex?.entry?.plain ?? "",
+          ex?.level === "own" ? "Line item" : ex?.level === "program" ? "Program" : ex?.level === "department" ? "Agency" : "",
+          exSrc,
         ]
           .map(esc)
-          .join(","),
-      )
+          .join(",");
+      })
       .join("\n");
     const blob = new Blob(["\uFEFF" + header + "\n" + body], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
@@ -222,8 +242,19 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
         <div>
           <div className="flex flex-wrap items-center gap-2">
             <h3 className="font-serif text-base font-semibold text-charcoal">
-              Enacted Line-Item Ledger ({filtered.length.toLocaleString()} of{" "}
-              {allRows.length.toLocaleString()} items)
+              <button
+                type="button"
+                aria-expanded={ledgerOpen}
+                aria-controls="sbs-ledger-body"
+                onClick={() => setLedgerOpen((v) => !v)}
+                className="inline-flex items-center gap-1.5 text-left hover:text-cobalt"
+              >
+                <ChevronDown
+                  className={`h-4 w-4 shrink-0 transition-transform ${ledgerOpen ? "" : "-rotate-90"}`}
+                />
+                Enacted Line-Item Ledger ({filtered.length.toLocaleString()} of{" "}
+                {allRows.length.toLocaleString()} items)
+              </button>
             </h3>
             {(policyFilter !== "all" || deptFilter !== "all" || programFilter !== "all") && (
               <button
@@ -247,7 +278,14 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
             )}
           </div>
           <p className="text-xs text-slate-500">
-            Click any row to zoom the Sankey into that program and highlight the line.
+            {ledgerOpen ? (
+              <>
+            Click any row to zoom the Sankey into that program and highlight the line. Click the{" "}
+            <Info className="inline h-3 w-3 align-[-2px]" /> to see what a line pays for.
+              </>
+            ) : (
+              "Every line in the bill, searchable and sortable, with what each one pays for. Click to open."
+            )}
           </p>
         </div>
         <button
@@ -260,6 +298,8 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
         </button>
       </div>
 
+      {ledgerOpen && (
+      <div id="sbs-ledger-body">
       {/* Filters */}
       {meta.line_fund_splits_estimated && (
         <div className="mt-3 rounded-md border border-amber-200 bg-amber-50/70 px-3 py-1.5 text-[11px] text-amber-900">
@@ -367,13 +407,31 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 bg-white">
-            {visible.map((r) => (
+            {visible.map((r) => {
+              const rowKey = `${r.programId}-${r.lineId}`;
+              const isOpen = openRow === rowKey;
+              return (
+              <Fragment key={rowKey}>
               <tr
-                key={`${r.programId}-${r.lineId}`}
                 onClick={() => onJumpToLine(r.deptId, r.programId, r.lineId)}
-                className="cursor-pointer transition-colors hover:bg-cobalt/[0.04]"
+                className={`cursor-pointer transition-colors hover:bg-cobalt/[0.04] ${isOpen ? "bg-cobalt/[0.03]" : ""}`}
               >
                 <td className="px-3 py-2">
+                  <div className="flex items-start gap-1.5">
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      aria-label={`${isOpen ? "Hide" : "Show"} what ${r.lineName} pays for`}
+                      title="What is this?"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setOpenRow(isOpen ? null : rowKey);
+                      }}
+                      className={`mt-px shrink-0 rounded-full p-0.5 transition-colors ${isOpen ? "text-cobalt" : "text-slate-400 hover:text-cobalt"}`}
+                    >
+                      <Info className="h-3.5 w-3.5" />
+                    </button>
+                    <div className="min-w-0">
                   <div className="font-medium text-charcoal">{r.lineName}</div>
                   <div className="text-[11px] text-slate-500">
                     {r.programName}
@@ -381,6 +439,8 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
                     {r.billTotal !== undefined &&
                       fmt(r.billTotal) !== fmt(r.all_funds) &&
                       ` (${meta.bill_amount_label ?? "bill"}: ${fmt(r.billTotal)})`}
+                  </div>
+                    </div>
                   </div>
                 </td>
                 <td className="px-3 py-2">
@@ -403,7 +463,21 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
                   {r.other_funds > 0 ? fmt(r.other_funds) : "0"}
                 </td>
               </tr>
-            ))}
+              {isOpen && (
+                <tr className="bg-cobalt/[0.03]">
+                  <td colSpan={6} className="px-3 pb-3 pt-0 sm:pl-9">
+                    <ExplainBlock
+                      compact
+                      stateData={stateData}
+                      explainRef={{ kind: "line", id: r.lineId, deptId: r.deptId, programId: r.programId }}
+                      name={r.lineName}
+                    />
+                  </td>
+                </tr>
+              )}
+              </Fragment>
+              );
+            })}
           </tbody>
         </table>
       </div>
@@ -418,6 +492,8 @@ export default function LineItemLedger({ stateData, basis, zoom, onResetZoom, on
             Show 60 more ({filtered.length - visible.length} remaining)
           </button>
         </div>
+      )}
+      </div>
       )}
     </div>
   );

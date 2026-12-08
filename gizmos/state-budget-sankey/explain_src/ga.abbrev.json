@@ -1,0 +1,287 @@
+{
+ "_about": "Georgia abbreviations in agency, program and line names (HB 974). Expansions are copied from the named source's text; loc says where it is spelled out. HERO and REACH (Georgia Student Finance Commission scholarship names) are left out: no official text found that spells them out. Title IV-E is left out: the names already say 'Title IV-E', and it is a Social Security Act title, not an abbreviation. USDA, DUI, HB and SB do not occur in names (so they do not ship); they are listed because plain sentences spell them out.",
+ "sources": {
+  "ga_hb974": {
+   "doc": "HB 974 (FY 2027 Appropriations Act), program purpose statements",
+   "url": "https://opb.georgia.gov/document/appropriations-bills-current-year/hb-974-fy-2027-appropriations-bill/download",
+   "raw": [
+    "ga_hb974_fy27.txt",
+    "ga_hb974_fy27_body.txt"
+   ]
+  },
+  "ga_bib27": {
+   "doc": "Governor's Office of Planning and Budget, Budget in Brief, Amended FY 2026 and FY 2027",
+   "url": "https://opb.georgia.gov/document/budget-briefs/fiscal-year-2027-budget-brief/download",
+   "raw": [
+    "ga_budget_in_brief_fy27_reading.txt",
+    "ga_budget_in_brief_fy27.txt"
+   ]
+  },
+  "us_grantsgov": {
+   "doc": "Grants.gov (U.S. Department of Health and Human Services), Grant Terminology",
+   "url": "https://www.grants.gov/learn-grants/grant-terminology",
+   "raw": [
+    "us_grantsgov_grant_terminology.txt"
+   ]
+  },
+  "us_irs751": {
+   "doc": "Internal Revenue Service, Topic no. 751, Social Security and Medicare withholding rates",
+   "url": "https://www.irs.gov/taxtopics/tc751",
+   "raw": [
+    "us_irs_taxtopic_751.txt"
+   ]
+  }
+ },
+ "terms": {
+  "CFDA": {
+   "x": "Catalog of Federal Domestic Assistance",
+   "src": "us_grantsgov",
+   "loc": "Grant Terminology, 'Catalog of Federal Domestic Assistance (CFDA)'"
+  },
+  "DBHDD": {
+   "x": "Department of Behavioral Health and Developmental Disabilities",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Behavioral Health and Developmental Disabilities (DBHDD)'"
+  },
+  "DCA": {
+   "x": "Department of Community Affairs",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Community Affairs (DCA)'"
+  },
+  "DCH": {
+   "x": "Department of Community Health",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Community Health (DCH)'"
+  },
+  "DCS": {
+   "x": "Department of Community Supervision",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Community Supervision (DCS)'"
+  },
+  "DOC": {
+   "x": "Department of Corrections",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 19 (e.g. '... (DOC)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DOD": {
+   "x": "Department of Defense",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 20 (e.g. '... (DOD)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DDS": {
+   "x": "Department of Driver Services",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Driver Services (DDS)'"
+  },
+  "DEcD": {
+   "x": "Department of Economic Development",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 23 (e.g. '... (DEcD)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DHS": {
+   "x": "Department of Human Services",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Human Services (DHS)'"
+  },
+  "DJJ": {
+   "x": "Department of Juvenile Justice",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Juvenile Justice (DJJ)'"
+  },
+  "DOL": {
+   "x": "Department of Labor",
+   "src": "ga_bib27",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 32 (e.g. '... (DOL)'), whose heading names this agency; expansion as printed in the Budget in Brief"
+  },
+  "DNR": {
+   "x": "Department of Natural Resources",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 34 (e.g. '... (DNR)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DPH": {
+   "x": "Department of Public Health",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Public Health (DPH)'"
+  },
+  "DPS": {
+   "x": "Department of Public Safety",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Public Safety (DPS)'"
+  },
+  "DOR": {
+   "x": "Department of Revenue",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 42 (e.g. '... (DOR)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DOT": {
+   "x": "Department of Transportation",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 47 (e.g. '... (DOT)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DVS": {
+   "x": "Department of Veterans Service",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Veterans Service (DVS)'"
+  },
+  "DOA": {
+   "x": "Department of Agriculture",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 13 (e.g. '... (DOA)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DOAS": {
+   "x": "Department of Administrative Services",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Administrative Services (DOAS)'"
+  },
+  "DOAA": {
+   "x": "Department of Audits and Accounts",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 4 (e.g. '... (DOAA)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "DBF": {
+   "x": "Department of Banking and Finance",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Department of Banking and Finance (DBF)'"
+  },
+  "SAO": {
+   "x": "State Accounting Office",
+   "src": "ga_bib27",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 11 (e.g. '... (SAO)'), whose heading names this agency; expansion as printed in the Budget in Brief"
+  },
+  "SBPP": {
+   "x": "State Board of Pardons and Paroles",
+   "src": "ga_bib27",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 35 (e.g. '... (SBPP)'), whose heading names this agency; expansion as printed in the Budget in Brief"
+  },
+  "SBWC": {
+   "x": "State Board of Workers' Compensation",
+   "src": "ga_bib27",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 49 (e.g. '... (SBWC)'), whose heading names this agency; expansion as printed in the Budget in Brief"
+  },
+  "PSC": {
+   "x": "Public Service Commission",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Public Service Commission (PSC)'"
+  },
+  "COI": {
+   "x": "Office of the Commissioner of Insurance",
+   "src": "ga_bib27",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 29 (e.g. '... (COI)'), whose heading names this agency; expansion as printed in the Budget in Brief"
+  },
+  "ERS": {
+   "x": "Employees' Retirement System",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Employees' Retirement System (ERS)'"
+  },
+  "TRS": {
+   "x": "Teachers Retirement System",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Teachers Retirement System (TRS)'"
+  },
+  "TCSG": {
+   "x": "Technical College System of Georgia",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Technical College System of Georgia (TCSG)'"
+  },
+  "GSFC": {
+   "x": "Georgia Student Finance Commission",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 44 (e.g. '... (GSFC)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "SFC": {
+   "x": "State Forestry Commission",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 26 (e.g. '... (SFC)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "SOS": {
+   "x": "Secretary of State",
+   "src": "ga_hb974",
+   "loc": "Agency name, not printed beside the abbreviation: the abbreviation appears only in program names under HB 974 Section 43 (e.g. '... (SOS)'), whose heading names this agency; expansion as printed in HB 974"
+  },
+  "GNETS": {
+   "x": "Georgia Network for Educational and Therapeutic Support",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'Georgia Network for Educational and Therapeutic Support (GNETS)'"
+  },
+  "RESAs": {
+   "x": "Regional Education Service Agencies",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'Regional Education Service Agencies (RESAs)'"
+  },
+  "IPSE": {
+   "x": "Inclusive Postsecondary Education",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'Inclusive Postsecondary Education (IPSE)'"
+  },
+  "ATL": {
+   "x": "Atlanta-region Transit Link Authority",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Atlanta-region Transit Link Authority (ATL)'"
+  },
+  "COLA": {
+   "x": "cost of living adjustment",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'cost of living adjustment (COLA)'"
+  },
+  "TANF": {
+   "x": "Temporary Assistance for Needy Families",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'Temporary Assistance for Needy Families (TANF)'"
+  },
+  "CCDF": {
+   "x": "Child Care and Development Fund",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Child Care and Development Fund'"
+  },
+  "GO": {
+   "x": "general obligation",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'General Obligation'"
+  },
+  "HOPE": {
+   "x": "Helping Outstanding Pupils Educationally",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Helping Outstanding Pupils Educationally (HOPE)'"
+  },
+  "YDCs": {
+   "x": "Youth Development Campus",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Youth Development Campus (YDC)'; the names use the plural 'YDCs'"
+  },
+  "RYDCs": {
+   "x": "Regional Youth Detention Centers",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, where it prints 'Regional Youth Detention Centers (RYDCs)'"
+  },
+  "ROTC": {
+   "x": "Reserve Officers Training Corps",
+   "src": "ga_hb974",
+   "loc": "HB 974, where it prints 'Reserve Officers Training Corps'"
+  },
+  "FICA": {
+   "x": "Federal Insurance Contributions Act",
+   "src": "us_irs751",
+   "loc": "Topic no. 751, first paragraph"
+  },
+  "USDA": {
+   "x": "United States Department of Agriculture",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, Nutrition Services ('the United States Department of Agriculture's Child and Adult Care Food Program'), where the same text later says 'the USDA programs'"
+  },
+  "DUI": {
+   "x": "driving under the influence",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, fines 'relating to driving under the influence of alcohol or drugs'; not printed beside the abbreviation"
+  },
+  "HB": {
+   "x": "House Bill",
+   "src": "ga_bib27",
+   "loc": "Budget in Brief, Department of Community Supervision, 'House Bill (HB) 310'"
+  },
+  "SB": {
+   "x": "Senate Bill",
+   "src": "ga_hb974",
+   "loc": "HB 974 Section 31, 'Senate Bill 440'"
+  }
+ }
+}

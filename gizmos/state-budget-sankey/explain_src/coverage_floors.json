@@ -1,0 +1,33 @@
+{
+ "_about": "Floors for click-to-explain coverage by dollars (own = lines with their own text; any = own, program or agency text; agencies = share of agencies with text). Set just below the value at pinning; verify_budgets.py fails if coverage drops under them.",
+ "VA": {
+  "own": 0.943,
+  "any": 0.988,
+  "agencies": 0.4
+ },
+ "TX": {
+  "own": 0.625,
+  "any": 0.988,
+  "agencies": 0.86
+ },
+ "GA": {
+  "own": 0.0,
+  "any": 0.982,
+  "agencies": 0.745
+ },
+ "OH": {
+  "own": 0.9998,
+  "any": 0.9998,
+  "agencies": 0.979
+ },
+ "FL": {
+  "own": 0.358,
+  "any": 0.966,
+  "agencies": 0.85
+ },
+ "WI": {
+  "own": 0.995,
+  "any": 0.996,
+  "agencies": 0.7
+ }
+}

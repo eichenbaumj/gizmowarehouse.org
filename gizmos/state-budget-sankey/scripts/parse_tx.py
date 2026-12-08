@@ -282,6 +282,7 @@ def parse_tx() -> dict:
 
     items_idxs = [i for i in range(start, end) if lines[i].strip() == "Items of Appropriation:"]
     raw_lines = []
+    adj_rows: list[dict] = []  # adj="excluded" rows: not chart lines, kept out of the totals below
     seen_agencies: dict[str, int] = {}
     excluded_iac = 0.0
     parsed_blocks = 0
@@ -350,6 +351,21 @@ def parse_tx() -> dict:
             seen_agencies[d_slug] = 1
 
         p_area = map_tx_policy(art, dept_name)
+
+        if iac < -0.5 or iac_deduct + 0.5 < iac:
+            raise RuntimeError(f"TX interagency amount {iac:,.0f} not fully inside Other Funds {oth:,.0f} for {dept_name}")
+        if iac_deduct > 0:
+            # The interagency share netted out above, recorded against this agency (it all sits in
+            # Other Funds) so the agency check can rebuild the bill's gross per-agency figure.
+            adj_rows.append({
+                "adj": "excluded",
+                "dept_id": d_slug,
+                "dept_name": dept_name,
+                "policy_area": p_area,
+                "general_fund": 0.0,
+                "federal_funds": 0.0,
+                "other_funds": iac_deduct,
+            })
 
         cur_goal_id = "A"
         cur_goal_name = "Appropriations"
@@ -519,7 +535,7 @@ def parse_tx() -> dict:
     meta["note_figures"] = {"brp_total": round(brp_total, 2), "rgi_total": round(rgi_total, 2), "iac_agencies": iac_agencies}
     return build_state_payload(
         meta=meta,
-        raw_lines=raw_lines,
+        raw_lines=raw_lines + adj_rows,
         notes=notes,
         excluded_passthroughs=excluded_iac,
     )

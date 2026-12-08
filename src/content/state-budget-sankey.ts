@@ -13,7 +13,7 @@ Transportation shows the difference best. Texas pays for highways from the State
 
 Click an agency to zoom in. The Ohio Department of Medicaid ({oh_medicaid_all}) splits into {oh_medicaid_gf} from the general fund, {oh_medicaid_fed} federal, and {oh_medicaid_other} from dedicated funds, the largest being the hospital franchise fee ({oh_hff}). Ohio runs {oh_grf_fed} of the federal share through its General Revenue Fund, so the GRF bar in that view reads {oh_mcd_grf} even though only {oh_medicaid_gf} of it is state money.
 
-**Compare & Tradeoffs** sets up to four agencies or programs side by side and shows how deep the cuts elsewhere would go to pay for a new general fund initiative.
+Most clicks also say what that item pays for, summarized from official text. **GF Tradeoffs** shows how deep the cuts elsewhere would go to pay for a new general fund initiative.
 
 ## Sources and definitions
 

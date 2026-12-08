@@ -1,0 +1,2940 @@
+{
+ "state": "TX",
+ "document": "General Appropriations Act for the 2026-27 Biennium (SB 1, 89th Legislature), Recapitulation pages for Articles I-VIII and X, as printed by the Legislative Budget Board",
+ "short_doc": "LBB per-article Recapitulation pages in SB 1",
+ "url": "https://www.lbb.texas.gov/Documents/GAA/General_Appropriations_Act_2026_2027.pdf",
+ "kind": "official_printed",
+ "note": "Same PDF the parser reads, but parse_tx.py reads only agency bill patterns (Method of Financing, strategies, Grand Total); these are LBB's printed Recapitulation rows, which it never reads. Each per-agency recap figure is gross of interagency contracts; LBB subtracts them once per article on its 'Less Interagency Contracts' line (Art. I 765,294,398 + 778,054,383; Art. II 349,004,537 + 347,035,149; Art. III 145,285,478 + 153,928,652; Art. IV 13,118,603 + 13,167,417; Art. V 85,471,820 + 85,471,820; Art. VI 15,128,537 + 15,128,536; Art. VII 104,311,630 + 108,826,136; Art. VIII 7,167,616 + 7,171,258; Art. X 4,676,000 + 4,676,000), so all- and other-funds checks add back the interagency share netted from each agency. 'oth' = GR-Dedicated page + Other Funds page. Article IX prints zero in every fund on the All Articles recap and has no per-article recap. The extractor checks its own read: rows add to every printed subtotal, subtotals less interagency contracts add to each article TOTAL, the four fund pages add to All Funds row by row, and article totals add to the Recapitulation - All Articles totals for SB 1.",
+ "tol_usd": 2,
+ "basis": {
+  "all": [
+   "chart",
+   "excluded"
+  ],
+  "gf": [
+   "chart"
+  ],
+  "fed": [
+   "chart"
+  ],
+  "oth": [
+   "chart",
+   "excluded"
+  ]
+ },
+ "rows": [
+  {
+   "printed_name": "Commission on the Arts",
+   "dept_ids": [
+    "tx-commission-on-the-arts"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9810); FY2026 21,367,573 + FY2027 18,467,573; GR 19,738,573 + 16,838,573; GR-D 0 + 0; Federal 1,377,000 + 1,377,000; Other 252,000 + 252,000",
+   "values": {
+    "all": 39835146,
+    "gf": 36577146,
+    "fed": 2754000,
+    "oth": 504000
+   }
+  },
+  {
+   "printed_name": "Office of the Attorney General",
+   "dept_ids": [
+    "tx-office-of-the-attorney-general"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9811); FY2026 733,307,901 + FY2027 736,307,502; GR 318,157,946 + 316,747,478; GR-D 80,442,560 + 79,961,199; Federal 244,249,181 + 249,890,611; Other 90,458,214 + 89,708,214",
+   "values": {
+    "all": 1469615403,
+    "gf": 634905424,
+    "fed": 494139792,
+    "oth": 340570187
+   }
+  },
+  {
+   "printed_name": "Bond Review Board",
+   "dept_ids": [
+    "tx-bond-review-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9812); FY2026 1,456,457 + FY2027 1,335,456; GR 1,456,457 + 1,335,456; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 2791913,
+    "gf": 2791913,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Cancer Prevention and Research Institute of Texas",
+   "dept_ids": [
+    "tx-cancer-prevention-and-research-institute-of-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9814); FY2026 300,051,000 + FY2027 300,051,000; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 300,051,000 + 300,051,000",
+   "values": {
+    "all": 600102000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 600102000
+   }
+  },
+  {
+   "printed_name": "Comptroller of Public Accounts",
+   "dept_ids": [
+    "tx-comptroller-of-public-accounts"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9815); FY2026 385,527,042 + FY2027 382,768,857; GR 383,569,152 + 380,810,967; GR-D 0 + 0; Federal 0 + 0; Other 1,957,890 + 1,957,890",
+   "values": {
+    "all": 768295899,
+    "gf": 764380119,
+    "fed": 0,
+    "oth": 3915780
+   }
+  },
+  {
+   "printed_name": "Fiscal Programs - Comptroller of Public Accounts",
+   "dept_ids": [
+    "tx-fiscal-programs-comptroller-of-public-accounts"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9816); FY2026 2,506,255,464 + FY2027 1,953,789,191; GR 1,181,650,803 + 754,591,234; GR-D 24,506,675 + 24,099,971; Federal 1,059,397,986 + 934,397,986; Other 240,700,000 + 240,700,000",
+   "values": {
+    "all": 4460044655,
+    "gf": 1936242037,
+    "fed": 1993795972,
+    "oth": 530006646
+   }
+  },
+  {
+   "printed_name": "Dementia Prevention and Research Institute of Texas",
+   "dept_ids": [
+    "tx-dementia-prevention-and-research-institute-of-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9818); FY2026 300,000,000 + FY2027 300,000,000; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 300,000,000 + 300,000,000",
+   "values": {
+    "all": 600000000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 600000000
+   }
+  },
+  {
+   "printed_name": "Commission on State Emergency Communications",
+   "dept_ids": [
+    "tx-commission-on-state-emergency-communications"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9819); FY2026 67,676,721 + FY2027 67,263,995; GR 10,626,943 + 10,677,177; GR-D 56,495,158 + 56,394,461; Federal 554,620 + 192,357; Other 0 + 0",
+   "values": {
+    "all": 134940716,
+    "gf": 21304120,
+    "fed": 746977,
+    "oth": 112889619
+   }
+  },
+  {
+   "printed_name": "Texas Emergency Services Retirement System",
+   "dept_ids": [
+    "tx-texas-emergency-services-retirement-system"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9820); FY2026 4,293,755 + FY2027 4,293,856; GR 995,160 + 995,261; GR-D 3,298,595 + 3,298,595; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 8587611,
+    "gf": 1990421,
+    "fed": 0,
+    "oth": 6597190
+   }
+  },
+  {
+   "printed_name": "Employees Retirement System",
+   "dept_ids": [
+    "tx-employees-retirement-system"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9821); FY2026 13,750,000 + FY2027 13,750,000; GR 13,750,000 + 13,750,000; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 27500000,
+    "gf": 27500000,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas Ethics Commission",
+   "dept_ids": [
+    "tx-texas-ethics-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9822); FY2026 4,972,671 + FY2027 3,918,866; GR 4,972,671 + 3,918,866; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 8891537,
+    "gf": 8891537,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Facilities Commission",
+   "dept_ids": [
+    "tx-facilities-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9823); FY2026 373,982,993 + FY2027 114,500,787; GR 219,820,695 + 81,930,102; GR-D 125,540,379 + 3,745,972; Federal 0 + 0; Other 28,621,919 + 28,824,713",
+   "values": {
+    "all": 488483780,
+    "gf": 301750797,
+    "fed": 0,
+    "oth": 186732983
+   }
+  },
+  {
+   "printed_name": "Public Finance Authority",
+   "dept_ids": [
+    "tx-public-finance-authority"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9824); FY2026 2,390,711 + FY2027 2,482,202; GR 1,283,374 + 1,283,374; GR-D 0 + 0; Federal 0 + 0; Other 1,107,337 + 1,198,828",
+   "values": {
+    "all": 4872913,
+    "gf": 2566748,
+    "fed": 0,
+    "oth": 2306165
+   }
+  },
+  {
+   "printed_name": "Office of the Governor",
+   "dept_ids": [
+    "tx-office-of-the-governor"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9825); FY2026 16,774,707 + FY2027 16,774,704; GR 16,654,207 + 16,654,204; GR-D 0 + 0; Federal 0 + 0; Other 120,500 + 120,500",
+   "values": {
+    "all": 33549411,
+    "gf": 33308411,
+    "fed": 0,
+    "oth": 241000
+   }
+  },
+  {
+   "printed_name": "Trusteed Programs Within the Office of the Governor",
+   "dept_ids": [
+    "tx-trusteed-programs-within-the-office-of-the-governor"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9827); FY2026 966,523,229 + FY2027 756,571,589; GR 510,223,396 + 306,150,447; GR-D 59,821,427 + 57,891,158; Federal 395,686,406 + 391,732,984; Other 792,000 + 797,000",
+   "values": {
+    "all": 1723094818,
+    "gf": 816373843,
+    "fed": 787419390,
+    "oth": 119301585
+   }
+  },
+  {
+   "printed_name": "Historical Commission",
+   "dept_ids": [
+    "tx-historical-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9828); FY2026 129,920,741 + FY2027 41,335,535; GR 126,410,294 + 37,825,087; GR-D 896,666 + 896,667; Federal 1,459,274 + 1,459,274; Other 1,154,507 + 1,154,507",
+   "values": {
+    "all": 171256276,
+    "gf": 164235381,
+    "fed": 2918548,
+    "oth": 4102347
+   }
+  },
+  {
+   "printed_name": "Department of Information Resources",
+   "dept_ids": [
+    "tx-department-of-information-resources"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9829); FY2026 925,503,583 + FY2027 811,606,303; GR 167,050,315 + 32,986,726; GR-D 0 + 0; Federal 0 + 0; Other 758,453,268 + 778,619,577",
+   "values": {
+    "all": 1737109886,
+    "gf": 200037041,
+    "fed": 0,
+    "oth": 1537072845
+   }
+  },
+  {
+   "printed_name": "Library & Archives Commission",
+   "dept_ids": [
+    "tx-library-archives-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9830); FY2026 41,897,464 + FY2027 38,159,962; GR 23,399,833 + 19,588,860; GR-D 0 + 0; Federal 12,128,302 + 11,885,101; Other 6,369,329 + 6,686,001",
+   "values": {
+    "all": 80057426,
+    "gf": 42988693,
+    "fed": 24013403,
+    "oth": 13055330
+   }
+  },
+  {
+   "printed_name": "Pension Review Board",
+   "dept_ids": [
+    "tx-pension-review-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9831); FY2026 1,435,469 + FY2027 1,442,970; GR 1,435,469 + 1,442,970; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 2878439,
+    "gf": 2878439,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Preservation Board",
+   "dept_ids": [
+    "tx-preservation-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9832); FY2026 19,147,883 + FY2027 15,814,276; GR 19,124,099 + 15,790,141; GR-D 0 + 0; Federal 0 + 0; Other 23,784 + 24,135",
+   "values": {
+    "all": 34962159,
+    "gf": 34914240,
+    "fed": 0,
+    "oth": 47919
+   }
+  },
+  {
+   "printed_name": "State Office of Risk Management",
+   "dept_ids": [
+    "tx-state-office-of-risk-management"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9833); FY2026 58,232,873 + FY2027 58,232,872; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 58,232,873 + 58,232,872",
+   "values": {
+    "all": 116465745,
+    "gf": 0,
+    "fed": 0,
+    "oth": 116465745
+   }
+  },
+  {
+   "printed_name": "Secretary of State",
+   "dept_ids": [
+    "tx-secretary-of-state"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9834); FY2026 82,926,567 + FY2027 59,506,955; GR 73,490,417 + 51,275,071; GR-D 1,190,528 + 0; Federal 0 + 0; Other 8,245,622 + 8,231,884",
+   "values": {
+    "all": 142433522,
+    "gf": 124765488,
+    "fed": 0,
+    "oth": 17668034
+   }
+  },
+  {
+   "printed_name": "Veterans Commission",
+   "dept_ids": [
+    "tx-veterans-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9835); FY2026 87,855,622 + FY2027 85,940,543; GR 42,020,618 + 40,105,539; GR-D 0 + 0; Federal 13,831,859 + 13,831,859; Other 32,003,145 + 32,003,145",
+   "values": {
+    "all": 173796165,
+    "gf": 82126157,
+    "fed": 27663718,
+    "oth": 64006290
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article I)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9839); FY2026 205,695,008 + FY2027 220,065,950; GR 157,676,250 + 169,194,441; GR-D 3,942,989 + 4,216,187; Federal 40,291,560 + 42,884,327; Other 3,784,209 + 3,770,995",
+   "values": {
+    "all": 425760958,
+    "gf": 326870691,
+    "fed": 83175887,
+    "oth": 15714380
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article I)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9840); FY2026 59,274,021 + FY2027 59,388,845; GR 45,201,621 + 45,501,170; GR-D 1,201,522 + 1,203,503; Federal 11,187,036 + 11,118,237; Other 1,683,842 + 1,565,935",
+   "values": {
+    "all": 118662866,
+    "gf": 90702791,
+    "fed": 22305273,
+    "oth": 5654802
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article I)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9844); FY2026 295,198,327 + FY2027 319,171,562; GR 288,258,163 + 309,619,589; GR-D 6,940,164 + 9,551,973; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 614369889,
+    "gf": 597877752,
+    "fed": 0,
+    "oth": 16492137
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article I)",
+   "dept_ids": [
+    "tx-lease-payments"
+   ],
+   "locator": "SB 1 Recapitulation - Article I, All Funds p. I-124 (txt line 9845); FY2026 20,271,924 + FY2027 21,797,932; GR 20,271,924 + 21,797,932; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 42069856,
+    "gf": 42069856,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Department of Family and Protective Services",
+   "dept_ids": [
+    "tx-department-of-family-and-protective-services"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19002); FY2026 2,441,646,438 + FY2027 2,477,157,544; GR 1,648,120,268 + 1,673,391,701; GR-D 0 + 0; Federal 781,358,396 + 791,330,628; Other 12,167,774 + 12,435,215",
+   "values": {
+    "all": 4918803982,
+    "gf": 3321511969,
+    "fed": 1572689024,
+    "oth": 24602989
+   }
+  },
+  {
+   "printed_name": "Department of State Health Services",
+   "dept_ids": [
+    "tx-department-of-state-health-services"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19003); FY2026 1,240,113,909 + FY2027 1,127,602,365; GR 421,372,099 + 413,301,795; GR-D 165,624,487 + 165,624,479; Federal 518,057,116 + 412,985,517; Other 135,060,207 + 135,690,574",
+   "values": {
+    "all": 2367716274,
+    "gf": 834673894,
+    "fed": 931042633,
+    "oth": 601999747
+   }
+  },
+  {
+   "printed_name": "Health and Human Services Commission",
+   "dept_ids": [
+    "tx-health-and-human-services-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19004); FY2026 48,650,386,641 + FY2027 49,558,173,913; GR 19,768,370,689 + 20,189,923,622; GR-D 84,928,649 + 84,978,649; Federal 27,877,061,285 + 28,365,802,022; Other 920,026,018 + 917,469,620",
+   "values": {
+    "all": 98208560554,
+    "gf": 39958294311,
+    "fed": 56242863307,
+    "oth": 2007402936
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article II)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-2"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19008); FY2026 1,038,281,645 + FY2027 1,139,440,639; GR 664,400,390 + 740,461,913; GR-D 16,419,122 + 17,879,771; Federal 356,788,827 + 380,389,663; Other 673,306 + 709,292",
+   "values": {
+    "all": 2177722284,
+    "gf": 1404862303,
+    "fed": 737178490,
+    "oth": 35681491
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article II)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-2"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19009); FY2026 272,625,059 + FY2027 282,568,410; GR 173,302,783 + 183,546,336; GR-D 3,434,278 + 3,462,221; Federal 95,642,242 + 95,303,621; Other 245,756 + 256,232",
+   "values": {
+    "all": 555193469,
+    "gf": 356849119,
+    "fed": 190945863,
+    "oth": 7398487
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article II)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments-2"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19013); FY2026 14,166,805 + FY2027 12,922,219; GR 11,181,848 + 9,937,262; GR-D 0 + 0; Federal 2,361,154 + 2,361,154; Other 623,803 + 623,803",
+   "values": {
+    "all": 27089024,
+    "gf": 21119110,
+    "fed": 4722308,
+    "oth": 1247606
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article II)",
+   "dept_ids": [
+    "tx-lease-payments-2"
+   ],
+   "locator": "SB 1 Recapitulation - Article II, All Funds p. II-129 (txt line 19014); FY2026 20,994,534 + FY2027 22,574,938; GR 20,994,534 + 22,574,938; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 43569472,
+    "gf": 43569472,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas Education Agency",
+   "dept_ids": [
+    "tx-texas-education-agency"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43203); FY2026 46,293,252,596 + FY2027 43,681,375,220; GR 22,895,160,955 + 19,786,284,186; GR-D 2,611,722 + 0; Federal 6,856,470,073 + 6,813,676,194; Other 16,539,009,846 + 17,081,414,840",
+   "values": {
+    "all": 89974627816,
+    "gf": 42681445141,
+    "fed": 13670146267,
+    "oth": 33623036408
+   }
+  },
+  {
+   "printed_name": "Education Programs - Comptroller of Public Accounts",
+   "dept_ids": [
+    "tx-education-programs-comptroller-of-public-accounts"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43205); FY2026 1,000,000,000 + FY2027 0; GR 0 + 0; GR-D 1,000,000,000 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 1000000000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 1000000000
+   }
+  },
+  {
+   "printed_name": "Texas Permanent School Fund Corporation",
+   "dept_ids": [
+    "tx-texas-permanent-school-fund-corporation"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43206); FY2026 58,185,386 + FY2027 61,450,355; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 58,185,386 + 61,450,355",
+   "values": {
+    "all": 119635741,
+    "gf": 0,
+    "fed": 0,
+    "oth": 119635741
+   }
+  },
+  {
+   "printed_name": "School for the Blind and Visually Impaired",
+   "dept_ids": [
+    "tx-school-for-the-blind-and-visually-impaired"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43207); FY2026 37,408,473 + FY2027 36,658,473; GR 29,114,473 + 28,364,473; GR-D 0 + 0; Federal 2,286,000 + 2,286,000; Other 6,008,000 + 6,008,000",
+   "values": {
+    "all": 74066946,
+    "gf": 57478946,
+    "fed": 4572000,
+    "oth": 12016000
+   }
+  },
+  {
+   "printed_name": "School for the Deaf",
+   "dept_ids": [
+    "tx-school-for-the-deaf"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43208); FY2026 42,361,692 + FY2027 42,501,346; GR 27,973,063 + 28,123,224; GR-D 0 + 0; Federal 1,018,003 + 1,018,003; Other 13,370,626 + 13,360,119",
+   "values": {
+    "all": 84863038,
+    "gf": 56096287,
+    "fed": 2036006,
+    "oth": 26730745
+   }
+  },
+  {
+   "printed_name": "Teacher Retirement System",
+   "dept_ids": [
+    "tx-teacher-retirement-system"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43209); FY2026 4,061,519,503 + FY2027 4,138,697,626; GR 3,729,226,381 + 3,840,062,527; GR-D 40,680,322 + 41,761,299; Federal 0 + 0; Other 291,612,800 + 256,873,800",
+   "values": {
+    "all": 8200217129,
+    "gf": 7569288908,
+    "fed": 0,
+    "oth": 630928221
+   }
+  },
+  {
+   "printed_name": "Optional Retirement Program",
+   "dept_ids": [
+    "tx-optional-retirement-program"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43210); FY2026 160,465,493 + FY2027 162,013,780; GR 135,996,197 + 137,599,982; GR-D 24,469,296 + 24,413,798; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 322479273,
+    "gf": 273596179,
+    "fed": 0,
+    "oth": 48883094
+   }
+  },
+  {
+   "printed_name": "Higher Education Employees Group Insurance Contributions",
+   "dept_ids": [
+    "tx-higher-education-employees-group-insurance-contributions"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43212); FY2026 917,818,371 + FY2027 991,200,635; GR 914,236,390 + 987,332,095; GR-D 3,581,981 + 3,868,540; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 1909019006,
+    "gf": 1901568485,
+    "fed": 0,
+    "oth": 7450521
+   }
+  },
+  {
+   "printed_name": "Higher Education Coordinating Board",
+   "dept_ids": [
+    "tx-higher-education-coordinating-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43213); FY2026 1,643,465,036 + FY2027 1,660,247,321; GR 1,467,005,939 + 1,475,923,224; GR-D 17,767,492 + 17,767,492; Federal 44,262,056 + 44,262,056; Other 114,429,549 + 122,294,549",
+   "values": {
+    "all": 3303712357,
+    "gf": 2942929163,
+    "fed": 88524112,
+    "oth": 272259082
+   }
+  },
+  {
+   "printed_name": "Higher Education Fund",
+   "dept_ids": [
+    "tx-higher-education-fund"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43214); FY2026 590,625,000 + FY2027 590,625,000; GR 590,625,000 + 590,625,000; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 1181250000,
+    "gf": 1181250000,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Available University Fund",
+   "dept_ids": [
+    "tx-available-university-fund"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43215); FY2026 1,757,268,321 + FY2027 1,849,582,742; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 1,757,268,321 + 1,849,582,742",
+   "values": {
+    "all": 3606851063,
+    "gf": 0,
+    "fed": 0,
+    "oth": 3606851063
+   }
+  },
+  {
+   "printed_name": "Available Texas University Fund",
+   "dept_ids": [
+    "tx-available-texas-university-fund"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43216); FY2026 183,318,993 + FY2027 183,318,993; GR 0 + 0; GR-D 0 + 0; Federal 0 + 0; Other 183,318,993 + 183,318,993",
+   "values": {
+    "all": 366637986,
+    "gf": 0,
+    "fed": 0,
+    "oth": 366637986
+   }
+  },
+  {
+   "printed_name": "Support for Military and Veterans Exemptions",
+   "dept_ids": [
+    "tx-support-for-military-and-veterans-exemptions"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43217); FY2026 118,200,417 + FY2027 118,200,417; GR 107,433,233 + 107,433,233; GR-D 0 + 0; Federal 0 + 0; Other 10,767,184 + 10,767,184",
+   "values": {
+    "all": 236400834,
+    "gf": 214866466,
+    "fed": 0,
+    "oth": 21534368
+   }
+  },
+  {
+   "printed_name": "Texas A&M AgriLife Research",
+   "dept_ids": [
+    "tx-texas-a-m-agrilife-research"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43218); FY2026 104,481,868 + FY2027 104,481,867; GR 86,790,250 + 86,790,249; GR-D 455,712 + 455,712; Federal 9,880,605 + 9,880,605; Other 7,355,301 + 7,355,301",
+   "values": {
+    "all": 208963735,
+    "gf": 173580499,
+    "fed": 19761210,
+    "oth": 15622026
+   }
+  },
+  {
+   "printed_name": "Texas A&M AgriLife Extension Service",
+   "dept_ids": [
+    "tx-texas-a-m-agrilife-extension-service"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43219); FY2026 99,988,579 + FY2027 99,988,578; GR 71,494,437 + 71,494,436; GR-D 0 + 0; Federal 14,508,730 + 14,508,730; Other 13,985,412 + 13,985,412",
+   "values": {
+    "all": 199977157,
+    "gf": 142988873,
+    "fed": 29017460,
+    "oth": 27970824
+   }
+  },
+  {
+   "printed_name": "Texas A&M Engineering Experiment Station",
+   "dept_ids": [
+    "tx-texas-a-m-engineering-experiment-station"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43220); FY2026 315,717,349 + FY2027 291,291,547; GR 76,883,730 + 52,457,928; GR-D 421,384 + 421,383; Federal 168,316,985 + 168,316,985; Other 70,095,250 + 70,095,251",
+   "values": {
+    "all": 607008896,
+    "gf": 129341658,
+    "fed": 336633970,
+    "oth": 141033268
+   }
+  },
+  {
+   "printed_name": "Texas A&M Transportation Institute",
+   "dept_ids": [
+    "tx-texas-a-m-transportation-institute"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43221); FY2026 96,434,838 + FY2027 98,093,546; GR 11,975,439 + 11,975,439; GR-D 0 + 0; Federal 21,174,659 + 21,598,152; Other 63,284,740 + 64,519,955",
+   "values": {
+    "all": 194528384,
+    "gf": 23950878,
+    "fed": 42772811,
+    "oth": 127804695
+   }
+  },
+  {
+   "printed_name": "Texas A&M Engineering Extension Service",
+   "dept_ids": [
+    "tx-texas-a-m-engineering-extension-service"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43222); FY2026 132,321,567 + FY2027 132,321,568; GR 27,801,699 + 27,801,699; GR-D 0 + 0; Federal 27,638,811 + 27,638,812; Other 76,881,057 + 76,881,057",
+   "values": {
+    "all": 264643135,
+    "gf": 55603398,
+    "fed": 55277623,
+    "oth": 153762114
+   }
+  },
+  {
+   "printed_name": "Texas A&M Forest Service",
+   "dept_ids": [
+    "tx-texas-a-m-forest-service"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43223); FY2026 89,086,281 + FY2027 87,336,281; GR 19,186,775 + 17,436,775; GR-D 64,431,051 + 64,431,051; Federal 4,989,587 + 4,989,587; Other 478,868 + 478,868",
+   "values": {
+    "all": 176422562,
+    "gf": 36623550,
+    "fed": 9979174,
+    "oth": 129819838
+   }
+  },
+  {
+   "printed_name": "Texas A&M Veterinary Medical Diagnostic Laboratory",
+   "dept_ids": [
+    "tx-texas-a-m-veterinary-medical-diagnostic-laboratory"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43225); FY2026 30,660,742 + FY2027 30,659,241; GR 12,672,152 + 12,670,651; GR-D 0 + 0; Federal 227,273 + 227,273; Other 17,761,317 + 17,761,317",
+   "values": {
+    "all": 61319983,
+    "gf": 25342803,
+    "fed": 454546,
+    "oth": 35522634
+   }
+  },
+  {
+   "printed_name": "Texas Division of Emergency Management",
+   "dept_ids": [
+    "tx-texas-division-of-emergency-management"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43226); FY2026 1,741,100,733 + FY2027 449,550,110; GR 46,246,166 + 36,309,384; GR-D 500,000 + 500,000; Federal 1,678,996,977 + 397,383,136; Other 15,357,590 + 15,357,590",
+   "values": {
+    "all": 2190650843,
+    "gf": 82555550,
+    "fed": 2076380113,
+    "oth": 31715180
+   }
+  },
+  {
+   "printed_name": "The University of Texas System Administration",
+   "dept_ids": [
+    "tx-the-university-of-texas-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43227); FY2026 47,543,119 + FY2027 12,543,119; GR 46,013,119 + 11,013,119; GR-D 0 + 0; Federal 0 + 0; Other 1,530,000 + 1,530,000",
+   "values": {
+    "all": 60086238,
+    "gf": 57026238,
+    "fed": 0,
+    "oth": 3060000
+   }
+  },
+  {
+   "printed_name": "The University of Texas at Arlington",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-arlington"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43228); FY2026 234,418,738 + FY2027 230,010,799; GR 160,179,757 + 155,771,818; GR-D 74,234,908 + 74,234,908; Federal 0 + 0; Other 4,073 + 4,073",
+   "values": {
+    "all": 464429537,
+    "gf": 315951575,
+    "fed": 0,
+    "oth": 148477962
+   }
+  },
+  {
+   "printed_name": "The University of Texas at Austin",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-austin"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43229); FY2026 544,748,827 + FY2027 478,676,797; GR 421,210,581 + 355,138,551; GR-D 123,363,246 + 123,363,246; Federal 0 + 0; Other 175,000 + 175,000",
+   "values": {
+    "all": 1023425624,
+    "gf": 776349132,
+    "fed": 0,
+    "oth": 247076492
+   }
+  },
+  {
+   "printed_name": "The University of Texas at Dallas",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-dallas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43230); FY2026 235,289,467 + FY2027 235,844,046; GR 156,652,594 + 157,207,174; GR-D 78,636,873 + 78,636,872; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 471133513,
+    "gf": 313859768,
+    "fed": 0,
+    "oth": 157273745
+   }
+  },
+  {
+   "printed_name": "The University of Texas at El Paso",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-el-paso"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43231); FY2026 171,849,977 + FY2027 172,136,418; GR 139,387,487 + 139,673,928; GR-D 30,549,858 + 30,549,858; Federal 0 + 0; Other 1,912,632 + 1,912,632",
+   "values": {
+    "all": 343986395,
+    "gf": 279061415,
+    "fed": 0,
+    "oth": 64924980
+   }
+  },
+  {
+   "printed_name": "The University of Texas Rio Grande Valley",
+   "dept_ids": [
+    "tx-the-university-of-texas-rio-grande-valley"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43232); FY2026 175,260,269 + FY2027 175,705,448; GR 136,659,612 + 137,104,791; GR-D 38,600,657 + 38,600,657; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 350965717,
+    "gf": 273764403,
+    "fed": 0,
+    "oth": 77201314
+   }
+  },
+  {
+   "printed_name": "The University of Texas Permian Basin",
+   "dept_ids": [
+    "tx-the-university-of-texas-permian-basin"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43233); FY2026 48,813,894 + FY2027 48,866,550; GR 42,517,400 + 42,570,056; GR-D 6,296,494 + 6,296,494; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 97680444,
+    "gf": 85087456,
+    "fed": 0,
+    "oth": 12592988
+   }
+  },
+  {
+   "printed_name": "The University of Texas at San Antonio",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-san-antonio"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43234); FY2026 208,243,996 + FY2027 208,693,171; GR 159,059,520 + 159,508,695; GR-D 49,184,432 + 49,184,432; Federal 0 + 0; Other 44 + 44",
+   "values": {
+    "all": 416937167,
+    "gf": 318568215,
+    "fed": 0,
+    "oth": 98368952
+   }
+  },
+  {
+   "printed_name": "The University of Texas at Tyler",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-tyler"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43235); FY2026 65,807,567 + FY2027 65,922,049; GR 55,283,702 + 55,398,184; GR-D 10,523,865 + 10,523,865; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 131729616,
+    "gf": 110681886,
+    "fed": 0,
+    "oth": 21047730
+   }
+  },
+  {
+   "printed_name": "Stephen F. Austin State University",
+   "dept_ids": [
+    "tx-stephen-f-austin-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43236); FY2026 56,350,704 + FY2027 56,484,968; GR 43,443,395 + 43,577,659; GR-D 12,894,309 + 12,894,309; Federal 0 + 0; Other 13,000 + 13,000",
+   "values": {
+    "all": 112835672,
+    "gf": 87021054,
+    "fed": 0,
+    "oth": 25814618
+   }
+  },
+  {
+   "printed_name": "Texas A&M University System Administrative and General Offices",
+   "dept_ids": [
+    "tx-texas-a-m-university-system-administrative-and-general-offices"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43238); FY2026 18,017,551 + FY2027 18,017,555; GR 18,017,551 + 18,017,555; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 36035106,
+    "gf": 36035106,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas A&M University",
+   "dept_ids": [
+    "tx-texas-a-m-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43239); FY2026 567,913,069 + FY2027 568,969,132; GR 419,674,181 + 420,730,244; GR-D 148,073,888 + 148,073,888; Federal 0 + 0; Other 165,000 + 165,000",
+   "values": {
+    "all": 1136882201,
+    "gf": 840404425,
+    "fed": 0,
+    "oth": 296477776
+   }
+  },
+  {
+   "printed_name": "Texas A&M University at Galveston",
+   "dept_ids": [
+    "tx-texas-a-m-university-at-galveston"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43240); FY2026 42,054,032 + FY2027 42,090,981; GR 37,940,795 + 37,977,744; GR-D 4,093,237 + 4,093,237; Federal 0 + 0; Other 20,000 + 20,000",
+   "values": {
+    "all": 84145013,
+    "gf": 75918539,
+    "fed": 0,
+    "oth": 8226474
+   }
+  },
+  {
+   "printed_name": "Prairie View A&M University",
+   "dept_ids": [
+    "tx-prairie-view-a-m-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43241); FY2026 84,845,021 + FY2027 83,129,838; GR 60,410,542 + 60,595,358; GR-D 24,434,479 + 22,534,480; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 167974859,
+    "gf": 121005900,
+    "fed": 0,
+    "oth": 46968959
+   }
+  },
+  {
+   "printed_name": "Tarleton State University",
+   "dept_ids": [
+    "tx-tarleton-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43242); FY2026 88,902,422 + FY2027 89,079,659; GR 68,861,685 + 69,038,922; GR-D 20,040,737 + 20,040,737; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 177982081,
+    "gf": 137900607,
+    "fed": 0,
+    "oth": 40081474
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - Central Texas",
+   "dept_ids": [
+    "tx-texas-a-m-university-central-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43243); FY2026 27,622,967 + FY2027 27,636,777; GR 24,876,690 + 24,890,500; GR-D 2,746,277 + 2,746,277; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 55259744,
+    "gf": 49767190,
+    "fed": 0,
+    "oth": 5492554
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - Corpus Christi",
+   "dept_ids": [
+    "tx-texas-a-m-university-corpus-christi"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43244); FY2026 77,090,919 + FY2027 77,241,245; GR 59,250,011 + 59,400,338; GR-D 17,840,908 + 17,840,907; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 154332164,
+    "gf": 118650349,
+    "fed": 0,
+    "oth": 35681815
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - Kingsville",
+   "dept_ids": [
+    "tx-texas-a-m-university-kingsville"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43245); FY2026 58,577,841 + FY2027 58,707,879; GR 46,479,295 + 46,609,333; GR-D 12,098,546 + 12,098,546; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 117285720,
+    "gf": 93088628,
+    "fed": 0,
+    "oth": 24197092
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - San Antonio",
+   "dept_ids": [
+    "tx-texas-a-m-university-san-antonio"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43246); FY2026 47,340,006 + FY2027 47,383,556; GR 39,201,590 + 39,245,140; GR-D 8,138,416 + 8,138,416; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 94723562,
+    "gf": 78446730,
+    "fed": 0,
+    "oth": 16276832
+   }
+  },
+  {
+   "printed_name": "Texas A&M International University",
+   "dept_ids": [
+    "tx-texas-a-m-international-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43247); FY2026 60,245,302 + FY2027 60,337,568; GR 48,989,117 + 49,081,382; GR-D 11,256,185 + 11,256,186; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 120582870,
+    "gf": 98070499,
+    "fed": 0,
+    "oth": 22512371
+   }
+  },
+  {
+   "printed_name": "East Texas A&M University",
+   "dept_ids": [
+    "tx-east-texas-a-m-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43248); FY2026 63,350,747 + FY2027 63,524,393; GR 52,911,869 + 53,085,515; GR-D 10,438,878 + 10,438,878; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 126875140,
+    "gf": 105997384,
+    "fed": 0,
+    "oth": 20877756
+   }
+  },
+  {
+   "printed_name": "West Texas A&M University",
+   "dept_ids": [
+    "tx-west-texas-a-m-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43249); FY2026 54,596,601 + FY2027 54,730,108; GR 42,803,821 + 42,937,328; GR-D 11,792,780 + 11,792,780; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 109326709,
+    "gf": 85741149,
+    "fed": 0,
+    "oth": 23585560
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - Texarkana",
+   "dept_ids": [
+    "tx-texas-a-m-university-texarkana"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43250); FY2026 34,805,524 + FY2027 34,818,941; GR 32,493,943 + 32,507,359; GR-D 2,311,581 + 2,311,582; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 69624465,
+    "gf": 65001302,
+    "fed": 0,
+    "oth": 4623163
+   }
+  },
+  {
+   "printed_name": "Texas A&M University - Victoria",
+   "dept_ids": [
+    "tx-texas-a-m-university-victoria"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43251); FY2026 29,170,837 + FY2027 29,751,031; GR 23,733,794 + 24,313,988; GR-D 5,436,144 + 5,436,144; Federal 0 + 0; Other 899 + 899",
+   "values": {
+    "all": 58921868,
+    "gf": 48047782,
+    "fed": 0,
+    "oth": 10874086
+   }
+  },
+  {
+   "printed_name": "University of Houston System Administration",
+   "dept_ids": [
+    "tx-university-of-houston-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43252); FY2026 62,099,968 + FY2027 62,099,968; GR 62,088,730 + 62,088,730; GR-D 0 + 0; Federal 0 + 0; Other 11,238 + 11,238",
+   "values": {
+    "all": 124199936,
+    "gf": 124177460,
+    "fed": 0,
+    "oth": 22476
+   }
+  },
+  {
+   "printed_name": "University of Houston",
+   "dept_ids": [
+    "tx-university-of-houston"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43253); FY2026 275,904,718 + FY2027 276,665,186; GR 192,935,744 + 193,696,212; GR-D 82,965,625 + 82,965,625; Federal 0 + 0; Other 3,349 + 3,349",
+   "values": {
+    "all": 552569904,
+    "gf": 386631956,
+    "fed": 0,
+    "oth": 165937948
+   }
+  },
+  {
+   "printed_name": "University of Houston - Clear Lake",
+   "dept_ids": [
+    "tx-university-of-houston-clear-lake"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43254); FY2026 43,219,284 + FY2027 43,345,686; GR 31,571,920 + 31,698,324; GR-D 11,644,847 + 11,644,845; Federal 0 + 0; Other 2,517 + 2,517",
+   "values": {
+    "all": 86564970,
+    "gf": 63270244,
+    "fed": 0,
+    "oth": 23294726
+   }
+  },
+  {
+   "printed_name": "University of Houston - Downtown",
+   "dept_ids": [
+    "tx-university-of-houston-downtown"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43255); FY2026 50,201,361 + FY2027 50,378,710; GR 32,614,173 + 32,791,521; GR-D 17,579,002 + 17,579,003; Federal 0 + 0; Other 8,186 + 8,186",
+   "values": {
+    "all": 100580071,
+    "gf": 65405694,
+    "fed": 0,
+    "oth": 35174377
+   }
+  },
+  {
+   "printed_name": "University of North Texas System Administration",
+   "dept_ids": [
+    "tx-university-of-north-texas-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43256); FY2026 5,917,594 + FY2027 5,918,511; GR 5,917,594 + 5,918,511; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 11836105,
+    "gf": 11836105,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "University of North Texas",
+   "dept_ids": [
+    "tx-university-of-north-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43257); FY2026 244,379,005 + FY2027 245,358,930; GR 133,013,440 + 133,993,364; GR-D 111,355,065 + 111,355,066; Federal 0 + 0; Other 10,500 + 10,500",
+   "values": {
+    "all": 489737935,
+    "gf": 267006804,
+    "fed": 0,
+    "oth": 222731131
+   }
+  },
+  {
+   "printed_name": "University of North Texas at Dallas",
+   "dept_ids": [
+    "tx-university-of-north-texas-at-dallas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43258); FY2026 50,493,236 + FY2027 50,527,364; GR 42,945,421 + 42,979,550; GR-D 7,547,815 + 7,547,814; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 101020600,
+    "gf": 85924971,
+    "fed": 0,
+    "oth": 15095629
+   }
+  },
+  {
+   "printed_name": "Texas Southern University",
+   "dept_ids": [
+    "tx-texas-southern-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43259); FY2026 93,687,594 + FY2027 83,930,010; GR 64,732,870 + 54,975,286; GR-D 28,954,724 + 28,954,724; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 177617604,
+    "gf": 119708156,
+    "fed": 0,
+    "oth": 57909448
+   }
+  },
+  {
+   "printed_name": "Texas Tech University System Administration",
+   "dept_ids": [
+    "tx-texas-tech-university-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43260); FY2026 1,299,600 + FY2027 1,299,600; GR 1,299,600 + 1,299,600; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 2599200,
+    "gf": 2599200,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas Tech University",
+   "dept_ids": [
+    "tx-texas-tech-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43261); FY2026 301,280,468 + FY2027 297,769,927; GR 235,401,186 + 231,890,646; GR-D 65,844,282 + 65,844,281; Federal 0 + 0; Other 35,000 + 35,000",
+   "values": {
+    "all": 599050395,
+    "gf": 467291832,
+    "fed": 0,
+    "oth": 131758563
+   }
+  },
+  {
+   "printed_name": "Angelo State University",
+   "dept_ids": [
+    "tx-angelo-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43262); FY2026 51,526,322 + FY2027 51,711,125; GR 39,076,578 + 39,261,381; GR-D 12,447,911 + 12,447,911; Federal 0 + 0; Other 1,833 + 1,833",
+   "values": {
+    "all": 103237447,
+    "gf": 78337959,
+    "fed": 0,
+    "oth": 24899488
+   }
+  },
+  {
+   "printed_name": "Midwestern State University",
+   "dept_ids": [
+    "tx-midwestern-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43263); FY2026 33,218,636 + FY2027 33,315,659; GR 27,243,593 + 27,340,616; GR-D 5,975,043 + 5,975,043; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 66534295,
+    "gf": 54584209,
+    "fed": 0,
+    "oth": 11950086
+   }
+  },
+  {
+   "printed_name": "Texas Woman's University System",
+   "dept_ids": [
+    "tx-texas-woman-s-university-system"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43264); FY2026 265,526 + FY2027 265,526; GR 265,526 + 265,526; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 531052,
+    "gf": 531052,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas Woman's University",
+   "dept_ids": [
+    "tx-texas-woman-s-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43265); FY2026 106,802,967 + FY2027 106,990,713; GR 84,083,189 + 84,270,935; GR-D 22,719,778 + 22,719,778; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 213793680,
+    "gf": 168354124,
+    "fed": 0,
+    "oth": 45439556
+   }
+  },
+  {
+   "printed_name": "Texas State University System",
+   "dept_ids": [
+    "tx-texas-state-university-system"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43266); FY2026 2,279,600 + FY2027 2,279,600; GR 2,279,600 + 2,279,600; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 4559200,
+    "gf": 4559200,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Lamar University",
+   "dept_ids": [
+    "tx-lamar-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43267); FY2026 105,524,985 + FY2027 105,752,479; GR 83,289,197 + 83,516,692; GR-D 22,235,788 + 22,235,787; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 211277464,
+    "gf": 166805889,
+    "fed": 0,
+    "oth": 44471575
+   }
+  },
+  {
+   "printed_name": "Lamar Institute of Technology",
+   "dept_ids": [
+    "tx-lamar-institute-of-technology"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43268); FY2026 32,471,865 + FY2027 32,473,940; GR 29,221,320 + 29,223,395; GR-D 3,250,545 + 3,250,545; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 64945805,
+    "gf": 58444715,
+    "fed": 0,
+    "oth": 6501090
+   }
+  },
+  {
+   "printed_name": "Lamar State College - Orange",
+   "dept_ids": [
+    "tx-lamar-state-college-orange"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43277); FY2026 23,390,251 + FY2027 23,393,916; GR 21,590,746 + 21,594,410; GR-D 1,799,505 + 1,799,506; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 46784167,
+    "gf": 43185156,
+    "fed": 0,
+    "oth": 3599011
+   }
+  },
+  {
+   "printed_name": "Lamar State College - Port Arthur",
+   "dept_ids": [
+    "tx-lamar-state-college-port-arthur"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43278); FY2026 29,312,805 + FY2027 29,316,989; GR 27,507,990 + 27,512,174; GR-D 1,804,815 + 1,804,815; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 58629794,
+    "gf": 55020164,
+    "fed": 0,
+    "oth": 3609630
+   }
+  },
+  {
+   "printed_name": "Sam Houston State University",
+   "dept_ids": [
+    "tx-sam-houston-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43279); FY2026 121,225,577 + FY2027 113,499,953; GR 87,008,528 + 84,639,904; GR-D 34,214,049 + 28,857,049; Federal 0 + 0; Other 3,000 + 3,000",
+   "values": {
+    "all": 234725530,
+    "gf": 171648432,
+    "fed": 0,
+    "oth": 63077098
+   }
+  },
+  {
+   "printed_name": "Texas State University",
+   "dept_ids": [
+    "tx-texas-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43280); FY2026 209,307,427 + FY2027 210,911,151; GR 157,939,954 + 159,543,678; GR-D 51,359,527 + 51,359,527; Federal 0 + 0; Other 7,946 + 7,946",
+   "values": {
+    "all": 420218578,
+    "gf": 317483632,
+    "fed": 0,
+    "oth": 102734946
+   }
+  },
+  {
+   "printed_name": "Sul Ross State University",
+   "dept_ids": [
+    "tx-sul-ross-state-university"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43281); FY2026 19,049,623 + FY2027 19,075,850; GR 17,595,732 + 17,621,960; GR-D 1,445,945 + 1,445,944; Federal 0 + 0; Other 7,946 + 7,946",
+   "values": {
+    "all": 38125473,
+    "gf": 35217692,
+    "fed": 0,
+    "oth": 2907781
+   }
+  },
+  {
+   "printed_name": "Sul Ross State University Rio Grande College",
+   "dept_ids": [
+    "tx-sul-ross-state-university-rio-grande-college"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43282); FY2026 10,921,655 + FY2027 10,924,225; GR 10,408,661 + 10,411,230; GR-D 512,994 + 512,995; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 21845880,
+    "gf": 20819891,
+    "fed": 0,
+    "oth": 1025989
+   }
+  },
+  {
+   "printed_name": "The University of Texas Southwestern Medical Center",
+   "dept_ids": [
+    "tx-the-university-of-texas-southwestern-medical-center"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43284); FY2026 237,687,481 + FY2027 237,757,073; GR 220,613,991 + 220,683,583; GR-D 9,599,262 + 9,599,262; Federal 0 + 0; Other 7,474,228 + 7,474,228",
+   "values": {
+    "all": 475444554,
+    "gf": 441297574,
+    "fed": 0,
+    "oth": 34146980
+   }
+  },
+  {
+   "printed_name": "The University of Texas Medical Branch at Galveston",
+   "dept_ids": [
+    "tx-the-university-of-texas-medical-branch-at-galveston"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43286); FY2026 307,684,897 + FY2027 307,762,805; GR 289,736,821 + 289,814,729; GR-D 13,419,899 + 13,419,899; Federal 0 + 0; Other 4,528,177 + 4,528,177",
+   "values": {
+    "all": 615447702,
+    "gf": 579551550,
+    "fed": 0,
+    "oth": 35896152
+   }
+  },
+  {
+   "printed_name": "The University of Texas Health Science Center at Houston",
+   "dept_ids": [
+    "tx-the-university-of-texas-health-science-center-at-houston"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43288); FY2026 268,289,078 + FY2027 268,640,807; GR 235,832,541 + 236,184,270; GR-D 28,347,766 + 28,347,766; Federal 0 + 0; Other 4,108,771 + 4,108,771",
+   "values": {
+    "all": 536929885,
+    "gf": 472016811,
+    "fed": 0,
+    "oth": 64913074
+   }
+  },
+  {
+   "printed_name": "The University of Texas Health Science Center at San Antonio",
+   "dept_ids": [
+    "tx-the-university-of-texas-health-science-center-at-san-antonio"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43290); FY2026 227,851,523 + FY2027 228,049,669; GR 188,132,698 + 188,330,844; GR-D 22,665,782 + 22,665,782; Federal 0 + 0; Other 17,053,043 + 17,053,043",
+   "values": {
+    "all": 455901192,
+    "gf": 376463542,
+    "fed": 0,
+    "oth": 79437650
+   }
+  },
+  {
+   "printed_name": "The University of Texas Rio Grande Valley School of Medicine",
+   "dept_ids": [
+    "tx-the-university-of-texas-rio-grande-valley-school-of-medicine"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43292); FY2026 48,529,259 + FY2027 48,536,606; GR 45,472,192 + 45,479,539; GR-D 1,754,041 + 1,754,041; Federal 0 + 0; Other 1,303,026 + 1,303,026",
+   "values": {
+    "all": 97065865,
+    "gf": 90951731,
+    "fed": 0,
+    "oth": 6114134
+   }
+  },
+  {
+   "printed_name": "The University of Texas M.D. Anderson Cancer Center",
+   "dept_ids": [
+    "tx-the-university-of-texas-m-d-anderson-cancer-center"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43294); FY2026 268,585,701 + FY2027 268,587,592; GR 257,332,950 + 257,334,841; GR-D 816,853 + 816,853; Federal 0 + 0; Other 10,435,898 + 10,435,898",
+   "values": {
+    "all": 537173293,
+    "gf": 514667791,
+    "fed": 0,
+    "oth": 22505502
+   }
+  },
+  {
+   "printed_name": "The University of Texas Health Science Center at Tyler",
+   "dept_ids": [
+    "tx-the-university-of-texas-health-science-center-at-tyler"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43296); FY2026 78,932,713 + FY2027 70,936,307; GR 74,460,128 + 66,463,722; GR-D 1,130,818 + 1,130,818; Federal 0 + 0; Other 3,341,767 + 3,341,767",
+   "values": {
+    "all": 149869020,
+    "gf": 140923850,
+    "fed": 0,
+    "oth": 8945170
+   }
+  },
+  {
+   "printed_name": "The University of Texas at Austin Dell Medical School",
+   "dept_ids": [
+    "tx-the-university-of-texas-at-austin-dell-medical-school"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43298); FY2026 33,588,433 + FY2027 33,628,880; GR 30,919,697 + 30,960,144; GR-D 1,367,313 + 1,367,313; Federal 0 + 0; Other 1,301,423 + 1,301,423",
+   "values": {
+    "all": 67217313,
+    "gf": 61879841,
+    "fed": 0,
+    "oth": 5337472
+   }
+  },
+  {
+   "printed_name": "Texas A&M University System Health Science Center",
+   "dept_ids": [
+    "tx-texas-a-m-university-system-health-science-center"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43300); FY2026 233,629,384 + FY2027 233,769,392; GR 208,594,863 + 208,734,871; GR-D 22,250,763 + 22,250,763; Federal 0 + 0; Other 2,783,758 + 2,783,758",
+   "values": {
+    "all": 467398776,
+    "gf": 417329734,
+    "fed": 0,
+    "oth": 50069042
+   }
+  },
+  {
+   "printed_name": "University of North Texas Health Science Center at Fort Worth",
+   "dept_ids": [
+    "tx-university-of-north-texas-health-science-center-at-fort-worth"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43302); FY2026 139,631,658 + FY2027 138,739,818; GR 125,630,766 + 124,738,926; GR-D 11,006,279 + 11,006,279; Federal 0 + 0; Other 2,994,613 + 2,994,613",
+   "values": {
+    "all": 278371476,
+    "gf": 250369692,
+    "fed": 0,
+    "oth": 28001784
+   }
+  },
+  {
+   "printed_name": "Texas Tech University Health Sciences Center",
+   "dept_ids": [
+    "tx-texas-tech-university-health-sciences-center"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43303); FY2026 182,406,460 + FY2027 181,129,112; GR 162,855,100 + 161,577,752; GR-D 15,862,453 + 15,862,453; Federal 0 + 0; Other 3,688,907 + 3,688,907",
+   "values": {
+    "all": 363535572,
+    "gf": 324432852,
+    "fed": 0,
+    "oth": 39102720
+   }
+  },
+  {
+   "printed_name": "Texas Tech University Health Sciences Center at El Paso",
+   "dept_ids": [
+    "tx-texas-tech-university-health-sciences-center-at-el-paso"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43305); FY2026 89,458,261 + FY2027 87,889,161; GR 81,345,834 + 79,776,734; GR-D 5,360,102 + 5,360,102; Federal 0 + 0; Other 2,752,325 + 2,752,325",
+   "values": {
+    "all": 177347422,
+    "gf": 161122568,
+    "fed": 0,
+    "oth": 16224854
+   }
+  },
+  {
+   "printed_name": "University of Houston College of Medicine",
+   "dept_ids": [
+    "tx-university-of-houston-college-of-medicine"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43306); FY2026 55,859,797 + FY2027 40,869,313; GR 52,866,548 + 37,876,064; GR-D 1,893,249 + 1,893,249; Federal 0 + 0; Other 1,100,000 + 1,100,000",
+   "values": {
+    "all": 96729110,
+    "gf": 90742612,
+    "fed": 0,
+    "oth": 5986498
+   }
+  },
+  {
+   "printed_name": "Sam Houston State University College of Osteopathic Medicine",
+   "dept_ids": [
+    "tx-sam-houston-state-university-college-of-osteopathic-medicine"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43308); FY2026 32,332,670 + FY2027 32,341,745; GR 28,070,855 + 28,079,930; GR-D 3,072,898 + 3,072,898; Federal 0 + 0; Other 1,188,917 + 1,188,917",
+   "values": {
+    "all": 64674415,
+    "gf": 56150785,
+    "fed": 0,
+    "oth": 8523630
+   }
+  },
+  {
+   "printed_name": "Public Community/Junior Colleges",
+   "dept_ids": [
+    "tx-public-community-junior-colleges"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43309); FY2026 1,276,922,973 + FY2027 1,181,465,877; GR 1,276,922,973 + 1,181,465,877; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 2458388850,
+    "gf": 2458388850,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College System Administration",
+   "dept_ids": [
+    "tx-texas-state-technical-college-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43311); FY2026 3,064,043 + FY2027 55,065,516; GR 3,043,001 + 55,043,001; GR-D 21,042 + 22,515; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 58129559,
+    "gf": 58086002,
+    "fed": 0,
+    "oth": 43557
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - Harlingen",
+   "dept_ids": [
+    "tx-texas-state-technical-college-harlingen"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43312); FY2026 38,399,733 + FY2027 38,629,440; GR 36,017,344 + 35,998,535; GR-D 2,382,389 + 2,630,905; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 77029173,
+    "gf": 72015879,
+    "fed": 0,
+    "oth": 5013294
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - West Texas",
+   "dept_ids": [
+    "tx-texas-state-technical-college-west-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43313); FY2026 24,107,569 + FY2027 24,203,230; GR 23,136,988 + 23,131,509; GR-D 970,581 + 1,071,721; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 48310799,
+    "gf": 46268497,
+    "fed": 0,
+    "oth": 2042302
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - Marshall",
+   "dept_ids": [
+    "tx-texas-state-technical-college-marshall"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43314); FY2026 14,230,120 + FY2027 14,275,321; GR 13,763,970 + 13,760,937; GR-D 466,150 + 514,384; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 28505441,
+    "gf": 27524907,
+    "fed": 0,
+    "oth": 980534
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - Waco",
+   "dept_ids": [
+    "tx-texas-state-technical-college-waco"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43315); FY2026 60,403,806 + FY2027 60,787,523; GR 56,379,408 + 56,343,889; GR-D 4,024,398 + 4,443,634; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 121191329,
+    "gf": 112723297,
+    "fed": 0,
+    "oth": 8468032
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - Ft. Bend",
+   "dept_ids": [
+    "tx-texas-state-technical-college-ft-bend"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43316); FY2026 12,794,193 + FY2027 12,845,407; GR 12,265,551 + 12,261,422; GR-D 528,642 + 583,985; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 25639600,
+    "gf": 24526973,
+    "fed": 0,
+    "oth": 1112627
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - North Texas",
+   "dept_ids": [
+    "tx-texas-state-technical-college-north-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43317); FY2026 9,273,055 + FY2027 9,292,447; GR 9,051,534 + 9,047,805; GR-D 221,521 + 244,642; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 18565502,
+    "gf": 18099339,
+    "fed": 0,
+    "oth": 466163
+   }
+  },
+  {
+   "printed_name": "Texas State Technical College - East Williamson County",
+   "dept_ids": [
+    "tx-texas-state-technical-college-east-williamson-county"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43319); FY2026 7,792,452 + FY2027 7,806,856; GR 7,606,478 + 7,600,934; GR-D 185,974 + 205,922; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 15599308,
+    "gf": 15207412,
+    "fed": 0,
+    "oth": 391896
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article III)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-3"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43323); FY2026 82,250,013 + FY2027 89,104,574; GR 54,588,991 + 58,565,791; GR-D 61,149 + 61,453; Federal 12,025,712 + 12,801,663; Other 15,574,161 + 17,675,667",
+   "values": {
+    "all": 171354587,
+    "gf": 113154782,
+    "fed": 24827375,
+    "oth": 33372430
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article III)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-3"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43324); FY2026 537,359,204 + FY2027 561,384,291; GR 453,263,710 + 473,078,489; GR-D 65,619,352 + 69,291,515; Federal 6,058,087 + 6,205,132; Other 12,418,055 + 12,809,155",
+   "values": {
+    "all": 1098743495,
+    "gf": 926342199,
+    "fed": 12263219,
+    "oth": 160138077
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article III)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments-3"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43328); FY2026 3,415,898 + FY2027 3,203,238; GR 3,415,898 + 3,203,238; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 6619136,
+    "gf": 6619136,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article III)",
+   "dept_ids": [
+    "tx-lease-payments-3"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43329); FY2026 4,302,734 + FY2027 4,626,630; GR 4,302,734 + 4,626,630; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 8929364,
+    "gf": 8929364,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Special Provisions Relating to Components of Texas State Technical College, Contingency Appropriations",
+   "dept_ids": [
+    "tx-texas-state-technical-college-system-administration"
+   ],
+   "locator": "SB 1 Recapitulation - Article III, All Funds p. III-325/III-326 (txt line 43335); FY2026 850,000,000 + FY2027 0; GR 850,000,000 + 0; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 850000000,
+    "gf": 850000000,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Supreme Court of Texas",
+   "dept_ids": [
+    "tx-supreme-court-of-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46845); FY2026 59,447,498 + FY2027 47,974,000; GR 27,055,100 + 25,601,602; GR-D 10,000,000 + 0; Federal 1,948,411 + 1,928,411; Other 20,443,987 + 20,443,987",
+   "values": {
+    "all": 107421498,
+    "gf": 52656702,
+    "fed": 3876822,
+    "oth": 50887974
+   }
+  },
+  {
+   "printed_name": "Court of Criminal Appeals",
+   "dept_ids": [
+    "tx-court-of-criminal-appeals"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46846); FY2026 23,480,512 + FY2027 23,480,513; GR 10,016,761 + 10,016,762; GR-D 13,096,000 + 13,096,000; Federal 0 + 0; Other 367,751 + 367,751",
+   "values": {
+    "all": 46961025,
+    "gf": 20033523,
+    "fed": 0,
+    "oth": 26927502
+   }
+  },
+  {
+   "printed_name": "First Court of Appeals District, Houston",
+   "dept_ids": [
+    "tx-first-court-of-appeals-district-houston"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46847); FY2026 6,499,618 + FY2027 6,499,618; GR 6,171,568 + 6,171,568; GR-D 0 + 0; Federal 0 + 0; Other 328,050 + 328,050",
+   "values": {
+    "all": 12999236,
+    "gf": 12343136,
+    "fed": 0,
+    "oth": 656100
+   }
+  },
+  {
+   "printed_name": "Second Court of Appeals District, Fort Worth",
+   "dept_ids": [
+    "tx-second-court-of-appeals-district-fort-worth"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46848); FY2026 5,282,001 + FY2027 5,282,001; GR 5,007,951 + 5,007,951; GR-D 0 + 0; Federal 0 + 0; Other 274,050 + 274,050",
+   "values": {
+    "all": 10564002,
+    "gf": 10015902,
+    "fed": 0,
+    "oth": 548100
+   }
+  },
+  {
+   "printed_name": "Third Court of Appeals District, Austin",
+   "dept_ids": [
+    "tx-third-court-of-appeals-district-austin"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46849); FY2026 4,508,795 + FY2027 4,508,795; GR 4,278,895 + 4,278,895; GR-D 0 + 0; Federal 0 + 0; Other 229,900 + 229,900",
+   "values": {
+    "all": 9017590,
+    "gf": 8557790,
+    "fed": 0,
+    "oth": 459800
+   }
+  },
+  {
+   "printed_name": "Fourth Court of Appeals District, San Antonio",
+   "dept_ids": [
+    "tx-fourth-court-of-appeals-district-san-antonio"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46850); FY2026 5,576,758 + FY2027 5,547,584; GR 5,310,708 + 5,281,534; GR-D 0 + 0; Federal 0 + 0; Other 266,050 + 266,050",
+   "values": {
+    "all": 11124342,
+    "gf": 10592242,
+    "fed": 0,
+    "oth": 532100
+   }
+  },
+  {
+   "printed_name": "Fifth Court of Appeals District, Dallas",
+   "dept_ids": [
+    "tx-fifth-court-of-appeals-district-dallas"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46851); FY2026 9,162,173 + FY2027 9,389,126; GR 8,671,223 + 8,898,176; GR-D 0 + 0; Federal 0 + 0; Other 490,950 + 490,950",
+   "values": {
+    "all": 18551299,
+    "gf": 17569399,
+    "fed": 0,
+    "oth": 981900
+   }
+  },
+  {
+   "printed_name": "Sixth Court of Appeals District, Texarkana",
+   "dept_ids": [
+    "tx-sixth-court-of-appeals-district-texarkana"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46852); FY2026 2,252,188 + FY2027 2,297,264; GR 2,157,738 + 2,202,814; GR-D 0 + 0; Federal 0 + 0; Other 94,450 + 94,450",
+   "values": {
+    "all": 4549452,
+    "gf": 4360552,
+    "fed": 0,
+    "oth": 188900
+   }
+  },
+  {
+   "printed_name": "Seventh Court of Appeals District, Amarillo",
+   "dept_ids": [
+    "tx-seventh-court-of-appeals-district-amarillo"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46853); FY2026 2,964,912 + FY2027 2,964,913; GR 2,836,312 + 2,836,313; GR-D 0 + 0; Federal 0 + 0; Other 128,600 + 128,600",
+   "values": {
+    "all": 5929825,
+    "gf": 5672625,
+    "fed": 0,
+    "oth": 257200
+   }
+  },
+  {
+   "printed_name": "Eighth Court of Appeals District, El Paso",
+   "dept_ids": [
+    "tx-eighth-court-of-appeals-district-el-paso"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46854); FY2026 2,398,772 + FY2027 2,398,771; GR 2,300,322 + 2,300,321; GR-D 0 + 0; Federal 0 + 0; Other 98,450 + 98,450",
+   "values": {
+    "all": 4797543,
+    "gf": 4600643,
+    "fed": 0,
+    "oth": 196900
+   }
+  },
+  {
+   "printed_name": "Ninth Court of Appeals District, Beaumont",
+   "dept_ids": [
+    "tx-ninth-court-of-appeals-district-beaumont"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46855); FY2026 3,081,716 + FY2027 3,081,716; GR 2,951,116 + 2,951,116; GR-D 0 + 0; Federal 0 + 0; Other 130,600 + 130,600",
+   "values": {
+    "all": 6163432,
+    "gf": 5902232,
+    "fed": 0,
+    "oth": 261200
+   }
+  },
+  {
+   "printed_name": "Tenth Court of Appeals District, Waco",
+   "dept_ids": [
+    "tx-tenth-court-of-appeals-district-waco"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46856); FY2026 2,363,714 + FY2027 2,363,716; GR 2,266,264 + 2,266,266; GR-D 0 + 0; Federal 0 + 0; Other 97,450 + 97,450",
+   "values": {
+    "all": 4727430,
+    "gf": 4532530,
+    "fed": 0,
+    "oth": 194900
+   }
+  },
+  {
+   "printed_name": "Eleventh Court of Appeals District, Eastland",
+   "dept_ids": [
+    "tx-eleventh-court-of-appeals-district-eastland"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46857); FY2026 2,332,581 + FY2027 2,332,581; GR 2,236,131 + 2,236,131; GR-D 0 + 0; Federal 0 + 0; Other 96,450 + 96,450",
+   "values": {
+    "all": 4665162,
+    "gf": 4472262,
+    "fed": 0,
+    "oth": 192900
+   }
+  },
+  {
+   "printed_name": "Twelfth Court of Appeals District, Tyler",
+   "dept_ids": [
+    "tx-twelfth-court-of-appeals-district-tyler"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46858); FY2026 2,357,571 + FY2027 2,357,571; GR 2,261,121 + 2,261,121; GR-D 0 + 0; Federal 0 + 0; Other 96,450 + 96,450",
+   "values": {
+    "all": 4715142,
+    "gf": 4522242,
+    "fed": 0,
+    "oth": 192900
+   }
+  },
+  {
+   "printed_name": "Thirteenth Court of Appeals District, Corpus Christi-Edinburg",
+   "dept_ids": [
+    "tx-thirteenth-court-of-appeals-district-corpus-christi-edinburg"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46860); FY2026 4,503,126 + FY2027 4,503,125; GR 4,273,632 + 4,273,631; GR-D 0 + 0; Federal 0 + 0; Other 229,494 + 229,494",
+   "values": {
+    "all": 9006251,
+    "gf": 8547263,
+    "fed": 0,
+    "oth": 458988
+   }
+  },
+  {
+   "printed_name": "Fourteenth Court of Appeals District, Houston",
+   "dept_ids": [
+    "tx-fourteenth-court-of-appeals-district-houston"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46861); FY2026 6,767,462 + FY2027 6,789,483; GR 6,315,569 + 6,337,590; GR-D 0 + 0; Federal 0 + 0; Other 451,893 + 451,893",
+   "values": {
+    "all": 13556945,
+    "gf": 12653159,
+    "fed": 0,
+    "oth": 903786
+   }
+  },
+  {
+   "printed_name": "Fifteenth Court of Appeals District, Austin",
+   "dept_ids": [
+    "tx-fifteenth-court-of-appeals-district-austin"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46862); FY2026 3,954,709 + FY2027 2,926,265; GR 3,954,709 + 2,926,265; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 6880974,
+    "gf": 6880974,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Office of Court Administration, Texas Judicial Council",
+   "dept_ids": [
+    "tx-office-of-court-administration-texas-judicial-council"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46864); FY2026 210,641,716 + FY2027 171,978,509; GR 117,704,018 + 78,226,112; GR-D 84,222,202 + 84,960,579; Federal 0 + 0; Other 8,715,496 + 8,791,818",
+   "values": {
+    "all": 382620225,
+    "gf": 195930130,
+    "fed": 0,
+    "oth": 186690095
+   }
+  },
+  {
+   "printed_name": "Office of Capital and Forensic Writs",
+   "dept_ids": [
+    "tx-office-of-capital-and-forensic-writs"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46865); FY2026 4,374,154 + FY2027 4,339,955; GR 4,374,154 + 4,339,955; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 8714109,
+    "gf": 8714109,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Office of the State Prosecuting Attorney",
+   "dept_ids": [
+    "tx-office-of-the-state-prosecuting-attorney"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46866); FY2026 734,204 + FY2027 731,085; GR 711,704 + 708,585; GR-D 0 + 0; Federal 0 + 0; Other 22,500 + 22,500",
+   "values": {
+    "all": 1465289,
+    "gf": 1420289,
+    "fed": 0,
+    "oth": 45000
+   }
+  },
+  {
+   "printed_name": "State Law Library",
+   "dept_ids": [
+    "tx-state-law-library"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46867); FY2026 1,595,087 + FY2027 1,545,088; GR 1,588,087 + 1,538,088; GR-D 0 + 0; Federal 0 + 0; Other 7,000 + 7,000",
+   "values": {
+    "all": 3140175,
+    "gf": 3126175,
+    "fed": 0,
+    "oth": 14000
+   }
+  },
+  {
+   "printed_name": "State Commission on Judicial Conduct",
+   "dept_ids": [
+    "tx-state-commission-on-judicial-conduct"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46868); FY2026 2,359,492 + FY2027 2,331,212; GR 2,359,492 + 2,331,212; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 4690704,
+    "gf": 4690704,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Judiciary Section, Comptroller's Department",
+   "dept_ids": [
+    "tx-judiciary-section-comptroller-s-department"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46869); FY2026 242,109,959 + FY2027 242,070,858; GR 170,243,042 + 170,203,941; GR-D 0 + 0; Federal 0 + 0; Other 71,866,917 + 71,866,917",
+   "values": {
+    "all": 484180817,
+    "gf": 340446983,
+    "fed": 0,
+    "oth": 143733834
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article IV)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-4"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46873); FY2026 151,293,607 + FY2027 79,073,788; GR 144,650,652 + 72,413,653; GR-D 218,817 + 235,997; Federal 0 + 0; Other 6,424,138 + 6,424,138",
+   "values": {
+    "all": 230367395,
+    "gf": 217064305,
+    "fed": 0,
+    "oth": 13303090
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article IV)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-4"
+   ],
+   "locator": "SB 1 Recapitulation - Article IV, All Funds p. IV-49 (txt line 46874); FY2026 16,798,252 + FY2027 17,293,008; GR 16,626,359 + 17,117,876; GR-D 152,841 + 155,902; Federal 19,052 + 19,230; Other 0 + 0",
+   "values": {
+    "all": 34091260,
+    "gf": 33744235,
+    "fed": 38282,
+    "oth": 308743
+   }
+  },
+  {
+   "printed_name": "Alcoholic Beverage Commission",
+   "dept_ids": [
+    "tx-alcoholic-beverage-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51932); FY2026 60,389,643 + FY2027 60,389,644; GR 59,889,643 + 59,889,644; GR-D 0 + 0; Federal 400,000 + 400,000; Other 100,000 + 100,000",
+   "values": {
+    "all": 120779287,
+    "gf": 119779287,
+    "fed": 800000,
+    "oth": 200000
+   }
+  },
+  {
+   "printed_name": "Department of Criminal Justice",
+   "dept_ids": [
+    "tx-department-of-criminal-justice"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51933); FY2026 4,936,113,132 + FY2027 4,816,512,494; GR 4,855,039,737 + 4,735,471,681; GR-D 726,777 + 726,778; Federal 9,284,222 + 9,251,640; Other 71,062,396 + 71,062,395",
+   "values": {
+    "all": 9752625626,
+    "gf": 9590511418,
+    "fed": 18535862,
+    "oth": 143578346
+   }
+  },
+  {
+   "printed_name": "Commission on Fire Protection",
+   "dept_ids": [
+    "tx-commission-on-fire-protection"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51934); FY2026 4,448,731 + FY2027 3,428,730; GR 4,223,731 + 3,203,730; GR-D 0 + 0; Federal 0 + 0; Other 225,000 + 225,000",
+   "values": {
+    "all": 7877461,
+    "gf": 7427461,
+    "fed": 0,
+    "oth": 450000
+   }
+  },
+  {
+   "printed_name": "Commission on Jail Standards",
+   "dept_ids": [
+    "tx-commission-on-jail-standards"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51935); FY2026 2,319,867 + FY2027 2,069,867; GR 2,318,442 + 2,068,442; GR-D 0 + 0; Federal 0 + 0; Other 1,425 + 1,425",
+   "values": {
+    "all": 4389734,
+    "gf": 4386884,
+    "fed": 0,
+    "oth": 2850
+   }
+  },
+  {
+   "printed_name": "Juvenile Justice Department",
+   "dept_ids": [
+    "tx-juvenile-justice-department"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51936); FY2026 482,748,473 + FY2027 471,953,554; GR 459,132,930 + 448,338,011; GR-D 0 + 0; Federal 7,838,159 + 7,838,159; Other 15,777,384 + 15,777,384",
+   "values": {
+    "all": 954702027,
+    "gf": 907470941,
+    "fed": 15676318,
+    "oth": 31554768
+   }
+  },
+  {
+   "printed_name": "Commission on Law Enforcement",
+   "dept_ids": [
+    "tx-commission-on-law-enforcement"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51937); FY2026 20,643,648 + FY2027 18,810,311; GR 19,866,138 + 18,075,311; GR-D 3,510 + 2,000; Federal 0 + 0; Other 774,000 + 733,000",
+   "values": {
+    "all": 39453959,
+    "gf": 37941449,
+    "fed": 0,
+    "oth": 1512510
+   }
+  },
+  {
+   "printed_name": "Military Department",
+   "dept_ids": [
+    "tx-military-department"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51938); FY2026 1,045,582,742 + FY2027 1,037,499,626; GR 962,447,479 + 955,292,007; GR-D 0 + 0; Federal 71,986,763 + 71,059,119; Other 11,148,500 + 11,148,500",
+   "values": {
+    "all": 2083082368,
+    "gf": 1917739486,
+    "fed": 143045882,
+    "oth": 22297000
+   }
+  },
+  {
+   "printed_name": "Department of Public Safety",
+   "dept_ids": [
+    "tx-department-of-public-safety"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51939); FY2026 2,047,764,814 + FY2027 1,743,107,254; GR 1,909,891,227 + 1,628,395,382; GR-D 12,516,431 + 12,605,879; Federal 56,775,681 + 33,672,742; Other 68,581,475 + 68,433,251",
+   "values": {
+    "all": 3790872068,
+    "gf": 3538286609,
+    "fed": 90448423,
+    "oth": 162137036
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article V)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-5"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51943); FY2026 1,234,483,073 + FY2027 1,291,951,318; GR 1,209,076,339 + 1,261,705,045; GR-D 3,499,407 + 3,687,585; Federal 21,907,327 + 26,558,688; Other 0 + 0",
+   "values": {
+    "all": 2526434391,
+    "gf": 2470781384,
+    "fed": 48466015,
+    "oth": 7186992
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article V)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-5"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51944); FY2026 311,425,554 + FY2027 313,235,833; GR 305,968,706 + 306,440,974; GR-D 606,648 + 610,945; Federal 4,850,200 + 6,183,914; Other 0 + 0",
+   "values": {
+    "all": 624661387,
+    "gf": 612409680,
+    "fed": 11034114,
+    "oth": 1217593
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article V)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments-4"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51948); FY2026 39,851,746 + FY2027 36,749,915; GR 39,851,746 + 36,749,915; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 76601661,
+    "gf": 76601661,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article V)",
+   "dept_ids": [
+    "tx-lease-payments-4"
+   ],
+   "locator": "SB 1 Recapitulation - Article V, All Funds p. V-72 (txt line 51949); FY2026 2,587,497 + FY2027 2,782,276; GR 2,587,497 + 2,782,276; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 5369773,
+    "gf": 5369773,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Department of Agriculture",
+   "dept_ids": [
+    "tx-department-of-agriculture"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58035); FY2026 1,016,406,750 + FY2027 911,073,945; GR 89,939,513 + 79,942,287; GR-D 2,629,621 + 2,629,621; Federal 813,534,248 + 818,208,670; Other 110,303,368 + 10,293,367",
+   "values": {
+    "all": 1927480695,
+    "gf": 169881800,
+    "fed": 1631742918,
+    "oth": 125855977
+   }
+  },
+  {
+   "printed_name": "Animal Health Commission",
+   "dept_ids": [
+    "tx-animal-health-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58036); FY2026 22,836,275 + FY2027 21,102,475; GR 21,069,553 + 19,335,753; GR-D 0 + 0; Federal 1,766,722 + 1,766,722; Other 0 + 0",
+   "values": {
+    "all": 43938750,
+    "gf": 40405306,
+    "fed": 3533444,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Commission on Environmental Quality",
+   "dept_ids": [
+    "tx-commission-on-environmental-quality"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58037); FY2026 476,726,993 + FY2027 444,430,253; GR 24,355,410 + 21,862,512; GR-D 331,698,958 + 319,253,895; Federal 94,587,817 + 86,896,862; Other 26,084,808 + 16,416,984",
+   "values": {
+    "all": 921157246,
+    "gf": 46217922,
+    "fed": 181484679,
+    "oth": 693454645
+   }
+  },
+  {
+   "printed_name": "General Land Office and Veterans' Land Board",
+   "dept_ids": [
+    "tx-general-land-office-and-veterans-land-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58038); FY2026 1,279,467,863 + FY2027 1,155,089,569; GR 36,753,924 + 15,378,862; GR-D 51,063,589 + 51,074,639; Federal 748,332,191 + 770,362,307; Other 443,318,159 + 318,273,761",
+   "values": {
+    "all": 2434557432,
+    "gf": 52132786,
+    "fed": 1518694498,
+    "oth": 863730148
+   }
+  },
+  {
+   "printed_name": "Low-level Radioactive Waste Disposal Compact Commission",
+   "dept_ids": [
+    "tx-low-level-radioactive-waste-disposal-compact-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58040); FY2026 493,227 + FY2027 493,227; GR 0 + 0; GR-D 493,227 + 493,227; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 986454,
+    "gf": 0,
+    "fed": 0,
+    "oth": 986454
+   }
+  },
+  {
+   "printed_name": "Parks and Wildlife Department",
+   "dept_ids": [
+    "tx-parks-and-wildlife-department"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58041); FY2026 576,354,275 + FY2027 537,038,066; GR 336,205,226 + 298,889,017; GR-D 170,745,753 + 168,745,753; Federal 64,488,438 + 64,488,438; Other 4,914,858 + 4,914,858",
+   "values": {
+    "all": 1113392341,
+    "gf": 635094243,
+    "fed": 128976876,
+    "oth": 349321222
+   }
+  },
+  {
+   "printed_name": "Railroad Commission",
+   "dept_ids": [
+    "tx-railroad-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58042); FY2026 234,096,518 + FY2027 227,427,068; GR 97,409,638 + 97,340,188; GR-D 80,210,588 + 73,610,588; Federal 54,314,292 + 54,314,292; Other 2,162,000 + 2,162,000",
+   "values": {
+    "all": 461523586,
+    "gf": 194749826,
+    "fed": 108628584,
+    "oth": 158145176
+   }
+  },
+  {
+   "printed_name": "Soil and Water Conservation Board",
+   "dept_ids": [
+    "tx-soil-and-water-conservation-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58043); FY2026 82,255,837 + FY2027 82,210,837; GR 45,606,025 + 45,561,025; GR-D 0 + 0; Federal 36,644,312 + 36,644,312; Other 5,500 + 5,500",
+   "values": {
+    "all": 164466674,
+    "gf": 91167050,
+    "fed": 73288624,
+    "oth": 11000
+   }
+  },
+  {
+   "printed_name": "Water Development Board",
+   "dept_ids": [
+    "tx-water-development-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58044); FY2026 231,369,563 + FY2027 223,923,451; GR 101,450,944 + 96,429,251; GR-D 0 + 0; Federal 50,986,568 + 50,986,568; Other 78,932,051 + 76,507,632",
+   "values": {
+    "all": 455293014,
+    "gf": 197880195,
+    "fed": 101973136,
+    "oth": 155439683
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article VI)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-6"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58048); FY2026 215,928,711 + FY2027 232,401,969; GR 59,336,958 + 63,896,037; GR-D 113,034,748 + 121,815,938; Federal 33,718,211 + 36,280,328; Other 9,838,794 + 10,409,666",
+   "values": {
+    "all": 448330680,
+    "gf": 123232995,
+    "fed": 69998539,
+    "oth": 255099146
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article VI)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-6"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58049); FY2026 56,388,226 + FY2027 56,815,033; GR 15,200,367 + 15,335,861; GR-D 29,568,677 + 29,792,286; Federal 8,590,026 + 8,633,235; Other 3,029,156 + 3,053,651",
+   "values": {
+    "all": 113203259,
+    "gf": 30536228,
+    "fed": 17223261,
+    "oth": 65443770
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article VI)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments-5"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58053); FY2026 9,835,569 + FY2027 9,771,878; GR 8,770,385 + 8,410,103; GR-D 0 + 0; Federal 0 + 0; Other 1,065,184 + 1,361,775",
+   "values": {
+    "all": 19607447,
+    "gf": 17180488,
+    "fed": 0,
+    "oth": 2426959
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article VI)",
+   "dept_ids": [
+    "tx-lease-payments-5"
+   ],
+   "locator": "SB 1 Recapitulation - Article VI, All Funds p. VI-86 (txt line 58054); FY2026 133,516 + FY2027 143,566; GR 133,516 + 143,566; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 277082,
+    "gf": 277082,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Department of Housing and Community Affairs",
+   "dept_ids": [
+    "tx-department-of-housing-and-community-affairs"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61753); FY2026 488,025,349 + FY2027 424,053,047; GR 15,168,438 + 15,042,195; GR-D 0 + 0; Federal 441,976,613 + 379,338,925; Other 30,880,298 + 29,671,927",
+   "values": {
+    "all": 912078396,
+    "gf": 30210633,
+    "fed": 821315538,
+    "oth": 60552225
+   }
+  },
+  {
+   "printed_name": "Department of Motor Vehicles",
+   "dept_ids": [
+    "tx-department-of-motor-vehicles"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61754); FY2026 275,536,446 + FY2027 267,318,602; GR 51,033,262 + 51,645,864; GR-D 0 + 0; Federal 0 + 0; Other 224,503,184 + 215,672,738",
+   "values": {
+    "all": 542855048,
+    "gf": 102679126,
+    "fed": 0,
+    "oth": 440175922
+   }
+  },
+  {
+   "printed_name": "Department of Transportation",
+   "dept_ids": [
+    "tx-department-of-transportation"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61755); FY2026 21,200,203,979 + FY2027 18,724,105,535; GR 124,885,000 + 48,885,000; GR-D 730,218 + 730,218; Federal 6,272,486,262 + 5,798,882,182; Other 14,802,102,499 + 12,875,608,135",
+   "values": {
+    "all": 39924309514,
+    "gf": 173770000,
+    "fed": 12071368444,
+    "oth": 27679171070
+   }
+  },
+  {
+   "printed_name": "Texas Workforce Commission",
+   "dept_ids": [
+    "tx-texas-workforce-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61756); FY2026 2,994,563,884 + FY2027 3,089,074,217; GR 307,314,490 + 307,708,008; GR-D 14,498,668 + 14,591,186; Federal 2,581,506,266 + 2,671,521,859; Other 91,244,460 + 95,253,164",
+   "values": {
+    "all": 6083638101,
+    "gf": 615022498,
+    "fed": 5253028125,
+    "oth": 215587478
+   }
+  },
+  {
+   "printed_name": "Reimbursements to the Unemployment Compensation Benefit Account",
+   "dept_ids": [
+    "tx-reimbursements-to-the-unemployment-compensation-benefit-account"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61758); FY2026 15,103,947 + FY2027 15,131,700; GR 0 + 0; GR-D 4,078,315 + 4,085,809; Federal 0 + 0; Other 11,025,632 + 11,045,891",
+   "values": {
+    "all": 30235647,
+    "gf": 0,
+    "fed": 0,
+    "oth": 30235647
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article VII)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-7"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61762); FY2026 466,530,528 + FY2027 504,795,145; GR 8,726,695 + 9,705,527; GR-D 476,707 + 863,093; Federal 93,492,647 + 101,121,343; Other 363,834,479 + 393,105,182",
+   "values": {
+    "all": 971325673,
+    "gf": 18432222,
+    "fed": 194613990,
+    "oth": 758279461
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article VII)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-7"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61763); FY2026 107,887,608 + FY2027 108,767,068; GR 4,276,106 + 4,309,371; GR-D 260,395 + 262,750; Federal 18,084,964 + 18,236,058; Other 85,266,143 + 85,958,889",
+   "values": {
+    "all": 216654676,
+    "gf": 8585477,
+    "fed": 36321022,
+    "oth": 171748177
+   }
+  },
+  {
+   "printed_name": "Bond Debt Service Payments (Article VII)",
+   "dept_ids": [
+    "tx-bond-debt-service-payments-6"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61767); FY2026 6,241,892 + FY2027 5,549,253; GR 6,241,892 + 5,549,253; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 11791145,
+    "gf": 11791145,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article VII)",
+   "dept_ids": [
+    "tx-lease-payments-6"
+   ],
+   "locator": "SB 1 Recapitulation - Article VII, All Funds p. VII-54 (txt line 61768); FY2026 561,852 + FY2027 604,147; GR 561,852 + 604,147; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 1165999,
+    "gf": 1165999,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "State Office of Administrative Hearings",
+   "dept_ids": [
+    "tx-state-office-of-administrative-hearings"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66927); FY2026 12,916,767 + FY2027 12,911,317; GR 8,359,152 + 8,353,702; GR-D 0 + 0; Federal 0 + 0; Other 4,557,615 + 4,557,615",
+   "values": {
+    "all": 25828084,
+    "gf": 16712854,
+    "fed": 0,
+    "oth": 9115230
+   }
+  },
+  {
+   "printed_name": "Behavioral Health Executive Council",
+   "dept_ids": [
+    "tx-behavioral-health-executive-council"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66928); FY2026 6,340,155 + FY2027 6,017,086; GR 5,164,155 + 4,841,086; GR-D 0 + 0; Federal 0 + 0; Other 1,176,000 + 1,176,000",
+   "values": {
+    "all": 12357241,
+    "gf": 10005241,
+    "fed": 0,
+    "oth": 2352000
+   }
+  },
+  {
+   "printed_name": "Board of Chiropractic Examiners",
+   "dept_ids": [
+    "tx-board-of-chiropractic-examiners"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66929); FY2026 1,252,218 + FY2027 1,242,218; GR 1,152,718 + 1,142,718; GR-D 0 + 0; Federal 0 + 0; Other 99,500 + 99,500",
+   "values": {
+    "all": 2494436,
+    "gf": 2295436,
+    "fed": 0,
+    "oth": 199000
+   }
+  },
+  {
+   "printed_name": "Texas State Board of Dental Examiners",
+   "dept_ids": [
+    "tx-texas-state-board-of-dental-examiners"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66930); FY2026 5,191,435 + FY2027 5,201,175; GR 4,932,935 + 4,942,675; GR-D 0 + 0; Federal 0 + 0; Other 258,500 + 258,500",
+   "values": {
+    "all": 10392610,
+    "gf": 9875610,
+    "fed": 0,
+    "oth": 517000
+   }
+  },
+  {
+   "printed_name": "Funeral Service Commission",
+   "dept_ids": [
+    "tx-funeral-service-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66931); FY2026 2,147,569 + FY2027 2,185,680; GR 2,060,469 + 2,098,580; GR-D 0 + 0; Federal 0 + 0; Other 87,100 + 87,100",
+   "values": {
+    "all": 4333249,
+    "gf": 4159049,
+    "fed": 0,
+    "oth": 174200
+   }
+  },
+  {
+   "printed_name": "Board of Professional Geoscientists",
+   "dept_ids": [
+    "tx-board-of-professional-geoscientists"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66932); FY2026 694,039 + FY2027 743,097; GR 694,039 + 743,097; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 1437136,
+    "gf": 1437136,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Health Professions Council",
+   "dept_ids": [
+    "tx-health-professions-council"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66933); FY2026 2,186,737 + FY2027 2,361,244; GR 266,307 + 437,172; GR-D 0 + 0; Federal 0 + 0; Other 1,920,430 + 1,924,072",
+   "values": {
+    "all": 4547981,
+    "gf": 703479,
+    "fed": 0,
+    "oth": 3844502
+   }
+  },
+  {
+   "printed_name": "Office of Injured Employee Counsel",
+   "dept_ids": [
+    "tx-office-of-injured-employee-counsel"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66934); FY2026 10,601,692 + FY2027 10,601,693; GR 0 + 0; GR-D 10,601,692 + 10,601,693; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 21203385,
+    "gf": 0,
+    "fed": 0,
+    "oth": 21203385
+   }
+  },
+  {
+   "printed_name": "Department of Insurance",
+   "dept_ids": [
+    "tx-department-of-insurance"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66935); FY2026 138,887,242 + FY2027 138,533,065; GR 276,156 + 276,156; GR-D 129,944,221 + 129,590,044; Federal 2,356,328 + 2,356,328; Other 6,310,537 + 6,310,537",
+   "values": {
+    "all": 277420307,
+    "gf": 552312,
+    "fed": 4712656,
+    "oth": 272155339
+   }
+  },
+  {
+   "printed_name": "Office of Public Insurance Counsel",
+   "dept_ids": [
+    "tx-office-of-public-insurance-counsel"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66936); FY2026 2,311,348 + FY2027 2,208,591; GR 2,119,678 + 2,016,921; GR-D 0 + 0; Federal 0 + 0; Other 191,670 + 191,670",
+   "values": {
+    "all": 4519939,
+    "gf": 4136599,
+    "fed": 0,
+    "oth": 383340
+   }
+  },
+  {
+   "printed_name": "Department of Licensing and Regulation",
+   "dept_ids": [
+    "tx-department-of-licensing-and-regulation"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66937); FY2026 394,120,079 + FY2027 415,639,297; GR 65,077,769 + 64,502,725; GR-D 321,184,564 + 343,278,826; Federal 0 + 0; Other 7,857,746 + 7,857,746",
+   "values": {
+    "all": 809759376,
+    "gf": 129580494,
+    "fed": 0,
+    "oth": 680178882
+   }
+  },
+  {
+   "printed_name": "Texas Medical Board",
+   "dept_ids": [
+    "tx-texas-medical-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66938); FY2026 23,757,955 + FY2027 24,289,470; GR 18,770,096 + 19,279,461; GR-D 4,583,024 + 4,605,174; Federal 0 + 0; Other 404,835 + 404,835",
+   "values": {
+    "all": 48047425,
+    "gf": 38049557,
+    "fed": 0,
+    "oth": 9997868
+   }
+  },
+  {
+   "printed_name": "Texas Board of Nursing",
+   "dept_ids": [
+    "tx-texas-board-of-nursing"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66939); FY2026 17,342,445 + FY2027 17,343,189; GR 13,049,981 + 13,050,725; GR-D 0 + 0; Federal 0 + 0; Other 4,292,464 + 4,292,464",
+   "values": {
+    "all": 34685634,
+    "gf": 26100706,
+    "fed": 0,
+    "oth": 8584928
+   }
+  },
+  {
+   "printed_name": "Optometry Board",
+   "dept_ids": [
+    "tx-optometry-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66940); FY2026 549,474 + FY2027 546,937; GR 541,474 + 538,937; GR-D 0 + 0; Federal 0 + 0; Other 8,000 + 8,000",
+   "values": {
+    "all": 1096411,
+    "gf": 1080411,
+    "fed": 0,
+    "oth": 16000
+   }
+  },
+  {
+   "printed_name": "Board of Pharmacy",
+   "dept_ids": [
+    "tx-board-of-pharmacy"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66941); FY2026 15,491,714 + FY2027 15,470,807; GR 15,277,699 + 15,256,792; GR-D 0 + 0; Federal 0 + 0; Other 214,015 + 214,015",
+   "values": {
+    "all": 30962521,
+    "gf": 30534491,
+    "fed": 0,
+    "oth": 428030
+   }
+  },
+  {
+   "printed_name": "Executive Council of Physical Therapy & Occupational Therapy Examiners",
+   "dept_ids": [
+    "tx-executive-council-of-physical-therapy-occupational-therapy-exami"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66943); FY2026 1,937,816 + FY2027 1,941,145; GR 1,812,816 + 1,816,145; GR-D 0 + 0; Federal 0 + 0; Other 125,000 + 125,000",
+   "values": {
+    "all": 3878961,
+    "gf": 3628961,
+    "fed": 0,
+    "oth": 250000
+   }
+  },
+  {
+   "printed_name": "Board of Plumbing Examiners",
+   "dept_ids": [
+    "tx-board-of-plumbing-examiners"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66944); FY2026 4,580,411 + FY2027 4,552,860; GR 4,555,411 + 4,527,860; GR-D 0 + 0; Federal 0 + 0; Other 25,000 + 25,000",
+   "values": {
+    "all": 9133271,
+    "gf": 9083271,
+    "fed": 0,
+    "oth": 50000
+   }
+  },
+  {
+   "printed_name": "Racing Commission",
+   "dept_ids": [
+    "tx-racing-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66945); FY2026 9,455,182 + FY2027 9,457,826; GR 1,988,194 + 2,020,837; GR-D 4,205,578 + 4,205,579; Federal 0 + 0; Other 3,261,410 + 3,231,410",
+   "values": {
+    "all": 18913008,
+    "gf": 4009031,
+    "fed": 0,
+    "oth": 14903977
+   }
+  },
+  {
+   "printed_name": "Securities Board",
+   "dept_ids": [
+    "tx-securities-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66946); FY2026 9,569,350 + FY2027 9,569,350; GR 9,569,350 + 9,569,350; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 19138700,
+    "gf": 19138700,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Public Utility Commission of Texas",
+   "dept_ids": [
+    "tx-public-utility-commission-of-texas"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66947); FY2026 5,041,846,059 + FY2027 40,577,572; GR 36,293,272 + 35,210,523; GR-D 5,077,787 + 4,892,049; Federal 0 + 0; Other 5,000,475,000 + 475,000",
+   "values": {
+    "all": 5082423631,
+    "gf": 71503795,
+    "fed": 0,
+    "oth": 5010919836
+   }
+  },
+  {
+   "printed_name": "Office of Public Utility Counsel",
+   "dept_ids": [
+    "tx-office-of-public-utility-counsel"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66948); FY2026 5,205,764 + FY2027 5,228,764; GR 4,241,570 + 4,261,570; GR-D 964,194 + 967,194; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 10434528,
+    "gf": 8503140,
+    "fed": 0,
+    "oth": 1931388
+   }
+  },
+  {
+   "printed_name": "Board of Veterinary Medical Examiners",
+   "dept_ids": [
+    "tx-board-of-veterinary-medical-examiners"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66949); FY2026 2,953,352 + FY2027 2,954,632; GR 2,947,825 + 2,949,105; GR-D 0 + 0; Federal 0 + 0; Other 5,527 + 5,527",
+   "values": {
+    "all": 5907984,
+    "gf": 5896930,
+    "fed": 0,
+    "oth": 11054
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article VIII)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-8"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66953); FY2026 76,770,043 + FY2027 82,145,073; GR 35,164,843 + 37,433,626; GR-D 40,288,904 + 43,275,148; Federal 462,981 + 504,899; Other 853,315 + 931,400",
+   "values": {
+    "all": 158915116,
+    "gf": 72598469,
+    "fed": 967880,
+    "oth": 85348767
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article VIII)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-8"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66954); FY2026 20,203,413 + FY2027 20,363,128; GR 10,842,873 + 10,927,585; GR-D 9,203,187 + 9,276,847; Federal 157,353 + 158,696; Other 0 + 0",
+   "values": {
+    "all": 40566541,
+    "gf": 21770458,
+    "fed": 316049,
+    "oth": 18480034
+   }
+  },
+  {
+   "printed_name": "Lease Payments (Article VIII)",
+   "dept_ids": [
+    "tx-lease-payments-7"
+   ],
+   "locator": "SB 1 Recapitulation - Article VIII, All Funds p. VIII-71 (txt line 66958); FY2026 34,050,924 + FY2027 36,614,172; GR 34,050,924 + 36,614,172; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 70665096,
+    "gf": 70665096,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Senate",
+   "dept_ids": [
+    "tx-senate"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76413); FY2026 50,827,698 + FY2027 55,063,340; GR 50,827,698 + 55,063,340; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 105891038,
+    "gf": 105891038,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "House of Representatives",
+   "dept_ids": [
+    "tx-house-of-representatives"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76414); FY2026 63,424,345 + FY2027 71,521,070; GR 63,424,345 + 71,521,070; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 134945415,
+    "gf": 134945415,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Legislative Budget Board",
+   "dept_ids": [
+    "tx-legislative-budget-board"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76415); FY2026 16,454,368 + FY2027 16,454,368; GR 16,454,368 + 16,454,368; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 32908736,
+    "gf": 32908736,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Legislative Council",
+   "dept_ids": [
+    "tx-legislative-council"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76416); FY2026 51,764,063 + FY2027 56,077,735; GR 51,764,063 + 56,077,735; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 107841798,
+    "gf": 107841798,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Commission on Uniform State Laws",
+   "dept_ids": [
+    "tx-commission-on-uniform-state-laws"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76417); FY2026 163,547 + FY2027 163,547; GR 163,547 + 163,547; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 327094,
+    "gf": 327094,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Sunset Advisory Commission",
+   "dept_ids": [
+    "tx-sunset-advisory-commission"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76418); FY2026 3,670,728 + FY2027 3,670,727; GR 3,670,728 + 3,670,727; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 7341455,
+    "gf": 7341455,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "State Auditor's Office",
+   "dept_ids": [
+    "tx-state-auditor-s-office"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76419); FY2026 23,502,791 + FY2027 23,502,791; GR 18,727,791 + 18,727,791; GR-D 0 + 0; Federal 0 + 0; Other 4,775,000 + 4,775,000",
+   "values": {
+    "all": 47005582,
+    "gf": 37455582,
+    "fed": 0,
+    "oth": 9550000
+   }
+  },
+  {
+   "printed_name": "Legislative Reference Library",
+   "dept_ids": [
+    "tx-legislative-reference-library"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76420); FY2026 2,170,075 + FY2027 2,170,075; GR 2,167,650 + 2,167,650; GR-D 0 + 0; Federal 0 + 0; Other 2,425 + 2,425",
+   "values": {
+    "all": 4340150,
+    "gf": 4335300,
+    "fed": 0,
+    "oth": 4850
+   }
+  },
+  {
+   "printed_name": "Retirement and Group Insurance (Article X)",
+   "dept_ids": [
+    "tx-retirement-and-group-insurance-9"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76424); FY2026 41,376,916 + FY2027 44,506,944; GR 41,376,916 + 44,506,944; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 85883860,
+    "gf": 85883860,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Social Security and Benefit Replacement Pay (Article X)",
+   "dept_ids": [
+    "tx-social-security-and-benefit-replacement-pay-9"
+   ],
+   "locator": "SB 1 Recapitulation - Article X, All Funds p. X-12 (txt line 76425); FY2026 11,534,114 + FY2027 11,633,649; GR 11,534,114 + 11,633,649; GR-D 0 + 0; Federal 0 + 0; Other 0 + 0",
+   "values": {
+    "all": 23167763,
+    "gf": 23167763,
+    "fed": 0,
+    "oth": 0
+   }
+  }
+ ],
+ "exempt": []
+}

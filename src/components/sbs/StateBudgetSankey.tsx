@@ -3,7 +3,7 @@ import {
   ChevronDown,
   ChevronUp,
   ExternalLink,
-  GitCompare,
+  SlidersHorizontal,
   Info,
   Search,
 } from "lucide-react";
@@ -21,7 +21,6 @@ import {
   scaleBasis,
 } from "@/config/stateBudgetSankey";
 import SankeyCanvas, {
-  type InspectableNode,
   type ZoomState,
 } from "@/components/sbs/SankeyCanvas";
 import TradeoffDrawer from "@/components/sbs/TradeoffDrawer";
@@ -58,9 +57,6 @@ export default function StateBudgetSankey() {
 
   // Tradeoff workbench state
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [drawerTab, setDrawerTab] = useState<"compare" | "tradeoff">("compare");
-  const [pinnedItems, setPinnedItems] = useState<InspectableNode[]>([]);
-  const [pinLimitMsg, setPinLimitMsg] = useState(false);
   const [tradeoffTargetDeptId, setTradeoffTargetDeptId] = useState<string>("");
 
   // Notes / caveats disclosure
@@ -103,8 +99,6 @@ export default function StateBudgetSankey() {
     setActiveAbbr(abbr);
     setZoom({ level: "statewide" });
     setHighlightedLineId(null);
-    setPinnedItems([]);
-    setPinLimitMsg(false);
     setTradeoffTargetDeptId("");
     setQuickQuery("");
     setActiveSearchIdx(0);
@@ -199,46 +193,11 @@ export default function StateBudgetSankey() {
     topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  // Toggle used by the Sankey Inspector button ("Pin to Compare" / "Pinned to Compare")
-  const handleTogglePin = (node: InspectableNode) => {
-    setPinnedItems((prev) => {
-      if (prev.some((x) => x.id === node.id)) {
-        setPinLimitMsg(false);
-        return prev.filter((x) => x.id !== node.id);
-      }
-      if (prev.length >= 4) {
-        setPinLimitMsg(true);
-        return prev;
-      }
-      setPinLimitMsg(false);
-      return [...prev, node];
-    });
-    setDrawerTab("compare");
-    setDrawerOpen(true);
-  };
-
-  // Non-toggling add used by presets and "Add to compare" dropdown (never unpins or silently evicts)
-  const handleAddPin = (node: InspectableNode) => {
-    setPinnedItems((prev) => {
-      if (prev.some((x) => x.id === node.id)) return prev;
-      if (prev.length >= 4) {
-        setPinLimitMsg(true);
-        return prev;
-      }
-      setPinLimitMsg(false);
-      return [...prev, node];
-    });
-    setDrawerTab("compare");
-    setDrawerOpen(true);
-  };
-
   const handleModelTradeoff = (deptId: string) => {
     setTradeoffTargetDeptId(deptId);
-    setDrawerTab("tradeoff");
     setDrawerOpen(true);
   };
 
-  const pinnedIds = useMemo(() => new Set(pinnedItems.map((p) => p.id)), [pinnedItems]);
 
   const groupedStates = useMemo(() => {
     if (!indexData) return [];
@@ -538,17 +497,8 @@ export default function StateBudgetSankey() {
                 : "border-slate-300 bg-white text-charcoal hover:border-cobalt hover:text-cobalt"
             }`}
           >
-            <GitCompare className="h-3.5 w-3.5" />
-            Compare &amp; Tradeoffs
-            {pinnedItems.length > 0 && (
-              <span
-                className={`rounded-full px-1.5 py-0.2 text-[10px] ${
-                  drawerOpen ? "bg-white/20 text-white" : "bg-cobalt/10 text-cobalt"
-                }`}
-              >
-                {pinnedItems.length}
-              </span>
-            )}
+            <SlidersHorizontal className="h-3.5 w-3.5" />
+            GF Tradeoffs
           </button>
         </div>
       </div>
@@ -573,10 +523,8 @@ export default function StateBudgetSankey() {
             setHighlightedLineId(null);
           }}
           highlightedLineId={highlightedLineId}
-          onPinCompare={handleTogglePin}
           onModelTradeoff={handleModelTradeoff}
           onResetLens={() => setLens("all_funds")}
-          pinnedIds={pinnedIds}
         />
       </div>
 
@@ -634,19 +582,6 @@ export default function StateBudgetSankey() {
         <TradeoffDrawer
           stateData={stateData}
           basis={basis}
-          activeTab={drawerTab}
-          onTabChange={setDrawerTab}
-          pinnedItems={pinnedItems}
-          pinLimitMsg={pinLimitMsg}
-          onAddPin={handleAddPin}
-          onRemovePin={(id) => {
-            setPinLimitMsg(false);
-            setPinnedItems((prev) => prev.filter((x) => x.id !== id));
-          }}
-          onClearPins={() => {
-            setPinLimitMsg(false);
-            setPinnedItems([]);
-          }}
           tradeoffTargetDeptId={tradeoffTargetDeptId}
           onTargetDeptChange={setTradeoffTargetDeptId}
         />

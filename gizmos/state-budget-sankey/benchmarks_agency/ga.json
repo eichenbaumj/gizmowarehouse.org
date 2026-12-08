@@ -1,0 +1,746 @@
+{
+ "state": "GA",
+ "document": "Governor's Office of Planning and Budget, Budget in Brief, Amended Fiscal Year 2026 and Fiscal Year 2027 (August 2026), Department Financial Summaries, FY 2027 Budget column",
+ "short_doc": "OPB Budget in Brief FY 2027",
+ "url": "https://opb.georgia.gov/document/budget-briefs/fiscal-year-2027-budget-brief/download",
+ "kind": "official_printed",
+ "note": "OPB's post-enactment Budget in Brief prints a Department Financial Summary for every HB 974 section; the FY 2027 Budget column is after the Governor's vetoes and counts Intra-State Government Transfers inside Total Funds (in Other Funds), hence basis chart + excluded for all funds. parse_ga.py does not read this document. The 51 summaries sum to $76,560,588,996, the Brief's statewide Total Funds Appropriations, and every one equals the section header block printed in HB 974 itself (less the vetoes for Section 51), which the extractor checks on every run.",
+ "tol_usd": 1,
+ "basis": {
+  "all": [
+   "chart",
+   "excluded"
+  ],
+  "gf": [
+   "chart"
+  ],
+  "fed": [
+   "chart"
+  ],
+  "oth": [
+   "chart",
+   "excluded"
+  ]
+ },
+ "cross_check": {
+  "document": "HB 974 (FY 2027) as published by the House Budget and Research Office, section header blocks",
+  "result": "all 51 sections equal (Section 51 after vetoes)"
+ },
+ "rows": [
+  {
+   "printed_name": "Georgia Senate",
+   "dept_ids": [
+    "ga-sec1"
+   ],
+   "locator": "Budget in Brief, Georgia Senate Department Financial Summary, p. 61, FY 2027 Budget column, text lines 2707-2731",
+   "values": {
+    "all": 20900914,
+    "gf": 20900914,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 1 header block (bill lines 52-54)"
+  },
+  {
+   "printed_name": "Georgia House of Representatives",
+   "dept_ids": [
+    "ga-sec2"
+   ],
+   "locator": "Budget in Brief, Georgia House of Representatives Department Financial Summary, p. 64, FY 2027 Budget column, text lines 2791-2813",
+   "values": {
+    "all": 29346056,
+    "gf": 29346056,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 2 header block (bill lines 77-79)"
+  },
+  {
+   "printed_name": "General Assembly",
+   "dept_ids": [
+    "ga-sec3"
+   ],
+   "locator": "Budget in Brief, General Assembly Department Financial Summary, p. 68, FY 2027 Budget column, text lines 2942-2967",
+   "values": {
+    "all": 23678433,
+    "gf": 23678433,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 3 header block (bill lines 89-91)"
+  },
+  {
+   "printed_name": "Department of Audits and Accounts",
+   "dept_ids": [
+    "ga-sec4"
+   ],
+   "locator": "Budget in Brief, Department of Audits and Accounts Department Financial Summary, p. 73, FY 2027 Budget column, text lines 3165-3193",
+   "values": {
+    "all": 50042226,
+    "gf": 49982226,
+    "fed": 0,
+    "oth": 60000
+   },
+   "note": "Equals HB 974 Section 4 header block (bill lines 119-123)"
+  },
+  {
+   "printed_name": "Court of Appeals",
+   "dept_ids": [
+    "ga-sec5"
+   ],
+   "locator": "Budget in Brief, Court of Appeals Department Financial Summary, p. 76, FY 2027 Budget column, text lines 3285-3309",
+   "values": {
+    "all": 28741932,
+    "gf": 28591932,
+    "fed": 0,
+    "oth": 150000
+   },
+   "note": "Equals HB 974 Section 5 header block (bill lines 166-170)"
+  },
+  {
+   "printed_name": "Judicial Council",
+   "dept_ids": [
+    "ga-sec6"
+   ],
+   "locator": "Budget in Brief, Judicial Council Department Financial Summary, p. 84, FY 2027 Budget column, text lines 3685-3730",
+   "values": {
+    "all": 33384976,
+    "gf": 28918289,
+    "fed": 1627367,
+    "oth": 2839320
+   },
+   "note": "Equals HB 974 Section 6 header block (bill lines 192-199)"
+  },
+  {
+   "printed_name": "Juvenile Courts",
+   "dept_ids": [
+    "ga-sec7"
+   ],
+   "locator": "Budget in Brief, Juvenile Courts Department Financial Summary, p. 87, FY 2027 Budget column, text lines 3824-3848",
+   "values": {
+    "all": 10331498,
+    "gf": 10264012,
+    "fed": 0,
+    "oth": 67486
+   },
+   "note": "Equals HB 974 Section 7 header block (bill lines 291-295)"
+  },
+  {
+   "printed_name": "Prosecuting Attorneys",
+   "dept_ids": [
+    "ga-sec8"
+   ],
+   "locator": "Budget in Brief, Prosecuting Attorneys Department Financial Summary, p. 92, FY 2027 Budget column, text lines 4042-4070",
+   "values": {
+    "all": 145558109,
+    "gf": 142917582,
+    "fed": 0,
+    "oth": 2640527
+   },
+   "note": "Equals HB 974 Section 8 header block (bill lines 313-317)"
+  },
+  {
+   "printed_name": "Superior Courts",
+   "dept_ids": [
+    "ga-sec9"
+   ],
+   "locator": "Budget in Brief, Superior Courts Department Financial Summary, p. 96, FY 2027 Budget column, text lines 4249-4274",
+   "values": {
+    "all": 114958872,
+    "gf": 114876122,
+    "fed": 0,
+    "oth": 82750
+   },
+   "note": "Equals HB 974 Section 9 header block (bill lines 375-379)"
+  },
+  {
+   "printed_name": "Supreme Court",
+   "dept_ids": [
+    "ga-sec10"
+   ],
+   "locator": "Budget in Brief, Supreme Court Department Financial Summary, p. 99, FY 2027 Budget column, text lines 4367-4389",
+   "values": {
+    "all": 22013278,
+    "gf": 20153455,
+    "fed": 0,
+    "oth": 1859823
+   },
+   "note": "Equals HB 974 Section 10 header block (bill lines 430-434)"
+  },
+  {
+   "printed_name": "State Accounting Office",
+   "dept_ids": [
+    "ga-sec11"
+   ],
+   "locator": "Budget in Brief, State Accounting Office Department Financial Summary, p. 105, FY 2027 Budget column, text lines 4658-4693",
+   "values": {
+    "all": 38602323,
+    "gf": 8427503,
+    "fed": 0,
+    "oth": 30174820
+   },
+   "note": "Equals HB 974 Section 11 header block (bill lines 454-460)"
+  },
+  {
+   "printed_name": "Department of Administrative Services",
+   "dept_ids": [
+    "ga-sec12"
+   ],
+   "locator": "Budget in Brief, Department of Administrative Services Department Financial Summary, p. 114, FY 2027 Budget column, text lines 5150-5195",
+   "values": {
+    "all": 308451959,
+    "gf": 20628368,
+    "fed": 0,
+    "oth": 287823591
+   },
+   "note": "Equals HB 974 Section 12 header block (bill lines 517-525)"
+  },
+  {
+   "printed_name": "Department of Agriculture",
+   "dept_ids": [
+    "ga-sec13"
+   ],
+   "locator": "Budget in Brief, Department of Agriculture Department Financial Summary, p. 123, FY 2027 Budget column, text lines 5669-5715",
+   "values": {
+    "all": 84663757,
+    "gf": 70489329,
+    "fed": 8601145,
+    "oth": 5573283
+   },
+   "note": "Equals HB 974 Section 13 header block (bill lines 586-595)"
+  },
+  {
+   "printed_name": "Department of Banking and Finance",
+   "dept_ids": [
+    "ga-sec14"
+   ],
+   "locator": "Budget in Brief, Department of Banking and Finance Department Financial Summary, p. 128, FY 2027 Budget column, text lines 5912-5938",
+   "values": {
+    "all": 15560356,
+    "gf": 15560356,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 14 header block (bill lines 696-698)"
+  },
+  {
+   "printed_name": "Department of Behavioral Health and Developmental Disabilities",
+   "dept_ids": [
+    "ga-sec15"
+   ],
+   "locator": "Budget in Brief, Department of Behavioral Health and Developmental Disabilities Department Financial Summary, p. 141, FY 2027 Budget column, text lines 6587-6640",
+   "values": {
+    "all": 2382865256,
+    "gf": 1686673895,
+    "fed": 653583618,
+    "oth": 42607743
+   },
+   "note": "Equals HB 974 Section 15 header block (bill lines 730-746); the summary's printed fund rows list $4,010,933 less than its Total Funds (a fund source not itemized there), so only all/gf/fed are read from it and oth is all - gf - fed"
+  },
+  {
+   "printed_name": "Department of Community Affairs",
+   "dept_ids": [
+    "ga-sec16"
+   ],
+   "locator": "Budget in Brief, Department of Community Affairs Department Financial Summary, p. 150, FY 2027 Budget column, text lines 7040-7094",
+   "values": {
+    "all": 308161341,
+    "gf": 58124064,
+    "fed": 222364117,
+    "oth": 27673160
+   },
+   "note": "Equals HB 974 Section 16 header block (bill lines 934-941)"
+  },
+  {
+   "printed_name": "Department of Community Health",
+   "dept_ids": [
+    "ga-sec17"
+   ],
+   "locator": "Budget in Brief, Department of Community Health Department Financial Summary, p. 167, FY 2027 Budget column, text lines 8035-8111",
+   "values": {
+    "all": 25681033621,
+    "gf": 5040612486,
+    "fed": 13385827019,
+    "oth": 7254594116
+   },
+   "note": "Equals HB 974 Section 17 header block (bill lines 1033-1050)"
+  },
+  {
+   "printed_name": "Department of Community Supervision",
+   "dept_ids": [
+    "ga-sec18"
+   ],
+   "locator": "Budget in Brief, Department of Community Supervision Department Financial Summary, p. 174, FY 2027 Budget column, text lines 8393-8430",
+   "values": {
+    "all": 228450605,
+    "gf": 226685890,
+    "fed": 636008,
+    "oth": 1128707
+   },
+   "note": "Equals HB 974 Section 18 header block (bill lines 1324-1332)"
+  },
+  {
+   "printed_name": "Department of Corrections",
+   "dept_ids": [
+    "ga-sec19"
+   ],
+   "locator": "Budget in Brief, Department of Corrections Department Financial Summary, p. 184, FY 2027 Budget column, text lines 8944-8975",
+   "values": {
+    "all": 1745523999,
+    "gf": 1720112489,
+    "fed": 809589,
+    "oth": 24601921
+   },
+   "note": "Equals HB 974 Section 19 header block (bill lines 1394-1401); the summary's printed fund rows list $8,641,839 less than its Total Funds (a fund source not itemized there), so only all/gf/fed are read from it and oth is all - gf - fed"
+  },
+  {
+   "printed_name": "Department of Defense",
+   "dept_ids": [
+    "ga-sec20"
+   ],
+   "locator": "Budget in Brief, Department of Defense Department Financial Summary, p. 189, FY 2027 Budget column, text lines 9166-9192",
+   "values": {
+    "all": 111316624,
+    "gf": 11951619,
+    "fed": 77025266,
+    "oth": 22339739
+   },
+   "note": "Equals HB 974 Section 20 header block (bill lines 1543-1550)"
+  },
+  {
+   "printed_name": "Department of Driver Services",
+   "dept_ids": [
+    "ga-sec21"
+   ],
+   "locator": "Budget in Brief, Department of Driver Services Department Financial Summary, p. 194, FY 2027 Budget column, text lines 9389-9416",
+   "values": {
+    "all": 88998200,
+    "gf": 86154079,
+    "fed": 0,
+    "oth": 2844121
+   },
+   "note": "Equals HB 974 Section 21 header block (bill lines 1593-1597)"
+  },
+  {
+   "printed_name": "Bright from the Start: Georgia Department of Early Care and Learning",
+   "dept_ids": [
+    "ga-sec22"
+   ],
+   "locator": "Budget in Brief, Bright from the Start: Georgia Department of Early Care and Learning Department Financial Summary, p. 199, FY 2027 Budget column, text lines 9664-9692",
+   "values": {
+    "all": 1279208002,
+    "gf": 77508972,
+    "fed": 607659885,
+    "oth": 594039145
+   },
+   "note": "Equals HB 974 Section 22 header block (bill lines 1639-1648)"
+  },
+  {
+   "printed_name": "Department of Economic Development",
+   "dept_ids": [
+    "ga-sec23"
+   ],
+   "locator": "Budget in Brief, Department of Economic Development Department Financial Summary, p. 207, FY 2027 Budget column, text lines 10136-10173",
+   "values": {
+    "all": 38885233,
+    "gf": 37959043,
+    "fed": 926190,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 23 header block (bill lines 1692-1696)"
+  },
+  {
+   "printed_name": "Department of Education",
+   "dept_ids": [
+    "ga-sec24"
+   ],
+   "locator": "Budget in Brief, Department of Education Department Financial Summary, p. 227, FY 2027 Budget column, text lines 11338-11399",
+   "values": {
+    "all": 16688224672,
+    "gf": 14182486173,
+    "fed": 2457954507,
+    "oth": 47783992
+   },
+   "note": "Equals HB 974 Section 24 header block (bill lines 1795-1802)"
+  },
+  {
+   "printed_name": "Employees' Retirement System of Georgia",
+   "dept_ids": [
+    "ga-sec25"
+   ],
+   "locator": "Budget in Brief, Employees' Retirement System of Georgia Department Financial Summary, p. 232, FY 2027 Budget column, text lines 11613-11639",
+   "values": {
+    "all": 102416410,
+    "gf": 64997668,
+    "fed": 0,
+    "oth": 37418742
+   },
+   "note": "Equals HB 974 Section 25 header block (bill lines 2124-2128)"
+  },
+  {
+   "printed_name": "State Forestry Commission",
+   "dept_ids": [
+    "ga-sec26"
+   ],
+   "locator": "Budget in Brief, State Forestry Commission Department Financial Summary, p. 238, FY 2027 Budget column, text lines 11942-11970",
+   "values": {
+    "all": 71844413,
+    "gf": 55378473,
+    "fed": 6988753,
+    "oth": 9477187
+   },
+   "note": "Equals HB 974 Section 26 header block (bill lines 2157-2166)"
+  },
+  {
+   "printed_name": "Office of the Governor",
+   "dept_ids": [
+    "ga-sec27"
+   ],
+   "locator": "Budget in Brief, Office of the Governor Department Financial Summary, p. 249, FY 2027 Budget column, text lines 12595-12653",
+   "values": {
+    "all": 101896014,
+    "gf": 69623246,
+    "fed": 31454912,
+    "oth": 817856
+   },
+   "note": "Equals HB 974 Section 27 header block (bill lines 2224-2231)"
+  },
+  {
+   "printed_name": "Department of Human Services",
+   "dept_ids": [
+    "ga-sec28"
+   ],
+   "locator": "Budget in Brief, Department of Human Services Department Financial Summary, p. 267, FY 2027 Budget column, text lines 13669-13756",
+   "values": {
+    "all": 2575795477,
+    "gf": 1164470306,
+    "fed": 1381890243,
+    "oth": 29434928
+   },
+   "note": "Equals HB 974 Section 28 header block (bill lines 2386-2404)"
+  },
+  {
+   "printed_name": "Commissioner of Insurance",
+   "dept_ids": [
+    "ga-sec29",
+    "ga-sec29-reinsurance"
+   ],
+   "locator": "Budget in Brief, Commissioner of Insurance Department Financial Summary, p. 274, FY 2027 Budget column, text lines 14048-14077",
+   "values": {
+    "all": 1382175881,
+    "gf": 118808742,
+    "fed": 1016575819,
+    "oth": 246791320
+   },
+   "note": "Equals HB 974 Section 29 header block (bill lines 2676-2685)"
+  },
+  {
+   "printed_name": "Georgia Bureau of Investigation",
+   "dept_ids": [
+    "ga-sec30"
+   ],
+   "locator": "Budget in Brief, Georgia Bureau of Investigation Department Financial Summary, p. 283, FY 2027 Budget column, text lines 14554-14597",
+   "values": {
+    "all": 374879485,
+    "gf": 271924349,
+    "fed": 57272157,
+    "oth": 45682979
+   },
+   "note": "Equals HB 974 Section 30 header block (bill lines 2749-2758); the summary's printed fund rows list $12,652,773 less than its Total Funds (a fund source not itemized there), so only all/gf/fed are read from it and oth is all - gf - fed"
+  },
+  {
+   "printed_name": "Department of Juvenile Justice",
+   "dept_ids": [
+    "ga-sec31"
+   ],
+   "locator": "Budget in Brief, Department of Juvenile Justice Department Financial Summary, p. 289, FY 2027 Budget column, text lines 14891-14919",
+   "values": {
+    "all": 394175149,
+    "gf": 386555596,
+    "fed": 7090662,
+    "oth": 528891
+   },
+   "note": "Equals HB 974 Section 31 header block (bill lines 2874-2881)"
+  },
+  {
+   "printed_name": "Department of Labor",
+   "dept_ids": [
+    "ga-sec32"
+   ],
+   "locator": "Budget in Brief, Department of Labor Department Financial Summary, p. 294, FY 2027 Budget column, text lines 15094-15121",
+   "values": {
+    "all": 98933359,
+    "gf": 11696679,
+    "fed": 75340557,
+    "oth": 11896123
+   },
+   "note": "Equals HB 974 Section 32 header block (bill lines 2944-2950)"
+  },
+  {
+   "printed_name": "Department of Law",
+   "dept_ids": [
+    "ga-sec33"
+   ],
+   "locator": "Budget in Brief, Department of Law Department Financial Summary, p. 298, FY 2027 Budget column, text lines 15270-15294",
+   "values": {
+    "all": 131430975,
+    "gf": 47624603,
+    "fed": 3633332,
+    "oth": 80173040
+   },
+   "note": "Equals HB 974 Section 33 header block (bill lines 2983-2989)"
+  },
+  {
+   "printed_name": "Department of Natural Resources",
+   "dept_ids": [
+    "ga-sec34"
+   ],
+   "locator": "Budget in Brief, Department of Natural Resources Department Financial Summary, p. 308, FY 2027 Budget column, text lines 15796-15835",
+   "values": {
+    "all": 367167835,
+    "gf": 166426296,
+    "fed": 70919242,
+    "oth": 129822297
+   },
+   "note": "Equals HB 974 Section 34 header block (bill lines 3013-3023)"
+  },
+  {
+   "printed_name": "State Board of Pardons and Paroles",
+   "dept_ids": [
+    "ga-sec35"
+   ],
+   "locator": "Budget in Brief, State Board of Pardons and Paroles Department Financial Summary, p. 313, FY 2027 Budget column, text lines 16023-16049",
+   "values": {
+    "all": 20774173,
+    "gf": 20774173,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 35 header block (bill lines 3136-3138)"
+  },
+  {
+   "printed_name": "State Properties Commission",
+   "dept_ids": [
+    "ga-sec36"
+   ],
+   "locator": "Budget in Brief, State Properties Commission Department Financial Summary, p. 317, FY 2027 Budget column, text lines 16139-16159",
+   "values": {
+    "all": 2600000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 2600000
+   },
+   "note": "Equals HB 974 Section 36 header block (bill lines 3167-3169)"
+  },
+  {
+   "printed_name": "Georgia Public Defender Council",
+   "dept_ids": [
+    "ga-sec37"
+   ],
+   "locator": "Budget in Brief, Georgia Public Defender Council Department Financial Summary, p. 322, FY 2027 Budget column, text lines 16316-16341",
+   "values": {
+    "all": 136740476,
+    "gf": 91900476,
+    "fed": 0,
+    "oth": 44840000
+   },
+   "note": "Equals HB 974 Section 37 header block (bill lines 3173-3177)"
+  },
+  {
+   "printed_name": "Department of Public Health",
+   "dept_ids": [
+    "ga-sec38"
+   ],
+   "locator": "Budget in Brief, Department of Public Health Department Financial Summary, p. 334, FY 2027 Budget column, text lines 17051-17108",
+   "values": {
+    "all": 933138294,
+    "gf": 396206873,
+    "fed": 482967325,
+    "oth": 53964096
+   },
+   "note": "Equals HB 974 Section 38 header block (bill lines 3207-3222)"
+  },
+  {
+   "printed_name": "Department of Public Safety",
+   "dept_ids": [
+    "ga-sec39"
+   ],
+   "locator": "Budget in Brief, Department of Public Safety Department Financial Summary, p. 345, FY 2027 Budget column, text lines 17695-17742",
+   "values": {
+    "all": 314727211,
+    "gf": 254159397,
+    "fed": 34695566,
+    "oth": 25872248
+   },
+   "note": "Equals HB 974 Section 39 header block (bill lines 3434-3442)"
+  },
+  {
+   "printed_name": "Public Service Commission",
+   "dept_ids": [
+    "ga-sec40"
+   ],
+   "locator": "Budget in Brief, Public Service Commission Department Financial Summary, p. 350, FY 2027 Budget column, text lines 17929-17955",
+   "values": {
+    "all": 14344660,
+    "gf": 13113560,
+    "fed": 1231100,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 40 header block (bill lines 3611-3615)"
+  },
+  {
+   "printed_name": "Board of Regents of the University System of Georgia",
+   "dept_ids": [
+    "ga-sec41"
+   ],
+   "locator": "Budget in Brief, Board of Regents of the University System of Georgia Department Financial Summary, p. 365, FY 2027 Budget column, text lines 18852-18917",
+   "values": {
+    "all": 11075474608,
+    "gf": 3856339958,
+    "fed": 2204301725,
+    "oth": 5014832925
+   },
+   "note": "Equals HB 974 Section 41 header block (bill lines 3653-3661)"
+  },
+  {
+   "printed_name": "Department of Revenue",
+   "dept_ids": [
+    "ga-sec42"
+   ],
+   "locator": "Budget in Brief, Department of Revenue Department Financial Summary, p. 374, FY 2027 Budget column, text lines 19387-19427",
+   "values": {
+    "all": 226897538,
+    "gf": 220517389,
+    "fed": 1058059,
+    "oth": 5322090
+   },
+   "note": "Equals HB 974 Section 42 header block (bill lines 3941-3950)"
+  },
+  {
+   "printed_name": "Secretary of State",
+   "dept_ids": [
+    "ga-sec43"
+   ],
+   "locator": "Budget in Brief, Secretary of State Department Financial Summary, p. 383, FY 2027 Budget column, text lines 19891-19934",
+   "values": {
+    "all": 54082211,
+    "gf": 35328484,
+    "fed": 98227,
+    "oth": 18655500
+   },
+   "note": "Equals HB 974 Section 43 header block (bill lines 4064-4070)"
+  },
+  {
+   "printed_name": "Georgia Student Finance Commission",
+   "dept_ids": [
+    "ga-sec44"
+   ],
+   "locator": "Budget in Brief, Georgia Student Finance Commission Department Financial Summary, p. 394, FY 2027 Budget column, text lines 20520-20578",
+   "values": {
+    "all": 1434289674,
+    "gf": 284298286,
+    "fed": 0,
+    "oth": 1149991388
+   },
+   "note": "Equals HB 974 Section 44 header block (bill lines 4175-4181)"
+  },
+  {
+   "printed_name": "Teachers Retirement System",
+   "dept_ids": [
+    "ga-sec45"
+   ],
+   "locator": "Budget in Brief, Teachers Retirement System Department Financial Summary, p. 398, FY 2027 Budget column, text lines 20726-20749",
+   "values": {
+    "all": 62118673,
+    "gf": 26000,
+    "fed": 0,
+    "oth": 62092673
+   },
+   "note": "Equals HB 974 Section 45 header block (bill lines 4302-4306)"
+  },
+  {
+   "printed_name": "Technical College System of Georgia",
+   "dept_ids": [
+    "ga-sec46"
+   ],
+   "locator": "Budget in Brief, Technical College System of Georgia Department Financial Summary, p. 405, FY 2027 Budget column, text lines 21110-21143",
+   "values": {
+    "all": 1345233189,
+    "gf": 564137184,
+    "fed": 252624151,
+    "oth": 528471854
+   },
+   "note": "Equals HB 974 Section 46 header block (bill lines 4319-4328)"
+  },
+  {
+   "printed_name": "Department of Transportation",
+   "dept_ids": [
+    "ga-sec47"
+   ],
+   "locator": "Budget in Brief, Department of Transportation Department Financial Summary, p. 417, FY 2027 Budget column, text lines 21850-21905",
+   "values": {
+    "all": 4648598643,
+    "gf": 49231989,
+    "fed": 1611757546,
+    "oth": 2987609108
+   },
+   "note": "Equals HB 974 Section 47 header block (bill lines 4428-4439)"
+  },
+  {
+   "printed_name": "Department of Veterans Service",
+   "dept_ids": [
+    "ga-sec48"
+   ],
+   "locator": "Budget in Brief, Department of Veterans Service Department Financial Summary, p. 423, FY 2027 Budget column, text lines 22157-22187",
+   "values": {
+    "all": 68012558,
+    "gf": 40336821,
+    "fed": 24210246,
+    "oth": 3465491
+   },
+   "note": "Equals HB 974 Section 48 header block (bill lines 4618-4625)"
+  },
+  {
+   "printed_name": "State Board of Workers' Compensation",
+   "dept_ids": [
+    "ga-sec49"
+   ],
+   "locator": "Budget in Brief, State Board of Workers' Compensation Department Financial Summary, p. 427, FY 2027 Budget column, text lines 22350-22374",
+   "values": {
+    "all": 21400523,
+    "gf": 21026691,
+    "fed": 0,
+    "oth": 373832
+   },
+   "note": "Equals HB 974 Section 49 header block (bill lines 4684-4688)"
+  },
+  {
+   "printed_name": "Georgia State Financing and Investment Commission",
+   "dept_ids": [],
+   "locator": "Budget in Brief, Georgia State Financing and Investment Commission Department Financial Summary, p. 431, FY 2027 Budget column, text lines 22532-22553",
+   "values": {
+    "all": 0,
+    "gf": 0,
+    "fed": 0,
+    "oth": 0
+   },
+   "note": "Equals HB 974 Section 50 header block (bill lines 4713-4713)",
+   "no_dept_reason": "Georgia State Financing and Investment Commission (HB 974 Section 50, Capital Projects Fund) is $0 for FY 2027, so it has no chart department."
+  },
+  {
+   "printed_name": "Georgia General Obligation Debt Sinking Fund",
+   "dept_ids": [
+    "ga-sec51"
+   ],
+   "locator": "Budget in Brief, Georgia General Obligation Debt Sinking Fund Department Financial Summary, p. 434, FY 2027 Budget column, text lines 22664-22689",
+   "values": {
+    "all": 1122539325,
+    "gf": 1014296124,
+    "fed": 12007384,
+    "oth": 96235817
+   },
+   "note": "Equals HB 974 Section 51 header block (bill lines 4718-4723) less the 11 vetoed items ($14,812,054)"
+  }
+ ],
+ "exempt": []
+}

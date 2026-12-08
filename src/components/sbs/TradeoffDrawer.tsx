@@ -1,26 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
-import { AlertTriangle, GitCompare, Info, Plus, SlidersHorizontal, X } from "lucide-react";
+import { AlertTriangle, Info, SlidersHorizontal } from "lucide-react";
 import {
   type DisplayBasis,
-  FUND_META,
-  POLICY_AREAS,
   type StateBudgetDetail,
   fmtDollars,
-  fmtPct,
-  scaleBasis,
 } from "@/config/stateBudgetSankey";
-import type { InspectableNode } from "@/components/sbs/SankeyCanvas";
 
 interface Props {
   stateData: StateBudgetDetail;
   basis: DisplayBasis;
-  activeTab: "compare" | "tradeoff";
-  onTabChange: (tab: "compare" | "tradeoff") => void;
-  pinnedItems: InspectableNode[];
-  pinLimitMsg?: boolean;
-  onAddPin: (item: InspectableNode) => void;
-  onRemovePin: (id: string) => void;
-  onClearPins: () => void;
   tradeoffTargetDeptId: string;
   onTargetDeptChange: (id: string) => void;
 }
@@ -28,30 +16,16 @@ interface Props {
 export default function TradeoffDrawer({
   stateData,
   basis,
-  activeTab,
-  onTabChange,
-  pinnedItems,
-  pinLimitMsg = false,
-  onAddPin,
-  onRemovePin,
-  onClearPins,
   tradeoffTargetDeptId,
   onTargetDeptChange,
 }: Props) {
   const meta = stateData.meta;
-  const fmt = (raw: number) => fmtDollars(scaleBasis(raw, meta, basis), basis);
-
-  // Quick picker inside Compare tab
-  const [pickerDeptId, setPickerDeptId] = useState<string>(
-    stateData.departments[0]?.id ?? "",
-  );
 
   // Tradeoff calculator state
   const [addMillions, setAddMillions] = useState<number>(250);
   const [offsetMode, setOffsetMode] = useState<string>("all_other"); // "all_other" | "non_k12_medicaid" | dept.id
 
   useEffect(() => {
-    setPickerDeptId(stateData.departments[0]?.id ?? "");
     setOffsetMode("all_other");
   }, [stateData.meta.abbr, stateData.departments]);
 
@@ -77,70 +51,6 @@ export default function TradeoffDrawer({
       setOffsetMode("all_other");
     }
   }, [targetDept?.id, offsetMode]);
-
-  // Smart presets for cross-department comparison based on actual state departments
-  const presets = useMemo(() => {
-    const depts = stateData.departments;
-    const findFirst = (area: string) => depts.find((d) => d.policy_area === area);
-    const med = findFirst("health");
-    const k12 = findFirst("k12");
-    const safety = findFirst("public_safety");
-    const trans = findFirst("transportation");
-    const high = findFirst("higher_ed");
-
-    const toInspectable = (d: (typeof depts)[number]): InspectableNode => ({
-      id: d.id,
-      kind: "department",
-      name: d.name,
-      subtitle: POLICY_AREAS[d.policy_area].label,
-      policyArea: d.policy_area,
-      deptId: d.id,
-      all_funds: d.all_funds,
-      general_fund: d.general_fund,
-      federal_funds: d.federal_funds,
-      other_funds: d.other_funds,
-      color: POLICY_AREAS[d.policy_area].color,
-    });
-
-    const out: Array<{ label: string; items: InspectableNode[] }> = [];
-    if (med && safety && high) {
-      out.push({
-        label: `${med.short_name} vs. ${safety.short_name} vs. ${high.short_name}`,
-        items: [toInspectable(med), toInspectable(safety), toInspectable(high)],
-      });
-    }
-    if (k12 && trans) {
-      out.push({
-        label: `${k12.short_name} vs. ${trans.short_name} (All vs. General Fund)`,
-        items: [toInspectable(k12), toInspectable(trans)],
-      });
-    }
-    // Intra-department preset: top 3 programs inside largest department
-    const topDept = depts[0];
-    if (topDept && topDept.programs.length >= 2) {
-      out.push({
-        label: `Inside ${topDept.short_name}: top ${Math.min(3, topDept.programs.length)} ${(stateData.meta.program_label ?? "Program").toLowerCase()}s`,
-        items: topDept.programs.slice(0, 3).map((pr) => ({
-          id: pr.id,
-          kind: "program",
-          name: pr.name,
-          subtitle: topDept.short_name,
-          policyArea: topDept.policy_area,
-          deptId: topDept.id,
-          programId: pr.id,
-          all_funds: pr.all_funds,
-          general_fund: pr.general_fund,
-          federal_funds: pr.federal_funds,
-          other_funds: pr.other_funds,
-          color: POLICY_AREAS[topDept.policy_area].color,
-        })),
-      });
-    }
-    return out;
-  }, [stateData.departments]);
-
-  const compareMaxAll = Math.max(1, ...pinnedItems.map((p) => p.all_funds));
-  const compareMaxGf = Math.max(1, ...pinnedItems.map((p) => p.general_fund));
 
   // Scale slider bounds to the state's General Fund
   const maxAddMillions = useMemo(() => {
@@ -195,232 +105,18 @@ export default function TradeoffDrawer({
     };
   }, [targetDept, offsetMode, gfDepts, addDollarsTotal]);
 
-  const isPickerPinned = pinnedItems.some((p) => p.id === pickerDeptId);
-  const atPinLimit = pinnedItems.length >= 4;
-
   return (
     <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50/60 p-4 sm:p-5">
-      {/* Header tabs */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => onTabChange("compare")}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-              activeTab === "compare"
-                ? "bg-cobalt text-white shadow-sm"
-                : "bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-100"
-            }`}
-          >
-            <GitCompare className="h-3.5 w-3.5" />
-            Side-by-Side Scale Compare ({pinnedItems.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => onTabChange("tradeoff")}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-              activeTab === "tradeoff"
-                ? "bg-cobalt text-white shadow-sm"
-                : "bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-100"
-            }`}
-          >
-            <SlidersHorizontal className="h-3.5 w-3.5" />
-            General Fund Tradeoff Calculator
-          </button>
-        </div>
-
+        <h3 className="inline-flex items-center gap-1.5 font-serif text-sm font-semibold text-charcoal">
+          <SlidersHorizontal className="h-4 w-4 text-cobalt" />
+          General Fund Tradeoff Calculator
+        </h3>
         <span className="text-[11px] text-slate-500">
-          {activeTab === "compare"
-            ? "Compare any agencies or programs in both All Funds and General Fund"
-            : "Test what a General Fund increase requires from other agencies"}
+          Test what a General Fund increase requires from other agencies
         </span>
       </div>
 
-      {activeTab === "compare" ? (
-        <div className="mt-4 space-y-4">
-          {/* Add department / presets */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex min-w-0 w-full flex-wrap items-center gap-2 sm:w-auto">
-              <select
-                value={pickerDeptId}
-                onChange={(e) => setPickerDeptId(e.target.value)}
-                className="w-full min-w-0 max-w-full rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-xs text-charcoal focus:border-cobalt focus:outline-none sm:max-w-xs"
-              >
-                {stateData.departments.map((d) => (
-                  <option key={d.id} value={d.id}>
-                    {d.name} ({fmt(d.all_funds)})
-                  </option>
-                ))}
-              </select>
-              <button
-                type="button"
-                disabled={isPickerPinned || atPinLimit}
-                onClick={() => {
-                  const d = stateData.departments.find((x) => x.id === pickerDeptId);
-                  if (!d) return;
-                  onAddPin({
-                    id: d.id,
-                    kind: "department",
-                    name: d.name,
-                    subtitle: POLICY_AREAS[d.policy_area].label,
-                    policyArea: d.policy_area,
-                    deptId: d.id,
-                    all_funds: d.all_funds,
-                    general_fund: d.general_fund,
-                    federal_funds: d.federal_funds,
-                    other_funds: d.other_funds,
-                    color: POLICY_AREAS[d.policy_area].color,
-                  });
-                }}
-                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 text-xs font-semibold ring-1 transition-colors ${
-                  isPickerPinned || atPinLimit
-                    ? "cursor-not-allowed bg-slate-100 text-slate-400 ring-slate-200"
-                    : "bg-white text-cobalt ring-cobalt/40 hover:bg-cobalt/5"
-                }`}
-              >
-                <Plus className="h-3.5 w-3.5" />
-                {isPickerPinned ? "Already pinned" : atPinLimit ? "Compare full (4 max)" : "Add to compare"}
-              </button>
-            </div>
-
-            <div className="flex items-center gap-3">
-              {(pinLimitMsg || atPinLimit) && (
-                <span className="text-[11px] font-medium text-amber-700">
-                  Max 4 pinned items reached. Remove one to add another.
-                </span>
-              )}
-              {pinnedItems.length > 0 && (
-                <button
-                  type="button"
-                  onClick={onClearPins}
-                  className="text-[11px] font-medium text-slate-500 hover:text-charcoal hover:underline"
-                >
-                  Clear pinned
-                </button>
-              )}
-            </div>
-          </div>
-
-          {/* Preset pills */}
-          <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
-            <span className="font-semibold uppercase tracking-wider text-slate-400">Presets:</span>
-            {presets.map((pr) => (
-              <button
-                key={pr.label}
-                type="button"
-                onClick={() => {
-                  onClearPins();
-                  pr.items.forEach((it) => onAddPin(it));
-                }}
-                className="rounded-full border border-slate-200 bg-white px-2.5 py-0.5 font-medium text-slate-600 hover:border-cobalt/50 hover:text-cobalt"
-              >
-                {pr.label}
-              </button>
-            ))}
-          </div>
-
-          {pinnedItems.length === 0 ? (
-            <div className="rounded-lg border border-dashed border-slate-300 bg-white px-4 py-6 text-center text-xs text-slate-500">
-              Click a preset above, pick an agency from the dropdown, or click any bar on the Sankey and press <strong>Pin to Compare</strong>.
-            </div>
-          ) : (
-            <div className="space-y-3">
-              {pinnedItems.map((item) => (
-                <div
-                  key={item.id}
-                  className="rounded-lg border border-slate-200 bg-white p-3.5"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <span
-                          className="inline-block h-2.5 w-2.5 rounded-full"
-                          style={{ backgroundColor: item.color }}
-                        />
-                        <span className="font-serif text-sm font-semibold text-charcoal">
-                          {item.name}
-                        </span>
-                        {item.subtitle && (
-                          <span className="text-[11px] text-slate-500">{item.subtitle}</span>
-                        )}
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => onRemovePin(item.id)}
-                      aria-label={`Remove ${item.name}`}
-                      className="rounded p-0.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700"
-                    >
-                      <X className="h-3.5 w-3.5" />
-                    </button>
-                  </div>
-
-                  <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2">
-                    <div>
-                      <div className="flex justify-between text-[11px] text-slate-600 tabular-nums">
-                        <span>All Funds ({fmtPct(item.all_funds, meta.total_all_funds)} of state)</span>
-                        <strong className="text-charcoal">{fmt(item.all_funds)}</strong>
-                      </div>
-                      <div className="mt-1 h-2.5 w-full overflow-hidden rounded bg-slate-100">
-                        <div
-                          className="h-full rounded"
-                          style={{
-                            width: `${Math.max(2, (item.all_funds / compareMaxAll) * 100)}%`,
-                            backgroundColor: item.color,
-                          }}
-                        />
-                      </div>
-                    </div>
-                    <div>
-                      <div className="flex justify-between text-[11px] text-slate-600 tabular-nums">
-                        <span>General Fund ({fmtPct(item.general_fund, meta.total_general_fund)} of state GF)</span>
-                        <strong className="text-charcoal">{fmt(item.general_fund)}</strong>
-                      </div>
-                      <div className="mt-1 h-2.5 w-full overflow-hidden rounded bg-slate-100">
-                        <div
-                          className="h-full rounded"
-                          style={{
-                            width: `${item.general_fund > 0 ? Math.max(2, (item.general_fund / compareMaxGf) * 100) : 0}%`,
-                            backgroundColor: FUND_META.general_fund.color,
-                          }}
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-
-              {pinnedItems.length >= 2 && (
-                <div className="rounded-lg bg-white px-3.5 py-2 text-xs text-slate-700 ring-1 ring-slate-200 tabular-nums">
-                  {(() => {
-                    const sortedAll = [...pinnedItems].sort((a, b) => b.all_funds - a.all_funds);
-                    const big = sortedAll[0];
-                    const small = sortedAll[sortedAll.length - 1];
-                    const allRatio = small.all_funds > 0 ? (big.all_funds / small.all_funds).toFixed(1) : "n/a";
-                    const sortedGf = [...pinnedItems].sort((a, b) => b.general_fund - a.general_fund);
-                    const bigGf = sortedGf[0];
-                    const smallGf = sortedGf[sortedGf.length - 1];
-                    const gfRatio =
-                      smallGf.general_fund > 0
-                        ? `${(bigGf.general_fund / smallGf.general_fund).toFixed(1)}x`
-                        : "infinite (smallest has $0 GF)";
-                    return (
-                      <span>
-                        Ratio in this comparison: <strong>{big.name}</strong> is{" "}
-                        <strong className="text-cobalt">{allRatio}x</strong> larger than{" "}
-                        <strong>{small.name}</strong> in All Funds, while{" "}
-                        <strong>{bigGf.name}</strong> is{" "}
-                        <strong className="text-cobalt">{gfRatio}</strong> larger than{" "}
-                        <strong>{smallGf.name}</strong> in General Fund dollars.
-                      </span>
-                    );
-                  })()}
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-      ) : (
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           {/* Controls */}
           <div className="space-y-3 rounded-lg border border-slate-200 bg-white p-4">
@@ -562,7 +258,6 @@ export default function TradeoffDrawer({
             </div>
           )}
         </div>
-      )}
     </div>
   );
 }

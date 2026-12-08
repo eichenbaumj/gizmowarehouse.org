@@ -284,3 +284,92 @@ export function fmtPct(part: number, whole: number): string {
   if (pct > 0) return `${pct.toFixed(2)}%`;
   return "0%";
 }
+
+// ---------------------------------------------------------------------------
+// Click-to-explain: official descriptions per agency / program / line item.
+// Built by gizmos/state-budget-sankey/scripts/explain/compose.py into
+// public/data/state-budget-sankey/explain/<st>.json and loaded on first click.
+// ---------------------------------------------------------------------------
+
+export interface ExplainEntry {
+  /** One plain-English sentence summarized from `quote`. */
+  plain: string;
+  /** Official text, verbatim from the source document. */
+  quote: string;
+  src: string;
+  loc: string;
+}
+
+export interface ExplainData {
+  state: string;
+  sources: Record<string, { doc: string; url: string }>;
+  abbrev: Record<string, { x: string; src: string }>;
+  nodes: Record<string, ExplainEntry>;
+}
+
+export type ExplainKind = "department" | "program" | "line";
+
+export interface ExplainRef {
+  kind: ExplainKind;
+  id: string;
+  deptId?: string;
+  programId?: string;
+}
+
+export interface ResolvedExplain {
+  entry: ExplainEntry | null;
+  /** Which level the text describes: the item itself, or the program / agency it belongs to. */
+  level: "own" | "program" | "department" | null;
+  parentName?: string;
+  source?: { doc: string; url: string };
+  abbrevs: Array<{ term: string; x: string; doc?: string; url?: string }>;
+}
+
+export function explainKey(kind: ExplainKind, id: string): string {
+  return `${kind === "department" ? "d" : kind === "program" ? "p" : "l"}:${id}`;
+}
+
+/** Find the description for a node, falling back to its program, then its agency. */
+export function resolveExplain(
+  data: ExplainData,
+  ref: ExplainRef,
+  stateData: StateBudgetDetail,
+  name: string,
+): ResolvedExplain {
+  const dept = ref.deptId ? stateData.departments.find((d) => d.id === ref.deptId) : undefined;
+  const prog = ref.programId ? dept?.programs.find((p) => p.id === ref.programId) : undefined;
+  const chain: Array<{ key: string; level: ResolvedExplain["level"]; parentName?: string }> = [
+    { key: explainKey(ref.kind, ref.id), level: "own" },
+  ];
+  if (ref.kind === "line" && prog) chain.push({ key: explainKey("program", prog.id), level: "program", parentName: prog.name });
+  if (ref.kind !== "department" && dept) chain.push({ key: explainKey("department", dept.id), level: "department", parentName: dept.name });
+
+  let entry: ExplainEntry | null = null;
+  let level: ResolvedExplain["level"] = null;
+  let parentName: string | undefined;
+  for (const c of chain) {
+    const e = data.nodes[c.key];
+    if (e) {
+      entry = e;
+      level = c.level;
+      parentName = c.parentName;
+      break;
+    }
+  }
+  const abbrevs: ResolvedExplain["abbrevs"] = [];
+  const hay = [name, parentName ?? ""].join(" ");
+  for (const [term, a] of Object.entries(data.abbrev)) {
+    const re = new RegExp(`\\b${term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`);
+    if (re.test(hay)) {
+      const s = data.sources[a.src];
+      abbrevs.push({ term, x: a.x, doc: s?.doc, url: s?.url });
+    }
+  }
+  return {
+    entry,
+    level,
+    parentName,
+    source: entry ? data.sources[entry.src] : undefined,
+    abbrevs,
+  };
+}

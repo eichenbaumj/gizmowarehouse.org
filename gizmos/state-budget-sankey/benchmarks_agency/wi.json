@@ -1,0 +1,780 @@
+{
+ "state": "WI",
+ "document": "Legislative Fiscal Bureau, Summary of Provisions, 2025 Wisconsin Act 15 (2025-27 budget, July 2025)",
+ "short_doc": "LFB Summary of Provisions, Act 15 (Tables 2 and 7, agency budget summaries)",
+ "url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/202_summary_of_provisions_2025_act_15_july_2025_entire_document.pdf",
+ "kind": "official_printed",
+ "tol_usd": 5,
+ "basis": {
+  "all": [
+   "chart",
+   "excluded"
+  ],
+  "gf": [
+   "chart"
+  ],
+  "fed": [
+   "chart"
+  ],
+  "oth": [
+   "chart",
+   "excluded"
+  ]
+ },
+ "note": "Post-veto biennial figures printed in whole dollars; values are 2025-26 plus 2026-27. LFB agency appropriations include internal-service PR-S and SEG-S, which the chart nets out, so all funds and other funds add the parser's per-department exclusions back. LFB FED = PR-F + SEG-F; GPR = general fund. Table 2 total $111,199,173,000 includes Compensation Reserves, which is not an agency appropriation. Extractor reads only the LFB document; the parser never reads it.",
+ "raw": "wi_lfb_act15_summary.txt",
+ "raw_sha256": "e086a284197737aeede3e3696bb89d49d4d5c7a1b6073ee5d4a26018d8d211d2",
+ "rows": [
+  {
+   "printed_name": "Administration",
+   "dept_ids": [
+    "wi-20_505"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $661,151,900; 2026-27 $653,593,700); Table 7, PDF p. 38 (GPR $34,852,600; $34,585,800); agency Budget Summary, PDF p. 61 (FED, PR, SEG by year)",
+   "values": {
+    "all": 1314745600,
+    "gf": 69438400,
+    "fed": 282966800,
+    "oth": 962340400
+   }
+  },
+  {
+   "printed_name": "Agriculture, Trade and Consumer Protection",
+   "dept_ids": [
+    "wi-20_115"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $142,433,800; 2026-27 $135,293,400); Table 7, PDF p. 38 (GPR $45,919,100; $38,392,000); agency Budget Summary, PDF p. 70 (FED, PR, SEG by year)",
+   "values": {
+    "all": 277727200,
+    "gf": 84311100,
+    "fed": 34038400,
+    "oth": 159377700
+   }
+  },
+  {
+   "printed_name": "Appropriation Obligation Bonds",
+   "dept_ids": [
+    "wi-20_505"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $323,449,500; 2026-27 $260,102,300); Table 7, PDF p. 38 (GPR $323,449,500; $260,102,300); agency Budget Summary, PDF p. 79 (FED, PR, SEG by year)",
+   "values": {
+    "all": 583551800,
+    "gf": 583551800,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Board for People with Developmental Disabilities",
+   "dept_ids": [
+    "wi-20_438"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,885,500; 2026-27 $1,796,400); Table 7, PDF p. 38 (GPR $114,200; $114,200); agency Budget Summary, PDF p. 81 (FED, PR, SEG by year)",
+   "values": {
+    "all": 3681900,
+    "gf": 228400,
+    "fed": 3453500,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Board of Commissioners of Public Lands",
+   "dept_ids": [
+    "wi-20_507"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,981,500; 2026-27 $1,981,500); Table 7, PDF p. 38 (GPR $1,615,600; $1,615,600); agency Budget Summary, PDF p. 82 (FED, PR, SEG by year)",
+   "values": {
+    "all": 3963000,
+    "gf": 3231200,
+    "fed": 105400,
+    "oth": 626400
+   }
+  },
+  {
+   "printed_name": "Board on Aging and Long-Term Care",
+   "dept_ids": [
+    "wi-20_432"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $4,781,900; 2026-27 $4,761,100); Table 7, PDF p. 38 (GPR $2,197,200; $2,200,900); agency Budget Summary, PDF p. 84 (FED, PR, SEG by year)",
+   "values": {
+    "all": 9543000,
+    "gf": 4398100,
+    "fed": 0,
+    "oth": 5144900
+   }
+  },
+  {
+   "printed_name": "Building Commission",
+   "dept_ids": [
+    "wi-20_867"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $82,802,500; 2026-27 $60,797,300); Table 7, PDF p. 38 (GPR $79,473,100; $56,960,700); agency Budget Summary, PDF p. 88 (FED, PR, SEG by year)",
+   "values": {
+    "all": 143599800,
+    "gf": 136433800,
+    "fed": 0,
+    "oth": 7166000
+   }
+  },
+  {
+   "printed_name": "Child Abuse and Neglect Prevention Board",
+   "dept_ids": [
+    "wi-20_433"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $4,376,700; 2026-27 $4,376,700); Table 7, PDF p. 38 (GPR $1,995,000; $1,995,000); agency Budget Summary, PDF p. 102 (FED, PR, SEG by year)",
+   "values": {
+    "all": 8753400,
+    "gf": 3990000,
+    "fed": 1312400,
+    "oth": 3451000
+   }
+  },
+  {
+   "printed_name": "Children and Families",
+   "dept_ids": [
+    "wi-20_437"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,789,491,000; 2026-27 $1,760,420,400); Table 7, PDF p. 38 (GPR $476,778,700; $544,101,600); agency Budget Summary, PDF p. 103 (FED, PR, SEG by year)",
+   "values": {
+    "all": 3549911400,
+    "gf": 1020880300,
+    "fed": 2156148900,
+    "oth": 372882200
+   }
+  },
+  {
+   "printed_name": "Circuit Courts",
+   "dept_ids": [
+    "wi-20_625"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $132,011,100; 2026-27 $132,011,100); Table 7, PDF p. 38 (GPR $131,778,400; $131,778,400); agency Budget Summary, PDF p. 122 (FED, PR, SEG by year)",
+   "values": {
+    "all": 264022200,
+    "gf": 263556800,
+    "fed": 0,
+    "oth": 465400
+   }
+  },
+  {
+   "printed_name": "Compensation Reserves",
+   "dept_ids": [],
+   "no_dept_reason": "Statewide pay-plan reserves, not an agency appropriation in the Chapter 20 schedule; the chart excludes them (see the Wisconsin notes).",
+   "locator": "Table 2, PDF p. 24",
+   "values": {}
+  },
+  {
+   "printed_name": "Corrections",
+   "dept_ids": [
+    "wi-20_410"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,936,570,300; 2026-27 $1,974,614,900); Table 7, PDF p. 38 (GPR $1,755,135,000; $1,791,628,200); agency Budget Summary, PDF p. 126 (FED, PR, SEG by year)",
+   "values": {
+    "all": 3911185200,
+    "gf": 3546763200,
+    "fed": 5798000,
+    "oth": 358624000
+   }
+  },
+  {
+   "printed_name": "Court of Appeals",
+   "dept_ids": [
+    "wi-20_660"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $12,936,600; 2026-27 $12,946,900); Table 7, PDF p. 38 (GPR $12,936,600; $12,946,900); agency Budget Summary, PDF p. 136 (FED, PR, SEG by year)",
+   "values": {
+    "all": 25883500,
+    "gf": 25883500,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "District Attorneys",
+   "dept_ids": [
+    "wi-20_475"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $80,168,500; 2026-27 $83,823,700); Table 7, PDF p. 38 (GPR $74,569,000; $77,853,900); agency Budget Summary, PDF p. 137 (FED, PR, SEG by year)",
+   "values": {
+    "all": 163992200,
+    "gf": 152422900,
+    "fed": 0,
+    "oth": 11569300
+   }
+  },
+  {
+   "printed_name": "Educational Communications Board",
+   "dept_ids": [
+    "wi-20_225"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $22,114,800; 2026-27 $22,089,200); Table 7, PDF p. 38 (GPR $6,341,300; $6,303,800); agency Budget Summary, PDF p. 140 (FED, PR, SEG by year)",
+   "values": {
+    "all": 44204000,
+    "gf": 12645100,
+    "fed": 0,
+    "oth": 31558900
+   }
+  },
+  {
+   "printed_name": "Elections Commission",
+   "dept_ids": [
+    "wi-20_510"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $6,888,100; 2026-27 $6,759,500); Table 7, PDF p. 38 (GPR $5,373,100; $5,373,100); agency Budget Summary, PDF p. 142 (FED, PR, SEG by year)",
+   "values": {
+    "all": 13647600,
+    "gf": 10746200,
+    "fed": 1966800,
+    "oth": 934600
+   }
+  },
+  {
+   "printed_name": "Employee Trust Funds",
+   "dept_ids": [
+    "wi-20_515"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $134,821,300; 2026-27 $63,817,100); Table 7, PDF p. 38 (GPR $12,200; $8,000); agency Budget Summary, PDF p. 144 (FED, PR, SEG by year)",
+   "values": {
+    "all": 198638400,
+    "gf": 20200,
+    "fed": 0,
+    "oth": 198618200
+   }
+  },
+  {
+   "printed_name": "Employment Relations Commission",
+   "dept_ids": [
+    "wi-20_425"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,127,800; 2026-27 $1,129,100); Table 7, PDF p. 38 (GPR $982,200; $983,500); agency Budget Summary, PDF p. 146 (FED, PR, SEG by year)",
+   "values": {
+    "all": 2256900,
+    "gf": 1965700,
+    "fed": 0,
+    "oth": 291200
+   }
+  },
+  {
+   "printed_name": "Environmental Improvement Fund",
+   "dept_ids": [
+    "wi-20_320"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $10,581,100; 2026-27 $8,437,200); Table 7, PDF p. 38 (GPR $6,081,100; $4,437,200); agency Budget Summary, PDF p. 147 (FED, PR, SEG by year)",
+   "values": {
+    "all": 19018300,
+    "gf": 10518300,
+    "fed": 0,
+    "oth": 8500000
+   }
+  },
+  {
+   "printed_name": "Ethics Commission",
+   "dept_ids": [
+    "wi-20_521"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $1,870,100; 2026-27 $1,870,600); Table 7, PDF p. 38 (GPR $1,209,300; $1,203,500); agency Budget Summary, PDF p. 149 (FED, PR, SEG by year)",
+   "values": {
+    "all": 3740700,
+    "gf": 2412800,
+    "fed": 0,
+    "oth": 1327900
+   }
+  },
+  {
+   "printed_name": "Financial Institutions",
+   "dept_ids": [
+    "wi-20_144"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $22,860,100; 2026-27 $22,374,700); Table 7: no row (no GPR); agency Budget Summary, PDF p. 151 (FED, PR, SEG by year)",
+   "values": {
+    "all": 45234800,
+    "gf": 0,
+    "fed": 0,
+    "oth": 45234800
+   }
+  },
+  {
+   "printed_name": "Fox River Navigational System Authority",
+   "dept_ids": [
+    "wi-20_373"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $131,700; 2026-27 $131,700); Table 7: no row (no GPR); agency Budget Summary, PDF p. 152 (FED, PR, SEG by year)",
+   "values": {
+    "all": 263400,
+    "gf": 0,
+    "fed": 0,
+    "oth": 263400
+   }
+  },
+  {
+   "printed_name": "Governor",
+   "dept_ids": [
+    "wi-20_525"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $4,834,400; 2026-27 $4,834,400); Table 7, PDF p. 38 (GPR $4,834,400; $4,834,400); agency Budget Summary, PDF p. 164 (FED, PR, SEG by year)",
+   "values": {
+    "all": 9668800,
+    "gf": 9668800,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Health Services",
+   "dept_ids": [
+    "wi-20_435"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $20,203,861,600; 2026-27 $20,994,883,000); Table 7, PDF p. 38 (GPR $5,891,731,800; $6,224,439,700); agency Budget Summary, PDF p. 165 (FED, PR, SEG by year)",
+   "values": {
+    "all": 41198744600,
+    "gf": 12116171500,
+    "fed": 21809528500,
+    "oth": 7273044600
+   }
+  },
+  {
+   "printed_name": "Higher Educational Aids Board",
+   "dept_ids": [
+    "wi-20_235"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $152,340,700; 2026-27 $158,595,600); Table 7, PDF p. 38 (GPR $150,499,200; $156,727,600); agency Budget Summary, PDF p. 193 (FED, PR, SEG by year)",
+   "values": {
+    "all": 310936300,
+    "gf": 307226800,
+    "fed": 300000,
+    "oth": 3409500
+   }
+  },
+  {
+   "printed_name": "Historical Society",
+   "dept_ids": [
+    "wi-20_245"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $44,900,900; 2026-27 $43,313,400); Table 7, PDF p. 38 (GPR $29,106,800; $27,276,700); agency Budget Summary, PDF p. 195 (FED, PR, SEG by year)",
+   "values": {
+    "all": 88214300,
+    "gf": 56383500,
+    "fed": 5523300,
+    "oth": 26307500
+   }
+  },
+  {
+   "printed_name": "Insurance",
+   "dept_ids": [
+    "wi-20_145"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $316,914,300; 2026-27 $351,945,400); Table 7, PDF p. 38 (GPR $30,851,300; $41,712,800); agency Budget Summary, PDF p. 198 (FED, PR, SEG by year)",
+   "values": {
+    "all": 668859700,
+    "gf": 72564100,
+    "fed": 422435900,
+    "oth": 173859700
+   }
+  },
+  {
+   "printed_name": "Investment Board",
+   "dept_ids": [
+    "wi-20_536"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $102,814,700; 2026-27 $102,814,700); Table 7: no row (no GPR); agency Budget Summary, PDF p. 202 (FED, PR, SEG by year)",
+   "values": {
+    "all": 205629400,
+    "gf": 0,
+    "fed": 0,
+    "oth": 205629400
+   }
+  },
+  {
+   "printed_name": "Judicial Commission",
+   "dept_ids": [
+    "wi-20_665"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $379,300; 2026-27 $379,600); Table 7, PDF p. 39 (GPR $379,300; $379,600); agency Budget Summary, PDF p. 203 (FED, PR, SEG by year)",
+   "values": {
+    "all": 758900,
+    "gf": 758900,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Judicial Council",
+   "dept_ids": [
+    "wi-20_670"
+   ],
+   "locator": "Table 2, PDF p. 24 (2025-26 $124,500; 2026-27 $157,900); Table 7, PDF p. 39 (GPR $124,500; $157,900); agency Budget Summary, PDF p. 204 (FED, PR, SEG by year)",
+   "values": {
+    "all": 282400,
+    "gf": 282400,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Justice",
+   "dept_ids": [
+    "wi-20_455"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $219,065,800; 2026-27 $213,763,700); Table 7, PDF p. 39 (GPR $115,692,200; $89,395,800); agency Budget Summary, PDF p. 205 (FED, PR, SEG by year)",
+   "values": {
+    "all": 432829500,
+    "gf": 205088000,
+    "fed": 92910700,
+    "oth": 134830800
+   }
+  },
+  {
+   "printed_name": "Kickapoo Reserve Management Board",
+   "dept_ids": [
+    "wi-20_385"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $1,099,500; 2026-27 $1,099,500); Table 7: no row (no GPR); agency Budget Summary, PDF p. 210 (FED, PR, SEG by year)",
+   "values": {
+    "all": 2199000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 2199000
+   }
+  },
+  {
+   "printed_name": "Labor and Industry Review Commission",
+   "dept_ids": [
+    "wi-20_427"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $3,052,300; 2026-27 $3,052,300); Table 7, PDF p. 39 (GPR $165,800; $165,800); agency Budget Summary, PDF p. 211 (FED, PR, SEG by year)",
+   "values": {
+    "all": 6104600,
+    "gf": 331600,
+    "fed": 0,
+    "oth": 5773000
+   }
+  },
+  {
+   "printed_name": "Legislature",
+   "dept_ids": [
+    "wi-20_765"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $100,670,600; 2026-27 $100,734,200); Table 7, PDF p. 39 (GPR $98,014,700; $98,074,200); agency Budget Summary, PDF p. 212 (FED, PR, SEG by year)",
+   "values": {
+    "all": 201404800,
+    "gf": 196088900,
+    "fed": 0,
+    "oth": 5315900
+   }
+  },
+  {
+   "printed_name": "Lieutenant Governor",
+   "dept_ids": [
+    "wi-20_540"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $492,800; 2026-27 $492,800); Table 7, PDF p. 39 (GPR $492,800; $492,800); agency Budget Summary, PDF p. 214 (FED, PR, SEG by year)",
+   "values": {
+    "all": 985600,
+    "gf": 985600,
+    "fed": 0,
+    "oth": 0
+   }
+  },
+  {
+   "printed_name": "Lower Wisconsin State Riverway Board",
+   "dept_ids": [
+    "wi-20_360"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $284,000; 2026-27 $284,000); Table 7: no row (no GPR); agency Budget Summary, PDF p. 215 (FED, PR, SEG by year)",
+   "values": {
+    "all": 568000,
+    "gf": 0,
+    "fed": 0,
+    "oth": 568000
+   }
+  },
+  {
+   "printed_name": "Medical College of Wisconsin",
+   "dept_ids": [
+    "wi-20_250"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $14,314,300; 2026-27 $13,977,600); Table 7, PDF p. 39 (GPR $14,066,800; $13,730,100); agency Budget Summary, PDF p. 216 (FED, PR, SEG by year)",
+   "values": {
+    "all": 28291900,
+    "gf": 27796900,
+    "fed": 0,
+    "oth": 495000
+   }
+  },
+  {
+   "printed_name": "Military Affairs",
+   "dept_ids": [
+    "wi-20_465"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $308,208,200; 2026-27 $214,655,200); Table 7, PDF p. 39 (GPR $131,727,700; $39,951,300); agency Budget Summary, PDF p. 217 (FED, PR, SEG by year)",
+   "values": {
+    "all": 522863400,
+    "gf": 171679000,
+    "fed": 231104000,
+    "oth": 120080400
+   }
+  },
+  {
+   "printed_name": "Miscellaneous Appropriations",
+   "dept_ids": [
+    "wi-20_855"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $250,656,900; 2026-27 $244,503,300); Table 7, PDF p. 39 (GPR $219,048,700; $212,313,300); agency Budget Summary, PDF p. 224 (FED, PR, SEG by year)",
+   "values": {
+    "all": 495160200,
+    "gf": 431362000,
+    "fed": 0,
+    "oth": 63798200
+   }
+  },
+  {
+   "printed_name": "Natural Resources",
+   "dept_ids": [
+    "wi-20_370"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $650,209,900; 2026-27 $607,036,300); Table 7, PDF p. 39 (GPR $131,818,400; $94,340,200); agency Budget Summary, PDF p. 227 (FED, PR, SEG by year)",
+   "values": {
+    "all": 1257246200,
+    "gf": 226158600,
+    "fed": 187920000,
+    "oth": 843167600
+   }
+  },
+  {
+   "printed_name": "Program Supplements",
+   "dept_ids": [
+    "wi-20_865"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $124,549,100; 2026-27 $42,424,300); Table 7, PDF p. 39 (GPR $80,449,100; $37,424,300); agency Budget Summary, PDF p. 245 (FED, PR, SEG by year)",
+   "values": {
+    "all": 164373400,
+    "gf": 115273400,
+    "fed": 0,
+    "oth": 49100000
+   },
+   "kind": "derived_from_official",
+   "note": "Printed all funds $166,973,400 and GPR $117,873,400, less $2,600,000 GPR: the starred Transportation item in the Joint Committee on Finance supplemental appropriations table (PDF p. 246), which the LFB footnote says 'was inadvertently not included in the Chapter 20 schedule of appropriations'."
+  },
+  {
+   "printed_name": "Public Defender",
+   "dept_ids": [
+    "wi-20_550"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $138,557,700; 2026-27 $142,236,400); Table 7, PDF p. 39 (GPR $137,047,300; $140,725,300); agency Budget Summary, PDF p. 247 (FED, PR, SEG by year)",
+   "values": {
+    "all": 280794100,
+    "gf": 277772600,
+    "fed": 0,
+    "oth": 3021500
+   }
+  },
+  {
+   "printed_name": "Public Instruction",
+   "dept_ids": [
+    "wi-20_255"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $9,284,842,800; 2026-27 $9,429,730,800); Table 7, PDF p. 39 (GPR $8,238,242,000; $8,382,618,200); agency Budget Summary, PDF p. 249 (FED, PR, SEG by year)",
+   "values": {
+    "all": 18714573600,
+    "gf": 16620860200,
+    "fed": 1776044800,
+    "oth": 317668600
+   }
+  },
+  {
+   "printed_name": "Public Service Commission",
+   "dept_ids": [
+    "wi-20_155"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $38,660,300; 2026-27 $38,295,400); Table 7: no row (no GPR); agency Budget Summary, PDF p. 263 (FED, PR, SEG by year)",
+   "values": {
+    "all": 76955700,
+    "gf": 0,
+    "fed": 12541000,
+    "oth": 64414700
+   }
+  },
+  {
+   "printed_name": "Revenue",
+   "dept_ids": [
+    "wi-20_566"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $263,793,200; 2026-27 $263,699,200); Table 7, PDF p. 39 (GPR $209,178,100; $208,976,800); agency Budget Summary, PDF p. 265 (FED, PR, SEG by year)",
+   "values": {
+    "all": 527492400,
+    "gf": 418154900,
+    "fed": 0,
+    "oth": 109337500
+   }
+  },
+  {
+   "printed_name": "Safety and Professional Services",
+   "dept_ids": [
+    "wi-20_165"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $76,302,900; 2026-27 $76,303,000); Table 7: no row (no GPR); agency Budget Summary, PDF p. 271 (FED, PR, SEG by year)",
+   "values": {
+    "all": 152605900,
+    "gf": 0,
+    "fed": 961600,
+    "oth": 151644300
+   }
+  },
+  {
+   "printed_name": "Secretary of State",
+   "dept_ids": [
+    "wi-20_575"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $320,200; 2026-27 $320,200); Table 7: no row (no GPR); agency Budget Summary, PDF p. 274 (FED, PR, SEG by year)",
+   "values": {
+    "all": 640400,
+    "gf": 0,
+    "fed": 0,
+    "oth": 640400
+   }
+  },
+  {
+   "printed_name": "Shared Revenue and Tax Relief",
+   "dept_ids": [
+    "wi-20_835"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $3,836,572,000; 2026-27 $3,866,855,500); Table 7, PDF p. 39 (GPR $1,981,273,100; $1,979,669,700); agency Budget Summary, PDF p. 275 (FED, PR, SEG by year)",
+   "values": {
+    "all": 7703427500,
+    "gf": 3960942800,
+    "fed": 0,
+    "oth": 3742484700
+   }
+  },
+  {
+   "printed_name": "State Fair Park Board",
+   "dept_ids": [
+    "wi-20_190"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $23,715,800; 2026-27 $23,516,300); Table 7, PDF p. 39 (GPR $2,043,300; $1,869,900); agency Budget Summary, PDF p. 283 (FED, PR, SEG by year)",
+   "values": {
+    "all": 47232100,
+    "gf": 3913200,
+    "fed": 0,
+    "oth": 43318900
+   }
+  },
+  {
+   "printed_name": "State Treasurer",
+   "dept_ids": [
+    "wi-20_585"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $141,300; 2026-27 $141,300); Table 7: no row (no GPR); agency Budget Summary, PDF p. 284 (FED, PR, SEG by year)",
+   "values": {
+    "all": 282600,
+    "gf": 0,
+    "fed": 0,
+    "oth": 282600
+   }
+  },
+  {
+   "printed_name": "Supreme Court",
+   "dept_ids": [
+    "wi-20_680"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $40,167,300; 2026-27 $40,197,200); Table 7, PDF p. 39 (GPR $20,749,200; $20,761,400); agency Budget Summary, PDF p. 285 (FED, PR, SEG by year)",
+   "values": {
+    "all": 80364500,
+    "gf": 41510600,
+    "fed": 1058500,
+    "oth": 37795400
+   }
+  },
+  {
+   "printed_name": "Tourism",
+   "dept_ids": [
+    "wi-20_380"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $55,431,500; 2026-27 $21,521,800); Table 7, PDF p. 39 (GPR $43,723,700; $9,814,000); agency Budget Summary, PDF p. 287 (FED, PR, SEG by year)",
+   "values": {
+    "all": 76953300,
+    "gf": 53537700,
+    "fed": 1666400,
+    "oth": 21749200
+   }
+  },
+  {
+   "printed_name": "Transportation",
+   "dept_ids": [
+    "wi-20_395"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $4,229,652,900; 2026-27 $4,091,119,600); Table 7, PDF p. 39 (GPR $192,625,400; $181,345,500); agency Budget Summary, PDF p. 290 (FED, PR, SEG by year)",
+   "values": {
+    "all": 8320772500,
+    "gf": 373970900,
+    "fed": 2316232900,
+    "oth": 5630568700
+   }
+  },
+  {
+   "printed_name": "University of Wisconsin System",
+   "dept_ids": [
+    "wi-20_285"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $7,970,271,300; 2026-27 $7,961,495,200); Table 7, PDF p. 39 (GPR $1,362,039,100; $1,366,677,100); agency Budget Summary, PDF p. 321 (FED, PR, SEG by year)",
+   "values": {
+    "all": 15931766500,
+    "gf": 2728716200,
+    "fed": 3787247800,
+    "oth": 9415802500
+   }
+  },
+  {
+   "printed_name": "Veterans Affairs",
+   "dept_ids": [
+    "wi-20_485"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $162,875,800; 2026-27 $155,037,200); Table 7, PDF p. 39 (GPR $9,412,800; $1,908,200); agency Budget Summary, PDF p. 326 (FED, PR, SEG by year)",
+   "values": {
+    "all": 317913000,
+    "gf": 11321000,
+    "fed": 6393000,
+    "oth": 300199000
+   }
+  },
+  {
+   "printed_name": "Wisconsin Economic Development Corporation",
+   "dept_ids": [
+    "wi-20_192"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $48,600,000; 2026-27 $44,300,000); Table 7, PDF p. 39 (GPR $5,000,000; $0); agency Budget Summary, PDF p. 332 (FED, PR, SEG by year)",
+   "values": {
+    "all": 92900000,
+    "gf": 5000000,
+    "fed": 0,
+    "oth": 87900000
+   }
+  },
+  {
+   "printed_name": "Wisconsin Technical College System",
+   "dept_ids": [
+    "wi-20_292"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $633,374,200; 2026-27 $631,082,000); Table 7, PDF p. 39 (GPR $595,259,800; $592,967,600); agency Budget Summary, PDF p. 334 (FED, PR, SEG by year)",
+   "values": {
+    "all": 1264456200,
+    "gf": 1188227400,
+    "fed": 66703600,
+    "oth": 9525200
+   }
+  },
+  {
+   "printed_name": "Workforce Development",
+   "dept_ids": [
+    "wi-20_445"
+   ],
+   "locator": "Table 2, PDF p. 25 (2025-26 $403,163,900; 2026-27 $393,912,000); Table 7, PDF p. 39 (GPR $66,334,800; $67,340,200); agency Budget Summary, PDF p. 337 (FED, PR, SEG by year)",
+   "values": {
+    "all": 797075900,
+    "gf": 133675000,
+    "fed": 449950100,
+    "oth": 213450800
+   }
+  }
+ ],
+ "exempt": []
+}

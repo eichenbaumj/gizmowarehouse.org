@@ -5,6 +5,8 @@ import datetime as dt
 import json
 
 from common import OUT_DIR, write_state_json
+from explain.compose import compose
+from build_one import run_agency_extractor
 from parse_fl import parse_fl
 from parse_ga import parse_ga
 from parse_oh import parse_oh
@@ -37,6 +39,8 @@ def main() -> None:
         payload = fn()
         abbr = payload["meta"]["abbr"]
         write_state_json(abbr, payload)
+        compose(abbr, payload)
+        run_agency_extractor(abbr)
         meta_entry = {k: v for k, v in payload["meta"].items() if k != "notes"}
         index_states.append(meta_entry)
         by_abbr[abbr] = payload
