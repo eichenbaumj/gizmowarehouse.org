@@ -367,3 +367,13 @@ describe("state-budget-sankey click-to-explain", () => {
     },
   );
 });
+
+describe("state-budget-sankey card text", () => {
+  it.skipIf(!HAS_DATA)("the card summary's line-item count matches the data", async () => {
+    const { gizmos } = await import("@/data/gizmos");
+    const card = gizmos.find((g: { slug: string }) => g.slug === "state-budget-sankey") as { summary: string };
+    const ctx = readJson<{ total_line_items: string }>("context.json");
+    const m = card.summary.match(/([\d,]+) line items/);
+    expect(m?.[1]).toBe(ctx.total_line_items);
+  });
+});
