@@ -51754,6 +51754,8 @@ const ABSOLUTE_URL_REGEX = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
 const lastmod = {
 	"/": "2026-12-02",
+	"/gizmo/state-budget-sankey": "2026-12-08",
+	"state-budget-sankey": "2026-12-08",
 	"/gizmo/citi-bike-price-cap": "2026-12-02",
 	"citi-bike-price-cap": "2026-12-02",
 	"/gizmo/data-center-utility-bills": "2026-11-24",
@@ -51762,8 +51764,8 @@ const lastmod = {
 	"hoyt-schermerhorn-crime-analysis": "2026-11-05",
 	"/gizmo/self-insurance-cost": "2026-10-14",
 	"self-insurance-cost": "2026-10-14",
-	"/gizmo/daf-yomi": "2026-09-20",
-	"daf-yomi": "2026-09-20",
+	"/gizmo/daf-yomi": "2026-12-06",
+	"daf-yomi": "2026-12-06",
 	"/gizmo/only-way-to-start-is-by-starting": "2026-09-16",
 	"only-way-to-start-is-by-starting": "2026-09-16",
 	"/gizmo/gospel-of-claude-code": "2026-08-31",
@@ -52008,6 +52010,16 @@ function categoryFromSlug(slug) {
   return ALL_CATEGORIES.find((c) => categorySlug(c) === slug);
 }
 const gizmos = [
+  {
+    slug: "state-budget-sankey",
+    title: "Where the State's Money Goes",
+    categories: ["State Government"],
+    date: "2026-12",
+    summary: "Ohio, Texas, Wisconsin, Georgia, and Florida swear in new governors in January 2027. I put their enacted budgets, plus Virginia's, into one drill-down chart of 9,135 line items. In all six, state general fund money is under half the budget.",
+    seoTitle: "Where the State's Money Goes: Six State Budgets by Agency",
+    metaDescription: "Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.",
+    dataContextUrl: "/data/state-budget-sankey/context.json"
+  },
   {
     slug: "citi-bike-price-cap",
     title: "The Math on the Citi Bike Cap",
@@ -93552,6 +93564,30 @@ The contract ends in May 2029, and the city will have to decide how bike share w
 The method, sources, and code are in the [methodology notes](/gizmo/citi-bike-price-cap/methodology).
 `;
 
+const stateBudgetSankey = `
+A governor elected in November gets nine to eleven weeks before taking office, and the first executive budget comes due soon after. The appropriations act waiting for the transition team runs past a thousand line items in five of these six states, spread across dedicated trust funds and federal grants. I put six recent enacted budgets into one color-coded Sankey. Five of them (Ohio, Texas, Wisconsin, Georgia, and Florida) belong to states swearing in a new governor in January 2027, and the sixth is Virginia, whose new governor took office in January 2026.
+
+<state-budget-sankey></state-budget-sankey>
+
+## Start by toggling to General Fund
+
+On the default All Funds view, budgets look more flexible than they are. Ohio's HB 96 appropriates {oh_all} over two years once pass-throughs and double counts come out ({oh_gross} as printed), and Texas's SB 1 appropriates {tx_all}. The general fund supplies {oh_gf_pct} of Ohio's ({oh_gf}, counting only the state money in its General Revenue Fund) and {tx_gf_pct} of Texas's ({tx_gf}). Federal grants, fees, lottery proceeds, and motor fuel taxes come with legal limits on what they can pay for. General fund money is freer, though much of it already goes to school aid formulas and the state share of Medicaid. **General Fund Only** shows what is left without the restricted money. Each state defines its general fund differently, and the line just above the chart says how.
+
+Transportation shows the difference best. Texas pays for highways from the State Highway Fund, federal reimbursements, and voter-approved transfers of oil and gas severance taxes and sales taxes, so the Texas Department of Transportation drops from {tx_dot_all} in All Funds to {tx_dot_gf} in General Revenue. Ohio's highway budget is a separate bill (HB 54), so its Department of Transportation shows only {oh_odot} of transit, airport, and rail money.
+
+## Zoom into an agency
+
+Click an agency to zoom in. The Ohio Department of Medicaid ({oh_medicaid_all}) splits into {oh_medicaid_gf} from the general fund, {oh_medicaid_fed} federal, and {oh_medicaid_other} from dedicated funds, the largest being the hospital franchise fee ({oh_hff}). Ohio runs {oh_grf_fed} of the federal share through its General Revenue Fund, so the GRF bar in that view reads {oh_mcd_grf} even though only {oh_medicaid_gf} of it is state money.
+
+**Compare & Tradeoffs** sets up to four agencies or programs side by side and shows how deep the cuts elsewhere would go to pay for a new general fund initiative.
+
+## Sources and definitions
+
+All six budgets are shown as enacted, after the governors' vetoes. Each state's totals start from figures its legislature or budget office published, and the notes under the chart say what I left out, what each general fund includes, and where a number is an estimate. These are amounts appropriated, not what the states end up spending. **Annualized / yr** and **Per Resident / yr** divide two-year budgets by two, so biennial and annual states sit on the same yearly scale. Population is the 2024 Census estimate.
+
+Want another state added? Email me at [joe@group17a.com](mailto:joe@group17a.com).
+`;
+
 const gizmoContent = {
   "data-center-restriction-cost": dataCenterRestrictionCost,
   "nyc-public-grocery-new-math": groceryMath30,
@@ -93569,7 +93605,8 @@ const gizmoContent = {
   "self-insurance-cost": selfInsuranceCost,
   "hoyt-schermerhorn-crime-analysis": hoytSchermerhornCrimeAnalysis,
   "data-center-utility-bills": dataCenterUtilityBills,
-  "citi-bike-price-cap": citiBikePriceCap
+  "citi-bike-price-cap": citiBikePriceCap,
+  "state-budget-sankey": stateBudgetSankey
 };
 const gizmoBlufContent = {
   "public-private-compensation-comparison": bluf,
@@ -93585,7 +93622,7 @@ const national = {
 	urban_loss_2028_high_mitigation: 4900000,
 	urban_loss_2028_low_mitigation: 10100000
 };
-const states$1 = [
+const states$2 = [
 	{
 		state_fips: "06",
 		state_abbr: "CA",
@@ -95467,7 +95504,7 @@ const states$1 = [
 const stateSummary = {
 	version: version$2,
 	national: national,
-	states: states$1};
+	states: states$2};
 
 const version$1 = "v8.1-2026-12-02";
 const lossBreakdown = {
@@ -188788,7 +188825,7 @@ const CB_COLORS = {
 };
 const fmtMoney = (v, digits = 2) => `$${v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
 const fmtMillions = (v, d = 1) => `$${(v / 1e6).toFixed(d)}M`;
-const fmtPct = (v, d = 0) => `${(v * 100).toFixed(d)}%`;
+const fmtPct$1 = (v, d = 0) => `${(v * 100).toFixed(d)}%`;
 const fmtTimes = (v) => `${v.toFixed(1)}×`;
 const fmtInt = (v) => Math.round(v).toLocaleString("en-US");
 
@@ -188947,16 +188984,16 @@ function StaticPriceCurve() {
 function StaticDurations() {
   const t = durations.totals;
   return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "cb-durations", caption: "Member e-bike rides that started in NYC in 2025, priced at today's rates against the deal.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
-    fmtPct(t.ridesSaving / t.rides),
+    fmtPct$1(t.ridesSaving / t.rides),
     " of ",
     fmtInt(t.rides),
     " member e-bike rides would get cheaper, saving ",
     fmtMillions(t.savings),
     " a year. Rides over 30 minutes are",
     " ",
-    fmtPct(t.ridesOver30 / t.rides),
+    fmtPct$1(t.ridesOver30 / t.rides),
     " of rides and ",
-    fmtPct(t.savingsOver30 / t.savings),
+    fmtPct$1(t.savingsOver30 / t.savings),
     " of the savings. The cap starts to matter at ",
     breakEven().toFixed(1),
     " minutes; the average member e-bike ride ran ",
@@ -188988,16 +189025,16 @@ function StaticSavingsMap() {
         });
         return /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: g.label }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(st.reduce((a, s) => a + s.rides, 0) / rides) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(st.reduce((a, s) => a + s.saving, 0) / total) })
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.rides, 0) / rides) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.saving, 0) / total) })
         ] }, g.label);
       }),
       ["Manhattan", "Brooklyn", "Queens", "Bronx"].map((b) => {
         const st = map.stations.filter((s) => s.borough === b);
         return /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: b }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(st.reduce((a, s) => a + s.rides, 0) / rides) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(st.reduce((a, s) => a + s.saving, 0) / total) })
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.rides, 0) / rides) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.saving, 0) / total) })
         ] }, b);
       })
     ] })
@@ -189020,6 +189057,283 @@ const cbEmbedsStatic = {
   "cb-savings-map": StaticSavingsMap,
   "cb-ledger": () => /* @__PURE__ */ jsxRuntimeExports.jsx(LedgerBody, { L: ledger }),
   "cb-calc": StaticCalc
+};
+
+const states$1 = [
+	{
+		abbr: "OH",
+		name: "Ohio",
+		cycle: "biennial",
+		years_in_cycle: 2,
+		fiscal_period: "FY 2026-2027",
+		transition_status: "new_gov_2027_flip",
+		transition_label: "New governor Jan 2027 (party flip)",
+		incoming_governor: "Amy Acton (D)",
+		bill: "HB 96 (136th GA)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2025-06-30",
+		population: 11883304,
+		program_label: "Fund group",
+		note_figures: {
+			excluded_fiduciary: 13203460642,
+			excluded_local_option: 10115810000,
+			excluded_isa_hld: 2871816757,
+			excluded_mcd_651655: 529297713,
+			excluded_go_debt: 1621650000,
+			mcd_651525_federal: 29940907572
+		},
+		gf_definition: "State-source General Revenue Fund (GRF); excludes $29.94B federal Medicaid GRF reimbursement (classified under Federal).",
+		scope_note: "Main operating budget as enacted after vetoes (HB 96): $172.35B net of $28.34B in pass-throughs and double counts, $200.69B gross. Excludes the separate transportation budget (HB 54).",
+		source_name: "Ohio Legislative Service Commission (HB 96 As Enacted)",
+		source_url: "https://www.lsc.ohio.gov/budget/136/main-operating-budget",
+		total_all_funds: 172350797248,
+		total_general_fund: 60564085744,
+		total_federal_funds: 82154801817,
+		total_other_funds: 29631909687,
+		excluded_passthroughs: 28342035112,
+		gross_bill_total: 200692832360,
+		offsets_total: 0,
+		dept_count: 97,
+		program_count: 189,
+		line_item_count: 1142
+	},
+	{
+		abbr: "TX",
+		name: "Texas",
+		cycle: "biennial",
+		years_in_cycle: 2,
+		fiscal_period: "FY 2026-2027",
+		transition_status: "new_gov_2027_flip",
+		transition_label: "New governor Jan 2027 (party flip)",
+		incoming_governor: "Gina Hinojosa (D)",
+		bill: "SB 1 (89th Leg., 2026-27 GAA)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2025-06-22",
+		population: 31290831,
+		line_fund_splits_estimated: true,
+		bill_amount_label: "bill",
+		bill_amount_basis: "Net of the agency's interagency-contract share; BillAmountUSD is the amount printed in the bill",
+		gf_definition: "General Revenue (GR) only; excludes $8.16B General Revenue-Dedicated accounts (classified under Other State).",
+		scope_note: "Post-veto 2026-27 General Appropriations Act as printed by LBB (SB 1, Articles I-X plus the Art. III Sec. 12 TSTC contingency): $338.17B net of $3.00B interagency contracts and transfers, $341.17B gross. Excludes the $283.1M SB 5 disaster supplemental.",
+		source_name: "Texas Legislative Budget Board (SB 1 2026-27 GAA, post-veto)",
+		source_url: "https://www.lbb.texas.gov/Documents/GAA/General_Appropriations_Act_2026_2027.pdf",
+		note_figures: {
+			brp_total: 2824944716,
+			rgi_total: 7196094944,
+			iac_agencies: 55
+		},
+		total_all_funds: 338168435394.94,
+		total_general_fund: 149793803272.88,
+		total_federal_funds: 102041130451.92,
+		total_other_funds: 86333501670.14,
+		excluded_passthroughs: 3002917970,
+		gross_bill_total: 341171353364.94,
+		offsets_total: 0,
+		dept_count: 223,
+		program_count: 416,
+		line_item_count: 1152
+	},
+	{
+		abbr: "WI",
+		name: "Wisconsin",
+		cycle: "biennial",
+		years_in_cycle: 2,
+		fiscal_period: "FY 2025-26 to FY 2026-27",
+		transition_status: "new_gov_2027_open",
+		transition_label: "New governor Jan 2027 (open seat)",
+		incoming_governor: "David Crowley (D)",
+		bill: "2025 Wisconsin Act 15 (SB 45)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2025-07-03",
+		population: 5960975,
+		note_figures: {
+			lfb_table1_gap: 7915900
+		},
+		gf_definition: "General Purpose Revenue (GPR) per 2025 Wisconsin Act 15 (§ 20.005(3)).",
+		scope_note: "Post-veto Chapter 20 appropriations schedule ($108.16B net of $2.40B internal service PR-S/SEG-S; $110.56B gross; excludes separate compensation reserves).",
+		source_name: "Wisconsin Legislature (2025 Act 15, § 20.005(3))",
+		source_url: "https://docs.legis.wisconsin.gov/2025/related/acts/15",
+		total_all_funds: 108160020700,
+		total_general_fund: 45688820300,
+		total_federal_funds: 33654312300,
+		total_other_funds: 28816888100,
+		excluded_passthroughs: 2403554900,
+		gross_bill_total: 110563575600,
+		offsets_total: 0,
+		dept_count: 55,
+		program_count: 129,
+		line_item_count: 1355
+	},
+	{
+		abbr: "GA",
+		name: "Georgia",
+		cycle: "annual",
+		years_in_cycle: 1,
+		fiscal_period: "FY 2027",
+		transition_status: "new_gov_2027_flip",
+		transition_label: "New governor Jan 2027 (party flip)",
+		bill: "HB 974 (FY 2027 Appropriations Act)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2026-05-12",
+		population: 11180878,
+		vetoes_applied: 14812054,
+		bill_amount_label: "as passed",
+		bill_amount_basis: "After the Governor's line-item veto; BillAmountUSD is the amount in the enrolled bill",
+		gf_definition: "State General Funds only; excludes $1.74B Lottery Funds and $2.61B Motor Fuel Funds (shown in Other State; Georgia's 'State Funds' total is ~$38.5B).",
+		scope_note: "FY 2027 Appropriations Act after the Governor's May 12 line-item vetoes (HB 974): $70.77B net of $5.79B intra-state transfers, $76.56B gross.",
+		source_name: "Georgia Office of Planning and Budget (HB 974 FY 2027)",
+		source_url: "https://opb.georgia.gov/budget-information/budget-documents/appropriations-bills",
+		total_all_funds: 70766425909,
+		total_general_fund: 32932202650,
+		total_federal_funds: 24693131717,
+		total_other_funds: 13141091542,
+		excluded_passthroughs: 5794163087,
+		gross_bill_total: 76560588996,
+		offsets_total: 0,
+		dept_count: 51,
+		program_count: 367,
+		line_item_count: 765
+	},
+	{
+		abbr: "FL",
+		name: "Florida",
+		cycle: "annual",
+		years_in_cycle: 1,
+		fiscal_period: "FY 2026-2027",
+		transition_status: "new_gov_2027_open",
+		transition_label: "New governor Jan 2027 (open seat)",
+		bill: "HB 5001-E (FY 2026-27 GAA)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2026-06-29",
+		vetoes_applied: 659997501,
+		bill_amount_label: "as passed",
+		bill_amount_basis: "After the Governor's line-item veto; BillAmountUSD is the amount in the enrolled bill",
+		population: 23372215,
+		gf_definition: "General Revenue Fund (GR); excludes Educational Enhancement Lottery Trust Fund ($2.46B) and state trust funds.",
+		scope_note: "FY 2026-27 General Appropriations Act (HB 5001-E), Sections 1-7, after the Governor's June 29 line-item vetoes: $113.80B, of which $51.79B is General Revenue.",
+		source_name: "Florida Legislature (Enrolled HB 5001-E, 2026E)",
+		source_url: "https://www.flsenate.gov/Session/Bill/2026E/5001",
+		note_figures: {
+			enrolled_all: 114461515410,
+			enrolled_gf: 52295826336,
+			vetoed_gr: 503157890,
+			vetoed_trust: 156839611,
+			vetoed_federal_trust: 38356058,
+			vetoed_state_trust: 118483553,
+			federal_gap: 4338675144
+		},
+		total_all_funds: 113801517909,
+		total_general_fund: 51792668446,
+		total_federal_funds: 30842357252,
+		total_other_funds: 31166492211,
+		excluded_passthroughs: 0,
+		gross_bill_total: 113801517909,
+		offsets_total: 0,
+		dept_count: 34,
+		program_count: 189,
+		line_item_count: 3486
+	},
+	{
+		abbr: "VA",
+		name: "Virginia",
+		cycle: "biennial",
+		years_in_cycle: 2,
+		fiscal_period: "FY 2027-2028",
+		transition_status: "new_gov_2026",
+		transition_label: "New governor Jan 2026 (2026-28 biennium)",
+		incoming_governor: "Abigail Spanberger (D)",
+		bill: "Chapter 1 (HB 30, 2026 Sp. Sess. I)",
+		enactment_status: "enacted_post_veto",
+		enacted_date: "2026-06-29",
+		population: 8811195,
+		note_figures: {
+			operating_signed_net: 198121130853,
+			negative_adjustments: 24409004,
+			uva_medical_center: 7977628224,
+			dbhds_grants_to_localities: 1647244104
+		},
+		gf_definition: "General Fund (GF) per Virginia DPB Chapter 1 Operating Details.",
+		scope_note: "Biennial operating budget as enacted after the Governor's amendments and vetoes (Chapter 1, Part 1): $203.53B, less $5.41B of internal-service charges. The chart shows $198.15B, setting aside $24.4M of negative adjustments. Part 2 capital outlay ($3.38B) is not included.",
+		source_name: "Virginia Dept. of Planning and Budget (Chapter 1 Operating Details)",
+		source_url: "https://dpb.virginia.gov/budget/budget.cfm",
+		total_all_funds: 198145539857,
+		total_general_fund: 73728502127,
+		total_federal_funds: 48707000127,
+		total_other_funds: 75710037603,
+		excluded_passthroughs: 5410584732,
+		gross_bill_total: 203531715585,
+		offsets_total: -24409004,
+		dept_count: 181,
+		program_count: 460,
+		line_item_count: 1235
+	}
+];
+const budgetIndex = {
+	states: states$1
+};
+
+function fmtDollars(amount, basis = "enacted") {
+  const abs = Math.abs(amount);
+  const sign = amount < 0 ? "-" : "";
+  if (basis === "per_capita") {
+    if (abs >= 1e3) return `${sign}$${Math.round(abs).toLocaleString("en-US")}`;
+    if (abs >= 10) return `${sign}$${abs.toFixed(0)}`;
+    if (abs >= 0.01) return `${sign}$${abs.toFixed(2)}`;
+    return "$0";
+  }
+  if (abs >= 1e12) return `${sign}$${(abs / 1e12).toFixed(2)}T`;
+  if (abs >= 1e9) return `${sign}$${(abs / 1e9).toFixed(abs >= 1e11 ? 1 : 2)}B`;
+  if (abs >= 1e6) return `${sign}$${(abs / 1e6).toFixed(abs >= 1e8 ? 0 : 1)}M`;
+  if (abs >= 1e3) return `${sign}$${Math.round(abs / 1e3).toLocaleString("en-US")}K`;
+  return `${sign}$${Math.round(abs).toLocaleString("en-US")}`;
+}
+function fmtPct(part, whole) {
+  if (!whole || whole <= 0) return "0%";
+  const pct = part / whole * 100;
+  if (pct >= 10) return `${pct.toFixed(1)}%`;
+  if (pct >= 0.5) return `${pct.toFixed(1)}%`;
+  if (pct > 0) return `${pct.toFixed(2)}%`;
+  return "0%";
+}
+
+const StateBudgetSankeyStatic = () => {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("figure", { "data-static-embed": "state-budget-sankey", className: "my-6", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("thead", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "State" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Cycle" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Fiscal Period" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Bill" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Enacted All Funds" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "General Fund" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "GF Share" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Line Items" })
+      ] }) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("tbody", { children: budgetIndex.states.map((s) => /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.name }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.cycle }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.fiscal_period }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.bill }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars(s.total_all_funds, "enacted") }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars(s.total_general_fund, "enacted") }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(s.total_general_fund, s.total_all_funds) }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.line_item_count.toLocaleString("en-US") })
+      ] }, s.abbr)) })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("figcaption", { className: "mt-2 text-sm text-steel", children: [
+      "Interactive multi-level Sankey diagram of enacted state budgets in the browser, covering",
+      " ",
+      budgetIndex.states.length,
+      " states and",
+      " ",
+      budgetIndex.states.reduce((sum, s) => sum + s.line_item_count, 0).toLocaleString("en-US"),
+      " ",
+      "appropriations line items."
+    ] })
+  ] });
+};
+const sbsEmbedsStatic = {
+  "state-budget-sankey": StateBudgetSankeyStatic
 };
 
 const KFF_TRACKER_URL = "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/";
@@ -189436,7 +189750,8 @@ const gizmoEmbeds = {
   "compgap-locality-card": CompGapLocalityCard,
   "grocery-dial": GroceryDial,
   ...hoytEmbedsStatic,
-  ...cbEmbedsStatic
+  ...cbEmbedsStatic,
+  ...sbsEmbedsStatic
 };
 
 const TOKEN_RE = /\{([a-zA-Z0-9_.]+)(?::([a-zA-Z0-9%_]+))?\}/g;

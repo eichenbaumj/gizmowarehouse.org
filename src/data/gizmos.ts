@@ -49,6 +49,18 @@ export function categoryFromSlug(slug: string): Category | undefined {
 
 export const gizmos: Gizmo[] = [
   {
+    slug: "state-budget-sankey",
+    title: "Where the State's Money Goes",
+    categories: ["State Government"],
+    date: "2026-12",
+    summary:
+      "Ohio, Texas, Wisconsin, Georgia, and Florida swear in new governors in January 2027. I put their enacted budgets, plus Virginia's, into one drill-down chart of 9,135 line items. In all six, state general fund money is under half the budget.",
+    seoTitle: "Where the State's Money Goes: Six State Budgets by Agency",
+    metaDescription:
+      "Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.",
+    dataContextUrl: "/data/state-budget-sankey/context.json",
+  },
+  {
     slug: "citi-bike-price-cap",
     title: "The Math on the Citi Bike Cap",
     categories: ["City Government", "NYC"],

@@ -1,0 +1,575 @@
+{
+ "_about": "Official figures each state's data must reproduce. kind: official_printed = a total printed in the named document; derived_from_official = arithmetic on printed figures, shown in locator; parse_completeness = printed in the same file the parser reads (proves nothing is dropped, not independent); lower_bound = data must not exceed it. Metric 'nf:<key>' reads meta.note_figures[<key>]; 'excluded' reads meta.excluded_passthroughs. Read by verify_budgets.py and test/sbs.test.ts.",
+ "states": {
+  "TX": {
+   "checks": [
+    {
+     "metric": "net_all",
+     "value": 338168435395,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) TOTAL, All Funds, Senate Bill 1: $176,160,950,061 + $162,007,485,334 (excludes SB 5)"
+    },
+    {
+     "metric": "gf",
+     "value": 149793803273,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) TOTAL: $77,416,886,540 + $72,376,916,733"
+    },
+    {
+     "metric": "fed",
+     "value": 102041130452,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) TOTAL: $51,751,781,856 + $50,289,348,596"
+    },
+    {
+     "metric": "article_all:I",
+     "value": 12487080208,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE I, FY26+FY27"
+    },
+    {
+     "metric": "article_all:II",
+     "value": 107602615373,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE II, FY26+FY27"
+    },
+    {
+     "metric": "article_all:III",
+     "value": 133068320002,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE III, FY26+FY27"
+    },
+    {
+     "metric": "article_all:IV",
+     "value": 1404615102,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE IV, FY26+FY27"
+    },
+    {
+     "metric": "article_all:V",
+     "value": 19815906102,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE V, FY26+FY27"
+    },
+    {
+     "metric": "article_all:VI",
+     "value": 8073957587,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE VI, FY26+FY27"
+    },
+    {
+     "metric": "article_all:VII",
+     "value": 48480916433,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE VII, FY26+FY27"
+    },
+    {
+     "metric": "article_all:VIII",
+     "value": 6694723697,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE VIII, FY26+FY27"
+    },
+    {
+     "metric": "article_all:IX",
+     "value": 0,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE IX, FY26+FY27"
+    },
+    {
+     "metric": "article_all:X",
+     "value": 540300891,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(All Funds) ARTICLE X, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:I",
+     "value": 6298049045,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE I, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:II",
+     "value": 45940880178,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE II, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:III",
+     "value": 73604585623,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE III, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:IV",
+     "value": 999050106,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE IV, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:V",
+     "value": 19288706033,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE V, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:VI",
+     "value": 1598755921,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE VI, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:VII",
+     "value": 961657100,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE VII, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:VIII",
+     "value": 562021226,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE VIII, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:IX",
+     "value": 0,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE IX, FY26+FY27"
+    },
+    {
+     "metric": "article_gf:X",
+     "value": 540098041,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue) ARTICLE X, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:I",
+     "value": 3438932960,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE I, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:II",
+     "value": 59679441625,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE II, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:III",
+     "value": 16372645886,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE III, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:IV",
+     "value": 3915104,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE IV, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:V",
+     "value": 328006614,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE V, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:VI",
+     "value": 3835544559,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE VI, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:VII",
+     "value": 18376647119,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE VII, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:VIII",
+     "value": 5996585,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE VIII, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:IX",
+     "value": 0,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE IX, FY26+FY27"
+    },
+    {
+     "metric": "article_fed:X",
+     "value": 0,
+     "tol_usd": 5,
+     "kind": "official_printed",
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(Federal Funds) ARTICLE X, FY26+FY27"
+    }
+   ],
+   "cited_figures": [
+    {
+     "value": 283078991,
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "Senate Bill 5, 89th Leg., 2nd C.S.: All Funds $280,594,265 + $2,484,726"
+    },
+    {
+     "value": 8158412455,
+     "document": "2026-27 General Appropriations Act (SB 1, 89th Leg.), LBB post-veto edition, Recapitulation - All Articles",
+     "locator": "(General Revenue-Dedicated) TOTAL: $4,639,860,041 + $3,518,552,414"
+    },
+    {
+     "value": 850000000,
+     "document": "SB 1, Art. III Sec. 12",
+     "locator": "TSTC endowment contingency"
+    }
+   ]
+  },
+  "OH": {
+   "checks": [
+    {
+     "metric": "gross",
+     "value": 200692832360,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "LSC, HB 96 As Enacted workbook (oh_hb96_enacted.xlsx, the file the parser reads)",
+     "locator": "ENYearoverYear 'Total' row, As Enacted FY 2026 + FY 2027 (an LSC total of the same rows the parser sums)"
+    },
+    {
+     "metric": "gf",
+     "value": 60564085744,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "LSC, HB 96 As Enacted workbook (oh_hb96_enacted.xlsx, the file the parser reads)",
+     "locator": "ENGRFYearoverYear 'GRF State' row: $29,843,135,268 + $30,720,950,476 (a workbook formula, GRF Total less the 651525 federal rows)"
+    },
+    {
+     "metric": "fed",
+     "value": 82154801817,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "LSC, HB 96 As Enacted workbook (oh_hb96_enacted.xlsx, the file the parser reads)",
+     "locator": "FED fund-group rows $52,743,191,958 + GRF Total less GRF State $29,940,907,572 - ALI 651655 $529,297,713"
+    },
+    {
+     "metric": "net_all",
+     "value": 172350797248,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "LSC, HB 96 As Enacted workbook (oh_hb96_enacted.xlsx, the file the parser reads)",
+     "locator": "gross less the exclusions itemized in note_figures; pins the net so a dropped exclusion fails"
+    },
+    {
+     "metric": "excluded",
+     "value": 28342035112,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "LSC, HB 96 As Enacted workbook (oh_hb96_enacted.xlsx, the file the parser reads)",
+     "locator": "FID + ISA + HLD fund groups, ALI 651655, and CSF bond-retirement ALIs 155901, 155903-155909"
+    }
+   ],
+   "cited_figures": [],
+   "_note": "No outside document prints an HB 96 all-funds total that I have located; every Ohio check is against LSC's own workbook."
+  },
+  "WI": {
+   "checks": [
+    {
+     "metric": "gross",
+     "value": 110563575600,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "LFB, Summary of Provisions, 2025 Act 15 (July 2025), Table 1",
+     "locator": "Subtotal Appropriations 2025-27 $110,571,491,500, less an untraced $7,915,900 the parse sits below LFB (pinned so any other drift fails)"
+    },
+    {
+     "metric": "gf",
+     "value": 45688820300,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "LFB, Summary of Provisions, 2025 Act 15 (July 2025), Table 1",
+     "locator": "General Purpose Revenue Appropriations 2025-27 $45,691,420,300, less an untraced $2,600,000 (pinned)"
+    },
+    {
+     "metric": "fed",
+     "value": 33654312300,
+     "tol_usd": 1,
+     "kind": "official_printed",
+     "document": "LFB, Summary of Provisions, 2025 Act 15 (July 2025), Table 1",
+     "locator": "Federal Revenue Appropriations 2025-27"
+    },
+    {
+     "metric": "net_all",
+     "value": 108160020700,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "2025 Wisconsin Act 15, Figure 20.005(3) (wi_act15.txt, the file the parser reads)",
+     "locator": "gross less PR-S/SEG-S internal-service appropriations"
+    },
+    {
+     "metric": "excluded",
+     "value": 2403554900,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "2025 Wisconsin Act 15, Figure 20.005(3)",
+     "locator": "PR-S and SEG-S internal-service appropriations"
+    }
+   ],
+   "cited_figures": [
+    {
+     "value": 110571491500,
+     "document": "LFB, Summary of Provisions, 2025 Act 15, Table 1",
+     "locator": "Subtotal Appropriations 2025-27"
+    },
+    {
+     "value": 45691420300,
+     "document": "LFB, Summary of Provisions, 2025 Act 15, Table 1",
+     "locator": "GPR Appropriations 2025-27"
+    }
+   ]
+  },
+  "GA": {
+   "checks": [
+    {
+     "metric": "gross",
+     "value": 76560588996,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 1 Total Funds $76,575,401,050 less 11 vetoed Section 51 items $14,812,054; Jack Hill item counted at its $317,100 authorization (the veto message repeats '$119,917' from the item before)"
+    },
+    {
+     "metric": "net_all",
+     "value": 70766425909,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 1 less line 47 Intra-State Government Transfers $5,794,163,087 less vetoes $14,812,054; Jack Hill item counted at its $317,100 authorization (the veto message repeats '$119,917' from the item before)"
+    },
+    {
+     "metric": "gf",
+     "value": 32932202650,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 42 State General Funds $32,947,014,704 less vetoes $14,812,054; Jack Hill item counted at its $317,100 authorization (the veto message repeats '$119,917' from the item before)"
+    },
+    {
+     "metric": "fed",
+     "value": 24693131717,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 2 Federal Funds and Grants $24,681,124,333 + line 19 Federal Recovery Funds $12,007,384"
+    }
+   ],
+   "cited_figures": [
+    {
+     "value": 1738815158,
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 35 Lottery Funds"
+    },
+    {
+     "value": 2612194500,
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 36 Motor Fuel Funds"
+    },
+    {
+     "value": 38499917737,
+     "document": "HB 974 (FY 2027), Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in",
+     "locator": "line 27 State Funds"
+    }
+   ]
+  },
+  "FL": {
+   "checks": [
+    {
+     "metric": "net_all",
+     "value": 113801517909,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 5001-E enrolled recap + EDR Fiscal Analysis in Brief 2026",
+     "locator": "TOTAL ALL SECTIONS $114,461,515,410 less $659,997,501 of Sections 1-7 vetoes (EDR veto list Grand Total $1,659,497,501 less its 11 back-of-bill rows, $999,500,000); Chart 8 prints 114,461.5 - 660.0"
+    },
+    {
+     "metric": "gf",
+     "value": 51792668446,
+     "tol_usd": 1,
+     "kind": "derived_from_official",
+     "document": "HB 5001-E enrolled recap + EDR",
+     "locator": "General Revenue $52,295,826,336 less GR vetoes $503,157,890 (Chart 8: 51,792.7)"
+    },
+    {
+     "metric": "fed_max",
+     "value": 35219388454,
+     "tol_usd": 0,
+     "kind": "lower_bound",
+     "document": "HB 5001-E enrolled fund-source recap",
+     "locator": "direct federal $34,904,905,559 + transferred $314,482,895; line-level federal-named trust funds must not exceed it"
+    },
+    {
+     "metric": "fed",
+     "value": 30842357252,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "HB 5001-E enrolled (fl_hb5001e_enacted.txt, the file the parser reads)",
+     "locator": "federal-named trust funds, after vetoes; pinned so a misclassified trust fund fails"
+    },
+    {
+     "metric": "nf:vetoed_federal_trust",
+     "value": 38400000,
+     "tol_usd": 50000,
+     "kind": "official_printed",
+     "document": "EDR Fiscal Analysis in Brief 2026, Chart 8",
+     "locator": "Less Vetoed Items, Federal Trust Funds (38.4), printed to $0.1M"
+    },
+    {
+     "metric": "nf:vetoed_state_trust",
+     "value": 118500000,
+     "tol_usd": 50000,
+     "kind": "official_printed",
+     "document": "EDR Fiscal Analysis in Brief 2026, Chart 8",
+     "locator": "Less Vetoed Items, Other State Trust Funds (118.5), printed to $0.1M"
+    }
+   ],
+   "cited_figures": [
+    {
+     "value": 2459000000,
+     "document": "EDR Fiscal Analysis in Brief 2026, Chart 8",
+     "locator": "Educational Enhancement Trust Fund, Sections 1-7 ($2,459.0M)"
+    },
+    {
+     "value": 114914200000,
+     "document": "EDR Fiscal Analysis in Brief 2026, Chart 8",
+     "locator": "Total Effective FY 2026-27 Appropriations as Adjusted ($114,914.2M)"
+    },
+    {
+     "value": 117600000000,
+     "document": "Governor's office announcement, June 29, 2026",
+     "locator": "'$117.6 billion' headline; not reproduced by EDR"
+    },
+    {
+     "value": 35219388454,
+     "document": "HB 5001-E enrolled fund-source recap",
+     "locator": "federal direct + transferred"
+    },
+    {
+     "value": 3047131954,
+     "document": "HB 5001-E Section 5 recap",
+     "locator": "STATE CAPITAL OUTLAY - DOT, FEDERAL FUNDS"
+    }
+   ]
+  },
+  "VA": {
+   "checks": [
+    {
+     "metric": "gross",
+     "value": 203531715585,
+     "tol_usd": 1,
+     "kind": "official_printed",
+     "document": "Virginia LIS State Budget, HB 30 Chapter 1 (2026 Sp. Sess. I)",
+     "locator": "Part 1 operating: FY2027 $102,511,360,895 + FY2028 $101,020,354,690 (budget.lis.virginia.gov/bill/2026/2/HB30/Chapter/)"
+    },
+    {
+     "metric": "gf_with_offsets",
+     "value": 73704093123,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "DPB Chapter 1 Operating Details workbook (va_ch1_operating.xlsx)",
+     "locator": "sum of GF rows; no independent printed GF total found"
+    },
+    {
+     "metric": "fed",
+     "value": 48707000127,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "DPB Chapter 1 Operating Details workbook",
+     "locator": "sum of Federal Trust rows"
+    },
+    {
+     "metric": "net_all",
+     "value": 198145539857,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "DPB Chapter 1 Operating Details workbook",
+     "locator": "Part 1 less Internal Service funds, with $24,409,004 of negative GF parts set aside"
+    },
+    {
+     "metric": "excluded",
+     "value": 5410584732,
+     "tol_usd": 1,
+     "kind": "parse_completeness",
+     "document": "DPB Chapter 1 Operating Details workbook",
+     "locator": "Internal Service fund group"
+    }
+   ],
+   "cited_figures": [
+    {
+     "value": 3375678764,
+     "document": "Virginia LIS State Budget, HB 30 Chapter 1",
+     "locator": "Part 2 Capital Project Expenses: FY2027 $2,740,126,264 + FY2028 $635,552,500"
+    }
+   ]
+  }
+ }
+}

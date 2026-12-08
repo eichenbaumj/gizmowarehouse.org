@@ -44,6 +44,7 @@ import SicCoreChart from "@/components/sic/SicCoreChart";
 import SicVolatility from "@/components/sic/SicVolatility";
 import { hoytEmbeds } from "@/components/hoyt/hoytEmbeds";
 import { cbEmbeds } from "@/components/cb/cbEmbeds";
+import { sbsEmbeds } from "@/components/sbs/sbsEmbeds";
 
 // Some embed components are intentionally unregistered: unregistering drops
 // their source strings from the JS bundle while the .tsx files stay on disk;
@@ -109,4 +110,5 @@ export const gizmoEmbeds: Record<string, ComponentType> = {
   "grocery-dial": GroceryDial,
   ...hoytEmbeds,
   ...cbEmbeds,
+  ...sbsEmbeds,
 };

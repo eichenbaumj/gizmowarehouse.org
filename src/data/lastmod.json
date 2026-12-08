@@ -1,5 +1,7 @@
 {
   "/": "2026-12-02",
+  "/gizmo/state-budget-sankey": "2026-12-08",
+  "state-budget-sankey": "2026-12-08",
   "/gizmo/citi-bike-price-cap": "2026-12-02",
   "citi-bike-price-cap": "2026-12-02",
   "/gizmo/data-center-utility-bills": "2026-11-24",
@@ -8,8 +10,8 @@
   "hoyt-schermerhorn-crime-analysis": "2026-11-05",
   "/gizmo/self-insurance-cost": "2026-10-14",
   "self-insurance-cost": "2026-10-14",
-  "/gizmo/daf-yomi": "2026-09-20",
-  "daf-yomi": "2026-09-20",
+  "/gizmo/daf-yomi": "2026-12-06",
+  "daf-yomi": "2026-12-06",
   "/gizmo/only-way-to-start-is-by-starting": "2026-09-16",
   "only-way-to-start-is-by-starting": "2026-09-16",
   "/gizmo/gospel-of-claude-code": "2026-08-31",

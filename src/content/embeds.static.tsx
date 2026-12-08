@@ -57,6 +57,7 @@ import sicEntities from "../../public/data/self-insurance-cost/ny_entities.json"
 import { CLASS_NAME, MIN_TICK, classOrder, fx, summarize, swingRows, type ClassKey } from "@/components/sic/sicVolatilityModel";
 import { hoytEmbedsStatic } from "@/components/hoyt/hoyt.static";
 import { cbEmbedsStatic } from "@/components/cb/cb.static";
+import { sbsEmbedsStatic } from "@/components/sbs/sbs.static";
 import MedicaidStatusBanner from "@/components/MedicaidStatusBanner";
 
 const SicCoreStatic: ComponentType = () => {
@@ -407,4 +408,5 @@ export const gizmoEmbeds: Record<string, ComponentType> = {
   "grocery-dial": GroceryDial,
   ...hoytEmbedsStatic,
   ...cbEmbedsStatic,
+  ...sbsEmbedsStatic,
 };

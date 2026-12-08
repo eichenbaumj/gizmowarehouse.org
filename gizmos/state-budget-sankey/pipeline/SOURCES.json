@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-08",
+  "states": {
+    "OH": {
+      "bill": "HB 96 (136th General Assembly)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2025-06-30",
+      "source_page": "https://www.lsc.ohio.gov/budget/136/main-operating-budget",
+      "raw_files": [
+        {
+          "filename": "oh_hb96_enacted.xlsx",
+          "role": "Official LSC HB 96 enacted line-item spreadsheet (ENYearoverYear & ENGRFYearoverYear)",
+          "sha256": "8153e8f55c2b38c670430261d644ffcfe3f38f8c4c04a9438aae9855db0b9d92"
+        },
+        {
+          "filename": "oh_agency_names.pdf",
+          "role": "Ohio OBM/LSC 3-letter agency code lookup",
+          "sha256": "d1f669020f2a04ed2e459979fb570e75be5875e35ea3ddae824af004fb5abb4b"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (11,883,304)"
+    },
+    "TX": {
+      "bill": "SB 1 (89th Legislature, Regular Session, 2026-27 GAA)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2025-06-22",
+      "source_page": "https://www.lbb.texas.gov/Documents/GAA/General_Appropriations_Act_2026_2027.pdf",
+      "raw_files": [
+        {
+          "filename": "tx_gaa_2026_27.pdf",
+          "source_url": "https://www.lbb.texas.gov/Documents/GAA/General_Appropriations_Act_2026_2027.pdf",
+          "role": "Official LBB post-veto General Appropriations Act (converted via pdftotext -layout to tx_gaa_2026_27.txt)",
+          "sha256": "15945890a16a820f1d44e6e1fd7bd76b6983fbbda731a833988035586b27dfcd"
+        },
+        {
+          "filename": "tx_mof_all.pdf",
+          "role": "LBB 2026-27 Biennium Fiscal Size-Up All Funds by Article chart (reference only; not read by the current parser)",
+          "sha256": "78c0e6dae9e132f0a51e0ee2802368df061a2086c157b87ad977894d05545104"
+        },
+        {
+          "filename": "tx_mof_gr.pdf",
+          "role": "LBB 2026-27 Biennium Fiscal Size-Up General Revenue by Article chart (reference only; not read by the current parser)",
+          "sha256": "77aa6e1227d598f35f6809048bef9f764679ed9070168ea348c02fe3b6a46320"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (31,290,831)"
+    },
+    "WI": {
+      "bill": "2025 Wisconsin Act 15 (SB 45)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2025-07-03",
+      "source_page": "https://docs.legis.wisconsin.gov/2025/related/acts/15",
+      "raw_files": [
+        {
+          "filename": "wi_act15.pdf",
+          "source_url": "https://docs.legis.wisconsin.gov/2025/related/acts/15.pdf",
+          "role": "Official post-veto Chapter 20 schedule Figure 20.005(3) (converted to wi_act15.txt)",
+          "sha256": "b94b6ecfae9805df246778b9a4027499d05189a805a825a62271e5be884ad7da"
+        },
+        {
+          "filename": "wi_lfb_act15_summary.pdf",
+          "source_url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/202_summary_of_provisions_2025_act_15_july_2025_entire_document.pdf",
+          "retrieved": "2026-12-08",
+          "role": "LFB Summary of Provisions, 2025 Act 15: Table 1 post-veto all-funds benchmark",
+          "sha256": "e086a284197737aeede3e3696bb89d49d4d5c7a1b6073ee5d4a26018d8d211d2"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (5,960,975)"
+    },
+    "GA": {
+      "bill": "HB 974 (FY 2027 Appropriations Act)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2026-05-12",
+      "source_page": "https://opb.georgia.gov/budget-information/budget-documents/appropriations-bills",
+      "bill_tracker": "https://www.legis.ga.gov/legislation/71718",
+      "raw_files": [
+        {
+          "filename": "ga_hb974_fy27.pdf",
+          "source_url": "https://opb.georgia.gov/document/appropriations-bills-current-year/hb-974-fy-2027-appropriations-bill/download",
+          "role": "HB 974 (FY 2027) Conference Committee Substitute as published by the House Budget and Research Office (April 2, 2026), with the Governor's May 12 veto message bound in; converted to ga_hb974_fy27.txt",
+          "sha256": "97a139643fec7ce2ce15bfb208399a583a566f46be474d5a7a2f411657bb65f4"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (11,180,878)"
+    },
+    "FL": {
+      "bill": "HB 5001-E (FY 2026-27 General Appropriations Act)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2026-06-29",
+      "source_page": "https://www.flsenate.gov/Session/Bill/2026E/5001",
+      "raw_files": [
+        {
+          "filename": "fl_hb5001e_enacted.pdf",
+          "source_url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/BillText/er/PDF",
+          "role": "Official Enrolled HB 5001-E FY 2026-27 GAA (converted to fl_hb5001e_enacted.txt)",
+          "sha256": "2b156ffde3887e7990183a1acbace7e44efc750c61c943d1d093523f91b6d8d1"
+        },
+        {
+          "filename": "fl_edr_fiscal_analysis_in_brief_2026.pdf",
+          "source_url": "https://edr.state.fl.us/Content/revenues/reports/fiscal-analysis-in-brief/FiscalAnalysisinBrief2026.pdf",
+          "retrieved": "2026-12-08",
+          "role": "EDR Fiscal Analysis in Brief 2026: Chart 8 fund-source summary and the itemized FY 2026-27 Vetoed Appropriations list (converted with pdftotext -layout to fl_edr_fiscal_analysis_in_brief_2026.txt)",
+          "sha256": "6defb7c06b87a845419731a9742558e9055e95bf64974ea637698fdda5e2d1e4"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (23,372,215)",
+      "benchmark_sources": [
+        {
+          "source": "Governor's office announcement, June 29, 2026",
+          "role": "'$117.6 billion' budget headline cited in the Florida notes; EDR does not reproduce it"
+        }
+      ]
+    },
+    "VA": {
+      "bill": "Chapter 1 (HB 30, 2026 Sp. Sess. I)",
+      "enactment_status": "enacted_post_veto",
+      "enacted_date": "2026-06-29",
+      "source_page": "https://dpb.virginia.gov/budget/budget.cfm",
+      "raw_files": [
+        {
+          "filename": "va_ch1_operating.xlsx",
+          "role": "Virginia DPB Chapter 1 Operating Details workbook",
+          "sha256": "9e10bda317328dbf1cc1ca00fec8fade664194271fc4476760fbebf8a66784cf"
+        }
+      ],
+      "population_source": "U.S. Census Bureau Vintage 2024 state population estimate (8,811,195)",
+      "benchmark_sources": [
+        {
+          "source_url": "https://budget.lis.virginia.gov/bill/2026/2/HB30/Chapter/",
+          "role": "LIS State Budget page for HB 30 Chapter 1: Part 1 operating and Part 2 capital totals"
+        }
+      ]
+    }
+  }
+}
