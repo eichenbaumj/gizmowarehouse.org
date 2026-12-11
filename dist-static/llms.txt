@@ -17,6 +17,7 @@ Joe is a partner at 17A, a consulting firm serving state and local government. M
 
 ## Gizmos
 
+- [Covering refugees and asylees after H.R. 1](/gizmo/immigrant-hr1-coverage) (2026-12): About 520,000 to 560,000 lawfully present immigrants, mostly refugees and asylees, lost federal Medicaid in October 2026. What replacing it costs a state.
 - [Budget Sankey for New Governors](/gizmo/state-budget-sankey) (2026-12): Six enacted state budgets, five with new governors in 2027, traced from fund source to agency to line item. State general fund money is under half of each.
 - [The Math on the Citi Bike Cap](/gizmo/citi-bike-price-cap) (2026-12): Mayor Mamdani's Lyft deal caps Citi Bike member e-bike rides at $3.65. I checked it against every 2025 ride: who saves, what NYC gave up, and a calculator.
 - [Do Data Centers Raise Your Electric Bill?](/gizmo/data-center-utility-bills) (2026-11): Probably not by more than 5%, and very unlikely by more than 10%. A test of household electricity prices at utilities that took on data centers. Code, plan and results (GitHub): https://github.com/eichenbaumj/gizmowarehouse.org/tree/main/gizmos/data-center-utility-bills

@@ -11,6 +11,7 @@ snapshot commits, so file history here is intentionally shallow.
 
 ## The gizmos
 
+- **[Covering refugees and asylees after H.R. 1](https://gizmowarehouse.org/gizmo/immigrant-hr1-coverage)** (2026-12) — Two calculators for states weighing replacement coverage for the refugees and asylees who lost federal Medicaid under H.R. 1, with a map of who lost it and what states have done.
 - **[Budget Sankey for New Governors](https://gizmowarehouse.org/gizmo/state-budget-sankey)** (2026-12) — Ohio, Texas, Wisconsin, Georgia, and Florida swear in new governors in January 2027. I put their enacted budgets, plus Virginia's, into one drill-down chart of 9,136 line items. In all six, state general fund money is under half the budget.
 - **[The Math on the Citi Bike Cap](https://gizmowarehouse.org/gizmo/citi-bike-price-cap)** (2026-12) — Mayor Mamdani's Citi Bike price cap will save an estimated 20,000 to 50,000 members more than $100 a year. I rebuilt City Hall's $10.9M figure from every 2025 ride and priced what the city gave up.
 - **[Do Data Centers Raise Your Electric Bill?](https://gizmowarehouse.org/gizmo/data-center-utility-bills)** (2026-11) — Politicians in both parties say data centers raise household electric bills. I went through 2,244 data centers and 25 years of federal utility data to check. From what I found, they probably do not raise household electricity prices by more than 5%, and very unlikely by more than 10%. The piece maps the data centers, prices what it would cost to pay households back, and lists what the test cannot see.

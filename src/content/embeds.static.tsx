@@ -58,6 +58,7 @@ import { CLASS_NAME, MIN_TICK, classOrder, fx, summarize, swingRows, type ClassK
 import { hoytEmbedsStatic } from "@/components/hoyt/hoyt.static";
 import { cbEmbedsStatic } from "@/components/cb/cb.static";
 import { sbsEmbedsStatic } from "@/components/sbs/sbs.static";
+import { ihcEmbedsStatic } from "@/components/ihc/ihc.static";
 import MedicaidStatusBanner from "@/components/MedicaidStatusBanner";
 
 const SicCoreStatic: ComponentType = () => {
@@ -409,4 +410,5 @@ export const gizmoEmbeds: Record<string, ComponentType> = {
   ...hoytEmbedsStatic,
   ...cbEmbedsStatic,
   ...sbsEmbedsStatic,
+  ...ihcEmbedsStatic,
 };

@@ -49,6 +49,17 @@ export function categoryFromSlug(slug: string): Category | undefined {
 
 export const gizmos: Gizmo[] = [
   {
+    slug: "immigrant-hr1-coverage",
+    title: "Covering refugees and asylees after H.R. 1",
+    categories: ["Healthcare Policy", "State Government"],
+    date: "2026-12",
+    summary: "Two calculators for states weighing replacement coverage for the refugees and asylees who lost federal Medicaid under H.R. 1, with a map of who lost it and what states have done.",
+    seoTitle: "H.R. 1 Refugee and Asylee Medicaid Loss: What Replacement Coverage Costs Each State",
+    links: [{ label: "Read the full paper", url: "/assets/immigrant-hr1-coverage/covering-refugees-and-asylees-after-hr1.pdf" }],
+    metaDescription:
+      "About 520,000 to 560,000 lawfully present immigrants, mostly refugees and asylees, lost federal Medicaid in October 2026. What replacing it costs a state.",
+  },
+  {
     slug: "state-budget-sankey",
     title: "Budget Sankey for New Governors",
     categories: ["State Government"],

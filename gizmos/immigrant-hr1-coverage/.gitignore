@@ -1,0 +1,9 @@
+# Kept here, not in the root .gitignore: the root file ships to the public mirror, and this draft's name must not.
+preview/dist/
+pipeline/county/raw/*
+!pipeline/county/raw/manual/
+pipeline/county/raw/manual/*
+!pipeline/county/raw/manual/README.md
+pipeline/county/output/
+# The authors' companion workbook is marked confidential: read locally by pipeline/build_from_workbook.py, never committed.
+pipeline/raw/authors/

@@ -51754,6 +51754,8 @@ const ABSOLUTE_URL_REGEX = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
 const lastmod = {
 	"/": "2026-12-08",
+	"/gizmo/immigrant-hr1-coverage": "2026-12-09",
+	"immigrant-hr1-coverage": "2026-12-09",
 	"/gizmo/state-budget-sankey": "2026-12-08",
 	"state-budget-sankey": "2026-12-08",
 	"/gizmo/citi-bike-price-cap": "2026-12-02",
@@ -52010,6 +52012,16 @@ function categoryFromSlug(slug) {
   return ALL_CATEGORIES.find((c) => categorySlug(c) === slug);
 }
 const gizmos = [
+  {
+    slug: "immigrant-hr1-coverage",
+    title: "Covering refugees and asylees after H.R. 1",
+    categories: ["Healthcare Policy", "State Government"],
+    date: "2026-12",
+    summary: "Two calculators for states weighing replacement coverage for the refugees and asylees who lost federal Medicaid under H.R. 1, with a map of who lost it and what states have done.",
+    seoTitle: "H.R. 1 Refugee and Asylee Medicaid Loss: What Replacement Coverage Costs Each State",
+    links: [{ label: "Read the full paper", url: "/assets/immigrant-hr1-coverage/covering-refugees-and-asylees-after-hr1.pdf" }],
+    metaDescription: "About 520,000 to 560,000 lawfully present immigrants, mostly refugees and asylees, lost federal Medicaid in October 2026. What replacing it costs a state."
+  },
   {
     slug: "state-budget-sankey",
     title: "Budget Sankey for New Governors",
@@ -54957,7 +54969,7 @@ function unreachable() {}
  * @returns {Array<string>}
  *   List of tokens.
  */
-function parse$2(value) {
+function parse$3(value) {
   /** @type {Array<string>} */
   const tokens = [];
   const input = String(value || '');
@@ -56426,7 +56438,7 @@ const svg = merge([aria, svg$1, xlink, xmlns, xml], 'svg');
  * @returns {Array<string>}
  *   List of tokens.
  */
-function parse$1(value) {
+function parse$2(value) {
   const input = String(value || '').trim();
   return input ? input.split(/[ \t\n\r\f]+/g) : []
 }
@@ -68746,7 +68758,7 @@ function serializeChunks(chunks, expandTabs) {
  * @returns {ParseContext}
  *   Parser.
  */
-function parse(options) {
+function parse$1(options) {
   const settings = options || {};
   const constructs = /** @type {FullNormalizedExtension} */
   combineExtensions([defaultConstructs, ...(settings.extensions || [])]);
@@ -69028,7 +69040,7 @@ function fromMarkdown(value, encoding, options) {
     options = encoding;
     encoding = undefined;
   }
-  return compiler(options)(postprocess(parse(options).document().write(preprocess()(value, encoding, true))));
+  return compiler(options)(postprocess(parse$1(options).document().write(preprocess()(value, encoding, true))));
 }
 
 /**
@@ -71509,7 +71521,7 @@ const serializer = (strict, json, $, _) => {
  *  like JSON stringify would behave. Symbol and Function will be discarded.
  * @returns {Record[]}
  */
- const serialize$1 = (value, {json, lossy} = {}) => {
+ const serialize$2 = (value, {json, lossy} = {}) => {
   const _ = [];
   return serializer(!(json || lossy), !!json, new Map, _)(value), _;
 };
@@ -71530,9 +71542,9 @@ const structuredClone$1 = typeof structuredClone === "function" ?
   /* c8 ignore start */
   (any, options) => (
     options && ('json' in options || 'lossy' in options) ?
-      deserialize(serialize$1(any, options)) : structuredClone(any)
+      deserialize(serialize$2(any, options)) : structuredClone(any)
   ) :
-  (any, options) => deserialize(serialize$1(any, options));
+  (any, options) => deserialize(serialize$2(any, options));
 
 /**
  * @import {ElementContent, Element} from 'hast'
@@ -76089,7 +76101,7 @@ function markdownTable(table, options) {
     }
 
     while (++columnIndex < table[rowIndex].length) {
-      const cell = serialize(table[rowIndex][columnIndex]);
+      const cell = serialize$1(table[rowIndex][columnIndex]);
 
       if (settings.alignDelimiters !== false) {
         const size = stringLength(cell);
@@ -76262,7 +76274,7 @@ function markdownTable(table, options) {
  * @returns {string}
  *   Result.
  */
-function serialize(value) {
+function serialize$1(value) {
   return value === null || value === undefined ? '' : String(value)
 }
 
@@ -81543,11 +81555,11 @@ function addProperty(schema, properties, key, value) {
   // Handle list values.
   else if (typeof value === 'string') {
     if (info.spaceSeparated) {
-      result = parse$1(value);
-    } else if (info.commaSeparated) {
       result = parse$2(value);
+    } else if (info.commaSeparated) {
+      result = parse$3(value);
     } else if (info.commaOrSpaceSeparated) {
-      result = parse$1(parse$2(value).join(' '));
+      result = parse$2(parse$3(value).join(' '));
     } else {
       result = parsePrimitive(info, info.property, value);
     }
@@ -93588,6 +93600,91 @@ All six budgets are shown as enacted, after the governors' vetoes. Each state's 
 Want another state added? Email me at [joe@group17a.com](mailto:joe@group17a.com).
 `;
 
+const immigrantHr1Coverage = `
+*A gizmo version of the white paper by Sarah Esty, Zack Wortman and Harrison Phelps, 17A.*
+
+<ihc-paper-link></ihc-paper-link>
+
+On October 1, 2026, an estimated 520,000 to 560,000 lawfully present immigrants lost federally funded Medicaid. Most came to the United States as refugees, asylees, or survivors of trafficking and domestic violence, and many are on their way to citizenship. They are very low income, and few have another affordable way to get coverage. Whatever coverage they have now depends on whether their state replaces what Washington stopped paying for.
+
+## Who lost coverage
+
+No one keeps a national count. Some states published how many people they identified or notified before October 1, and most have published nothing since. For the rest, 17A combined two models built from Census and federal refugee data. Treat each state's figure as an order of magnitude, and replace it with your own count wherever you have one.
+
+<ihc-map></ihc-map>
+
+## What states have done so far
+
+By the paper's count, about a dozen states had taken some action by mid-November, mostly through programs they already ran. California, New York, Oregon, Minnesota and Pennsylvania used existing programs. New Mexico built new coverage through its marketplace. Others offered help short of coverage, such as Maryland's $25 million in grants to clinics. Children and pregnant people are mostly still covered through a federal option most states use, so the real decisions concern adults.
+
+<ihc-state-responses></ihc-state-responses>
+
+## What coverage would cost
+
+A state can estimate the cost with two numbers: how many people it expects to enroll, and what it spends today on a comparable Medicaid adult. At the national benchmark of about $800 a month, covering 1,000 people for a year costs about $10 million. These costs are relatively fixed, so the threshold question is whether a state is willing to pay for some or all of this group. Pick a state to load its figures, or type your own.
+
+<ihc-coverage-calc></ihc-coverage-calc>
+
+This group may well cost less than the benchmark. California's own estimate works out to about $544 a month, roughly 23% below its expansion-adult figure, and a younger, healthier population is one plausible reason. The delivery system matters less than the state. A randomized study in Louisiana found managed care about 5.6% cheaper than fee-for-service, while spending per enrollee varies by a factor of about 2.7 across states.
+
+## What a premium buys
+
+A premium lowers what the state spends in two ways. Enrollees pay part of the cost, and some of them drop coverage, so the state stops paying for them. A $30 monthly premium covers only about 4% of an $800 monthly cost, but the research suggests it could lead 15% to 45% of enrollees to drop out. So most of what a premium saves the state comes from people going uninsured, which defeats the purpose of a backstop program. How many leave depends on income. In the Massachusetts study the authors rely on, the charge as a share of income predicted who dropped out, so the calculator asks for one. Federal Medicaid rules would not allow any premium for people at or below 150% of poverty.
+
+<ihc-premium-calc></ihc-premium-calc>
+
+## Four choices that decide whether coverage works
+
+Many decisions are set when the legislation passes: who is covered, how generous the benefits are, and how long the money lasts. But the choices that most affect whether people enroll and can get care are often made later, during implementation.
+
+<ihc-choices></ihc-choices>
+
+Retroactive coverage helps too. Covering people back to October 1, 2026, or at least 90 days for programs that start later in 2027, keeps them out of medical debt from the months they spent uninsured.
+
+## Managed care is off the table
+
+Starting with rating periods that begin in 2027, federal guidance bars states from paying for this coverage through their Medicaid managed care contracts. A state that wants a health plan involved needs a separate contract and payment. The two states furthest along both chose fee-for-service. The paper advises against a standalone program for so small a group, given the administrative cost and the instability of a small risk pool. It compares five ways to deliver this coverage: Medicaid fee-for-service with state-only funding (the simplest under federal rules), an existing state-funded program, a separate state-only plan contract, the marketplace with a state subsidy, and a Basic Health Program.
+
+## Read the paper
+
+The full paper covers the federal rules, each state's response and the research behind every number on this page.
+
+<ihc-paper-link></ihc-paper-link>
+
+<details id="methodology">
+<summary class="font-serif text-2xl font-bold text-cobalt cursor-pointer select-none mt-8 mb-4">Methodology</summary>
+
+### People who lost federal Medicaid
+
+H.R. 1 (Public Law 119-21, section 71109) limits federal Medicaid funding for noncitizens to lawful permanent residents, Cuban and Haitian entrants, and citizens of the Compact of Free Association nations, starting October 1, 2026. Refugees, asylees, humanitarian parolees and survivors of trafficking and domestic violence who do not yet hold a green card lost federal eligibility. In states that use the federal option to cover lawfully residing children and pregnant women, those groups keep federally funded coverage.
+
+The state figures come from the authors' companion workbook (November 13, 2026). Twenty-four states published a count, and those counts add up to about 484,000. They mix people identified, sent notices, disenrolled and projected to lose coverage, so they are not strictly comparable. For the other states, the figure is the midpoint of two 17A models. Model A gives each state its share of noncitizens with public health coverage in the Census Bureau's 2024 American Community Survey. Model B gives each state its share of people served by federal refugee programs in fiscal years 2022 and 2023, plus Ukrainian humanitarian parolees. Each model's national total is set so that it reproduces the counts of 22 reporting states; California and Florida are left out of that step, because California's survey share includes undocumented adults the state covers and Florida's refugee-program share includes Cuban and Haitian entrants, who kept federal eligibility. That gives a national estimate of about 520,000 to 560,000. Neither model removes children, pregnant women or green card holders directly, but setting them against mostly-adult state counts handles that roughly, so read the figures as mostly adults. The state figures add up to more than the national estimate (about 629,000), because California, Florida, North Carolina and Arizona report well above what the models predict. The page shows each reported count as the state published it, and both models' figures for every state.
+
+### Cost per person
+
+Each state's monthly cost starts from MACPAC's Medicaid benefit spending per full-year-equivalent expansion adult in fiscal year 2023 (MACStats Exhibit 22), trended forward four years at 5% a year, with 4.4% and 6.7% as the low and high cases (the paper draws these rates from the Congressional Budget Office's February 2026 Medicaid baseline and the CMS Office of the Actuary's June 2026 health spending projections). Later years grow the monthly cost by the same rate. That reproduces the paper's national figure ($8,099 a year in 2023, about $800 a month in 2027) and its range across states (about $490 to $1,340 a month). States that had not expanded Medicaid have no expansion-adult group; for now they use MACPAC's figure for other non-disabled adults (mostly parents and caretakers), which runs lower. Vermont's figure is suppressed in the exhibit and uses the national value. California's $544 comes from the Legislative Analyst's Office review of the 2026-27 California spending plan, and the Louisiana comparison of managed care and fee-for-service from Agafiev Macambira and coauthors (American Economic Review, 2026). The "share of state Medicaid spending" comparison uses each state's own funds from MACPAC Exhibit 16 (fiscal year 2024).
+
+### Enrollment
+
+The share of people who enroll depends mostly on whether they are moved over automatically. Automatic enrollment keeps it close to 100%, as in the authors' own cost calculator. New Jersey's experience (44% of people sent a records-review letter did not respond) anchors the reapply case. The paper does not estimate administrative cost. The calculator starts it at 3% of coverage cost, the low end of the 3% to 4% the authors suggest, for each state to replace with its own figure for systems, notices, a helpline and navigation help. Enrollment is held flat across years unless the reader sets a share regaining federal coverage. The cost range on the calculator carries cost growth and, where 17A published one, each state's population range. It does not include uncertainty about enrollment, which the reader sets.
+
+### Premiums
+
+The line follows the authors' own charge calculator. It uses Finkelstein, Hendren and Shepard (American Economic Review, 2019; NBER Working Paper 23668, Figure 10): among Massachusetts adults at 150% of poverty in fiscal year 2011, 94% enrolled when the cheapest plan was free, 70% at $39 a month, 50% at $77 and 36% at $116. With the 2011 poverty guideline for one person ($10,890), those prices are 2.9%, 5.7% and 8.5% of income. The calculator turns the reader's charge into a share of the income they pick (2026 federal poverty guidelines, by household size, with Alaska and Hawaii's own), reads enrollment off straight lines between the four points, and reports the share who stay compared with a free plan. Past 8.5% of income the last line is extended, as in the authors' calculator, and drawn dashed. The calculator assumes adults in any state respond to a share of income the way these Massachusetts adults did, and that larger households respond to the same share of family income. People with less income may respond more, and Massachusetts had a coverage mandate.
+
+The shaded band is the paper's synthesis of three studies, in dollars: Dague (Journal of Health Economics, 2014) on Wisconsin's Medicaid premiums; McIntyre, Shepard and Layton (Health Affairs, 2024) on small marketplace premiums in Massachusetts; and the Massachusetts study above. It shows the range across studies at $10, $25, $50 and $100 a month, with straight lines between those points, and confidence is low above $50. At some incomes the line runs outside the band, so the "fewest" and "most" settings take the outer edge of both. The 5% marker is Medicaid's cap on premiums and cost sharing together (42 CFR 447.56(f)); Medicaid also bars premiums at or below 150% of poverty (42 CFR 447.55). A state-funded program is not bound by either rule, so the page treats them as a benchmark. Savings are premiums collected from people who stay, plus the cost of covering the people who leave, minus any cost of collecting premiums. Two optional settings show how savings shrink if the people who leave are healthier than average, and if collecting small premiums costs money.
+
+### State responses
+
+The chart and table code the paper's table of state responses as of November 13, 2026, into what each state did and how long its funding lasts. "Paying for replacement coverage" counts state-funded coverage, the Basic Health Program route and New Mexico's funded marketplace coverage; Illinois's marketplace route carries no state coverage funding and counts as help short of coverage. Shares use each state's figure from the map. This will date quickly. KFF's state actions tracker and the monthly roundups from State Health Value Strategies are good places to follow new developments.
+
+### What the calculators leave out
+
+They do not model churn from income changes or moves, new entrants such as people newly granted asylum, differences in benefits between delivery systems, or the cost of medical debt and uncompensated care when people go without coverage. Each estimate is a starting point for a state's own analysis, built to be replaced with the state's own numbers.
+
+</details>
+`;
+
 const gizmoContent = {
   "data-center-restriction-cost": dataCenterRestrictionCost,
   "nyc-public-grocery-new-math": groceryMath30,
@@ -93606,7 +93703,8 @@ const gizmoContent = {
   "hoyt-schermerhorn-crime-analysis": hoytSchermerhornCrimeAnalysis,
   "data-center-utility-bills": dataCenterUtilityBills,
   "citi-bike-price-cap": citiBikePriceCap,
-  "state-budget-sankey": stateBudgetSankey
+  "state-budget-sankey": stateBudgetSankey,
+  "immigrant-hr1-coverage": immigrantHr1Coverage
 };
 const gizmoBlufContent = {
   "public-private-compensation-comparison": bluf,
@@ -93622,7 +93720,7 @@ const national = {
 	urban_loss_2028_high_mitigation: 4900000,
 	urban_loss_2028_low_mitigation: 10100000
 };
-const states$2 = [
+const states$3 = [
 	{
 		state_fips: "06",
 		state_abbr: "CA",
@@ -95504,7 +95602,7 @@ const states$2 = [
 const stateSummary = {
 	version: version$2,
 	national: national,
-	states: states$2};
+	states: states$3};
 
 const version$1 = "v8.1-2026-12-02";
 const lossBreakdown = {
@@ -188823,9 +188921,9 @@ const CB_COLORS = {
   city: "#B45309",
   lyft: "#3B3BE0"
 };
-const fmtMoney = (v, digits = 2) => `$${v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
+const fmtMoney$1 = (v, digits = 2) => `$${v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
 const fmtMillions = (v, d = 1) => `$${(v / 1e6).toFixed(d)}M`;
-const fmtPct$1 = (v, d = 0) => `${(v * 100).toFixed(d)}%`;
+const fmtPct$2 = (v, d = 0) => `${(v * 100).toFixed(d)}%`;
 const fmtTimes = (v) => `${v.toFixed(1)}×`;
 const fmtInt = (v) => Math.round(v).toLocaleString("en-US");
 
@@ -188953,7 +189051,7 @@ function Yardstick({ L }) {
 const durations = durationsFile;
 const map = mapFile;
 const ledger = ledgerFile;
-function Fig({ id, caption, children }) {
+function Fig$1({ id, caption, children }) {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("figure", { "data-static-embed": id, className: "my-6", children: [
     children,
     /* @__PURE__ */ jsxRuntimeExports.jsx("figcaption", { className: "mt-2 text-sm text-steel", children: caption })
@@ -188963,7 +189061,7 @@ function StaticPriceCurve() {
   const mins = [10, 14, 20, 30, 45, 60];
   const plans = ["member", "reducedFare", "payPerRide"];
   const label = { member: "Annual member", reducedFare: "Reduced Fare", payPerRide: "Pay per ride" };
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "cb-price-curve", caption: `Price of one e-bike ride, before sales tax, today and from January 19, 2027. The member cap starts to matter at ${breakEven().toFixed(1)} minutes.`, children: /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig$1, { id: "cb-price-curve", caption: `Price of one e-bike ride, before sales tax, today and from January 19, 2027. The member cap starts to matter at ${breakEven().toFixed(1)} minutes.`, children: /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("thead", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Plan" }),
       mins.map((m) => /* @__PURE__ */ jsxRuntimeExports.jsxs("th", { children: [
@@ -188974,26 +189072,26 @@ function StaticPriceCurve() {
     /* @__PURE__ */ jsxRuntimeExports.jsx("tbody", { children: plans.map((p) => /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: label[p] }),
       mins.map((m) => /* @__PURE__ */ jsxRuntimeExports.jsxs("td", { children: [
-        fmtMoney(ebikeFee(m, p, "now")),
+        fmtMoney$1(ebikeFee(m, p, "now")),
         " → ",
-        fmtMoney(ebikeFee(m, p, "deal"))
+        fmtMoney$1(ebikeFee(m, p, "deal"))
       ] }, m))
     ] }, p)) })
   ] }) });
 }
 function StaticDurations() {
   const t = durations.totals;
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "cb-durations", caption: "Member e-bike rides that started in NYC in 2025, priced at today's rates against the deal.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
-    fmtPct$1(t.ridesSaving / t.rides),
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig$1, { id: "cb-durations", caption: "Member e-bike rides that started in NYC in 2025, priced at today's rates against the deal.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
+    fmtPct$2(t.ridesSaving / t.rides),
     " of ",
     fmtInt(t.rides),
     " member e-bike rides would get cheaper, saving ",
     fmtMillions(t.savings),
     " a year. Rides over 30 minutes are",
     " ",
-    fmtPct$1(t.ridesOver30 / t.rides),
+    fmtPct$2(t.ridesOver30 / t.rides),
     " of rides and ",
-    fmtPct$1(t.savingsOver30 / t.savings),
+    fmtPct$2(t.savingsOver30 / t.savings),
     " of the savings. The cap starts to matter at ",
     breakEven().toFixed(1),
     " minutes; the average member e-bike ride ran ",
@@ -189011,7 +189109,7 @@ function StaticSavingsMap() {
   ];
   const total = map.stations.reduce((a, s) => a + s.saving, 0);
   const rides = map.stations.reduce((a, s) => a + s.rides, 0);
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "cb-savings-map", caption: "Yearly cap savings by the neighborhood where the ride starts. Each income group holds a third of New Yorkers.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig$1, { id: "cb-savings-map", caption: "Yearly cap savings by the neighborhood where the ride starts. Each income group holds a third of New Yorkers.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("thead", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Where rides start" }),
       /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Share of member e-bike rides" }),
@@ -189025,27 +189123,27 @@ function StaticSavingsMap() {
         });
         return /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: g.label }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.rides, 0) / rides) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.saving, 0) / total) })
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$2(st.reduce((a, s) => a + s.rides, 0) / rides) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$2(st.reduce((a, s) => a + s.saving, 0) / total) })
         ] }, g.label);
       }),
       ["Manhattan", "Brooklyn", "Queens", "Bronx"].map((b) => {
         const st = map.stations.filter((s) => s.borough === b);
         return /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: b }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.rides, 0) / rides) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(st.reduce((a, s) => a + s.saving, 0) / total) })
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$2(st.reduce((a, s) => a + s.rides, 0) / rides) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$2(st.reduce((a, s) => a + s.saving, 0) / total) })
         ] }, b);
       })
     ] })
   ] }) });
 }
 function StaticCalc() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "cb-calc", caption: "Interactive calculator: enter household income, rides a year, and ride length to see the cheapest plan today and from January 19.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig$1, { id: "cb-calc", caption: "Interactive calculator: enter household income, rides a year, and ride length to see the cheapest plan today and from January 19.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
     "Members pay at most ",
-    fmtMoney(CB.dealCap),
+    fmtMoney$1(CB.dealCap),
     " for an e-bike ride of up to 45 minutes from January 19, 2027, against ",
-    fmtMoney(CB.memberEbike2026),
+    fmtMoney$1(CB.memberEbike2026),
     " a minute today. The membership stays at $",
     CB.annualFee2026,
     " a year through May 2029."
@@ -189059,7 +189157,7 @@ const cbEmbedsStatic = {
   "cb-calc": StaticCalc
 };
 
-const states$1 = [
+const states$2 = [
 	{
 		abbr: "OH",
 		name: "Ohio",
@@ -189299,10 +189397,10 @@ const states$1 = [
 	}
 ];
 const budgetIndex = {
-	states: states$1
+	states: states$2
 };
 
-function fmtDollars(amount, basis = "enacted") {
+function fmtDollars$1(amount, basis = "enacted") {
   const abs = Math.abs(amount);
   const sign = amount < 0 ? "-" : "";
   if (basis === "per_capita") {
@@ -189317,7 +189415,7 @@ function fmtDollars(amount, basis = "enacted") {
   if (abs >= 1e3) return `${sign}$${Math.round(abs / 1e3).toLocaleString("en-US")}K`;
   return `${sign}$${Math.round(abs).toLocaleString("en-US")}`;
 }
-function fmtPct(part, whole) {
+function fmtPct$1(part, whole) {
   if (!whole || whole <= 0) return "0%";
   const pct = part / whole * 100;
   if (pct >= 10) return `${pct.toFixed(1)}%`;
@@ -189344,9 +189442,9 @@ const StateBudgetSankeyStatic = () => {
         /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.cycle }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.fiscal_period }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.bill }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars(s.total_all_funds, "enacted") }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars(s.total_general_fund, "enacted") }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct(s.total_general_fund, s.total_all_funds) }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars$1(s.total_all_funds, "enacted") }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtDollars$1(s.total_general_fund, "enacted") }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPct$1(s.total_general_fund, s.total_all_funds) }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.line_item_count.toLocaleString("en-US") })
       ] }, s.abbr)) })
     ] }),
@@ -189364,6 +189462,2398 @@ const StateBudgetSankeyStatic = () => {
 };
 const sbsEmbedsStatic = {
   "state-budget-sankey": StateBudgetSankeyStatic
+};
+
+const states$1 = [
+	{
+		abbr: "AL",
+		fips: "01",
+		name: "Alabama",
+		people: {
+			estimate: 810,
+			low: 550,
+			high: 1070,
+			kind: "modeled",
+			models: {
+				a: 1070,
+				b: 550
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 477,
+			low: 466,
+			high: 509,
+			basis: "other_adult",
+			fy2023Annual: 4712
+		},
+		stateMedicaidSpendingM: 2252,
+		stateFundsBudgetM: 22820,
+		totalBudgetM: 38110,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "AK",
+		fips: "02",
+		name: "Alaska",
+		people: {
+			estimate: 775,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 430,
+				b: 600
+			},
+			countsWhat: "lost access (775, incl. >400 children)",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 885,
+			low: 865,
+			high: 944,
+			basis: "new_adult",
+			fy2023Annual: 8737
+		},
+		stateMedicaidSpendingM: 721,
+		stateFundsBudgetM: 8238,
+		totalBudgetM: 14336,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "AZ",
+		fips: "04",
+		name: "Arizona",
+		people: {
+			estimate: 29000,
+			low: 28000,
+			high: 29000,
+			kind: "reported",
+			models: {
+				a: 10930,
+				b: 8740
+			},
+			countsWhat: "sources range 22,700 (disenrolled or moved to emergency-only) to 29,000 (cut); includes children",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1135,
+			low: 1109,
+			high: 1210,
+			basis: "new_adult",
+			fy2023Annual: 11206
+		},
+		stateMedicaidSpendingM: 4998,
+		stateFundsBudgetM: 71089,
+		totalBudgetM: 96440,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "AR",
+		fips: "05",
+		name: "Arkansas",
+		people: {
+			estimate: 610,
+			low: 350,
+			high: 870,
+			kind: "modeled",
+			models: {
+				a: 870,
+				b: 350
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 859,
+			low: 839,
+			high: 916,
+			basis: "new_adult",
+			fy2023Annual: 8477
+		},
+		stateMedicaidSpendingM: 1943,
+		stateFundsBudgetM: 22797,
+		totalBudgetM: 33515,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "CA",
+		fips: "06",
+		name: "California",
+		people: {
+			estimate: 148000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 176410,
+				b: 31290
+			},
+			countsWhat: "~148,000 losing federal funds; state continues comprehensive coverage through June 2027",
+			note: "About 148,000 adults losing federal full-scope Medi-Cal.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 709,
+			low: 693,
+			high: 756,
+			basis: "new_adult",
+			fy2023Annual: 7000
+		},
+		stateMedicaidSpendingM: 60043,
+		stateFundsBudgetM: 303246,
+		totalBudgetM: 452729,
+		response: {
+			key: "state_funded",
+			label: "State-funded coverage",
+			detail: "Existing state-only Medi-Cal, fee-for-service from January 2027",
+			horizon: "through_mid_2027",
+			horizonLabel: "Through mid-2027",
+			horizonDetail: "$365M reported, through June 30, 2027; state law then limits this group to emergency and pregnancy coverage",
+			reportedCountText: "~148000"
+		}
+	},
+	{
+		abbr: "CO",
+		fips: "08",
+		name: "Colorado",
+		people: {
+			estimate: 5900,
+			low: 5900,
+			high: 7000,
+			kind: "reported",
+			models: {
+				a: 5510,
+				b: 6480
+			},
+			countsWhat: "~5,900 losing coverage (earlier estimate ~7,000)",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 568,
+			low: 555,
+			high: 605,
+			basis: "new_adult",
+			fy2023Annual: 5603
+		},
+		stateMedicaidSpendingM: 6060,
+		stateFundsBudgetM: 30137,
+		totalBudgetM: 42553,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "CT",
+		fips: "09",
+		name: "Connecticut",
+		people: {
+			estimate: 3200,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 5130,
+				b: 3050
+			},
+			countsWhat: "~3,200 projected; 'more than 3,000' lost (Nov 10)",
+			note: "3,200 per the state and the authors; a ~4,000 figure was not located.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 716,
+			low: 700,
+			high: 764,
+			basis: "new_adult",
+			fy2023Annual: 7073
+		},
+		stateMedicaidSpendingM: 4573,
+		stateFundsBudgetM: 32206,
+		totalBudgetM: 42771,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "DE",
+		fips: "10",
+		name: "Delaware",
+		people: {
+			estimate: 540,
+			low: 480,
+			high: 600,
+			kind: "modeled",
+			models: {
+				a: 600,
+				b: 480
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 953,
+			low: 931,
+			high: 1016,
+			basis: "new_adult",
+			fy2023Annual: 9406
+		},
+		stateMedicaidSpendingM: 1100,
+		stateFundsBudgetM: 12062,
+		totalBudgetM: 16092,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "DC",
+		fips: "11",
+		name: "District of Columbia",
+		people: {
+			estimate: 780,
+			low: 450,
+			high: 1100,
+			kind: "modeled",
+			models: {
+				a: 1100,
+				b: 450
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 809,
+			low: 791,
+			high: 863,
+			basis: "new_adult",
+			fy2023Annual: 7986
+		},
+		stateMedicaidSpendingM: 1173,
+		stateFundsBudgetM: 14115,
+		totalBudgetM: 18947,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "FL",
+		fips: "12",
+		name: "Florida",
+		people: {
+			estimate: 177000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 36110,
+				b: 229850
+			},
+			countsWhat: "identified as potentially affected; DCF flags anyone it cannot verify electronically; read as an upper bound",
+			note: "About 177,000 identified. Florida did not expand Medicaid and Cuban/Haitian entrants keep eligibility; what this counts is unconfirmed.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 346,
+			low: 338,
+			high: 369,
+			basis: "other_adult",
+			fy2023Annual: 3415
+		},
+		stateMedicaidSpendingM: 15004,
+		stateFundsBudgetM: 83583,
+		totalBudgetM: 130553,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "GA",
+		fips: "13",
+		name: "Georgia",
+		people: {
+			estimate: 2213,
+			low: 2213,
+			high: 5000,
+			kind: "reported",
+			models: {
+				a: 6560,
+				b: 7850
+			},
+			countsWhat: "at least 2,213 may lose; a DCH-linked figure runs to 5,000",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 645,
+			low: 630,
+			high: 688,
+			basis: "other_adult",
+			fy2023Annual: 6367
+		},
+		stateMedicaidSpendingM: 5229,
+		stateFundsBudgetM: 50744,
+		totalBudgetM: 76399,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "HI",
+		fips: "15",
+		name: "Hawaii",
+		people: {
+			estimate: 1470,
+			low: 130,
+			high: 2810,
+			kind: "modeled",
+			models: {
+				a: 2810,
+				b: 130
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 562,
+			low: 549,
+			high: 599,
+			basis: "new_adult",
+			fy2023Annual: 5549
+		},
+		stateMedicaidSpendingM: 921,
+		stateFundsBudgetM: 15749,
+		totalBudgetM: 20157,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "ID",
+		fips: "16",
+		name: "Idaho",
+		people: {
+			estimate: 1230,
+			low: 760,
+			high: 1690,
+			kind: "modeled",
+			models: {
+				a: 760,
+				b: 1690
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 649,
+			low: 635,
+			high: 692,
+			basis: "new_adult",
+			fy2023Annual: 6411
+		},
+		stateMedicaidSpendingM: 1015,
+		stateFundsBudgetM: 7448,
+		totalBudgetM: 12128,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "IL",
+		fips: "17",
+		name: "Illinois",
+		people: {
+			estimate: 9300,
+			low: 8500,
+			high: 10000,
+			kind: "reported",
+			models: {
+				a: 17810,
+				b: 18940
+			},
+			countsWhat: "published: ~8,500 (HFS, Jul 2026), 9,300 (Get Covered Illinois, Oct 2026), ~10,000 (Jun 2026)",
+			note: "9,300 per Harrison Phelps (2026-12-01); published figures run 8,500 to 10,000.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 821,
+			low: 803,
+			high: 876,
+			basis: "new_adult",
+			fy2023Annual: 8107
+		},
+		stateMedicaidSpendingM: 13067,
+		stateFundsBudgetM: 114870,
+		totalBudgetM: 139766,
+		response: {
+			key: "marketplace_route",
+			label: "Marketplace route",
+			detail: "Marketplace special enrollment, retroactive to October 1, with federal tax credits through December 2026",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "No state coverage funding",
+			reportedCountText: "~9300"
+		}
+	},
+	{
+		abbr: "IN",
+		fips: "18",
+		name: "Indiana",
+		people: {
+			estimate: 4710,
+			low: 3230,
+			high: 6190,
+			kind: "modeled",
+			models: {
+				a: 6190,
+				b: 3230
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 741,
+			low: 724,
+			high: 790,
+			basis: "new_adult",
+			fy2023Annual: 7316
+		},
+		stateMedicaidSpendingM: 5966,
+		stateFundsBudgetM: 28539,
+		totalBudgetM: 50776,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "IA",
+		fips: "19",
+		name: "Iowa",
+		people: {
+			estimate: 2520,
+			low: 2090,
+			high: 2940,
+			kind: "modeled",
+			models: {
+				a: 2090,
+				b: 2940
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 708,
+			low: 692,
+			high: 755,
+			basis: "new_adult",
+			fy2023Annual: 6989
+		},
+		stateMedicaidSpendingM: 2574,
+		stateFundsBudgetM: 20816,
+		totalBudgetM: 31610,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "KS",
+		fips: "20",
+		name: "Kansas",
+		people: {
+			estimate: 3344,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 1070,
+				b: 2400
+			},
+			countsWhat: "projected ~3,300",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 695,
+			low: 679,
+			high: 741,
+			basis: "other_adult",
+			fy2023Annual: 6859
+		},
+		stateMedicaidSpendingM: 2091,
+		stateFundsBudgetM: 16871,
+		totalBudgetM: 24286,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "KY",
+		fips: "21",
+		name: "Kentucky",
+		people: {
+			estimate: 10750,
+			low: 3260,
+			high: 18230,
+			kind: "modeled",
+			models: {
+				a: 3260,
+				b: 18230
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 921,
+			low: 900,
+			high: 982,
+			basis: "new_adult",
+			fy2023Annual: 9094
+		},
+		stateMedicaidSpendingM: 4008,
+		stateFundsBudgetM: 29054,
+		totalBudgetM: 50899,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "LA",
+		fips: "22",
+		name: "Louisiana",
+		people: {
+			estimate: 1630,
+			low: 1170,
+			high: 2080,
+			kind: "modeled",
+			models: {
+				a: 2080,
+				b: 1170
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 822,
+			low: 803,
+			high: 877,
+			basis: "new_adult",
+			fy2023Annual: 8116
+		},
+		stateMedicaidSpendingM: 4104,
+		stateFundsBudgetM: 22225,
+		totalBudgetM: 43274,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "ME",
+		fips: "23",
+		name: "Maine",
+		people: {
+			estimate: 870,
+			low: 840,
+			high: 900,
+			kind: "modeled",
+			models: {
+				a: 900,
+				b: 840
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 666,
+			low: 651,
+			high: 710,
+			basis: "new_adult",
+			fy2023Annual: 6573
+		},
+		stateMedicaidSpendingM: 1553,
+		stateFundsBudgetM: 8278,
+		totalBudgetM: 13110,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "MD",
+		fips: "24",
+		name: "Maryland",
+		people: {
+			estimate: 4500,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 7850,
+				b: 6730
+			},
+			countsWhat: "4,500 lost access Oct 1 (adults)",
+			note: "~4,500.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 933,
+			low: 912,
+			high: 995,
+			basis: "new_adult",
+			fy2023Annual: 9211
+		},
+		stateMedicaidSpendingM: 7439,
+		stateFundsBudgetM: 46379,
+		totalBudgetM: 67707,
+		response: {
+			key: "partial_help",
+			label: "Partial help",
+			detail: "Grants to clinics (uncompensated care)",
+			horizon: "partial",
+			horizonLabel: "Limited funding",
+			horizonDetail: "$25M",
+			reportedCountText: "~4500"
+		}
+	},
+	{
+		abbr: "MA",
+		fips: "25",
+		name: "Massachusetts",
+		people: {
+			estimate: 2500,
+			low: 2500,
+			high: 7300,
+			kind: "reported",
+			models: {
+				a: 24110,
+				b: 12850
+			},
+			countsWhat: "~2,500 early MassHealth estimate; letters to ~7,300",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 901,
+			low: 880,
+			high: 960,
+			basis: "new_adult",
+			fy2023Annual: 8892
+		},
+		stateMedicaidSpendingM: 11485,
+		stateFundsBudgetM: 58499,
+		totalBudgetM: 83659,
+		response: {
+			key: "partial_help",
+			label: "Partial help",
+			detail: "MassHealth Limited, Health Safety Net",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "No new appropriation found",
+			reportedCountText: "~2500 to ~7300"
+		}
+	},
+	{
+		abbr: "MI",
+		fips: "26",
+		name: "Michigan",
+		people: {
+			estimate: 5000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 6420,
+				b: 7630
+			},
+			countsWhat: "projected, just over 5,000",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 623,
+			low: 609,
+			high: 664,
+			basis: "new_adult",
+			fy2023Annual: 6147
+		},
+		stateMedicaidSpendingM: 7202,
+		stateFundsBudgetM: 52482,
+		totalBudgetM: 85848,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "MN",
+		fips: "27",
+		name: "Minnesota",
+		people: {
+			estimate: 5000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 3800,
+				b: 4610
+			},
+			countsWhat: "adults 21+, not pregnant, >5,000 (75% eligible for MinnesotaCare)",
+			note: "5,000+ adults 21 and older, not pregnant.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1149,
+			low: 1123,
+			high: 1226,
+			basis: "new_adult",
+			fy2023Annual: 11348
+		},
+		stateMedicaidSpendingM: 8127,
+		stateFundsBudgetM: 45486,
+		totalBudgetM: 63470,
+		response: {
+			key: "bhp_route",
+			label: "Basic Health Program",
+			detail: "MinnesotaCare (Basic Health Program), premiums apply",
+			horizon: "not_published",
+			horizonLabel: "Not published",
+			horizonDetail: "Not published",
+			reportedCountText: "5000+"
+		}
+	},
+	{
+		abbr: "MS",
+		fips: "28",
+		name: "Mississippi",
+		people: {
+			estimate: 290,
+			low: 130,
+			high: 440,
+			kind: "modeled",
+			models: {
+				a: 440,
+				b: 130
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 576,
+			low: 563,
+			high: 614,
+			basis: "other_adult",
+			fy2023Annual: 5687
+		},
+		stateMedicaidSpendingM: 1781,
+		stateFundsBudgetM: 14213,
+		totalBudgetM: 25618,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "MO",
+		fips: "29",
+		name: "Missouri",
+		people: {
+			estimate: 2960,
+			low: 1690,
+			high: 4230,
+			kind: "modeled",
+			models: {
+				a: 1690,
+				b: 4230
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 837,
+			low: 818,
+			high: 893,
+			basis: "new_adult",
+			fy2023Annual: 8266
+		},
+		stateMedicaidSpendingM: 4832,
+		stateFundsBudgetM: 24871,
+		totalBudgetM: 41708,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "MT",
+		fips: "30",
+		name: "Montana",
+		people: {
+			estimate: 230,
+			low: 190,
+			high: 270,
+			kind: "modeled",
+			models: {
+				a: 190,
+				b: 270
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 752,
+			low: 735,
+			high: 802,
+			basis: "new_adult",
+			fy2023Annual: 7422
+		},
+		stateMedicaidSpendingM: 602,
+		stateFundsBudgetM: 5986,
+		totalBudgetM: 10024,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "NE",
+		fips: "31",
+		name: "Nebraska",
+		people: {
+			estimate: 1000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 1470,
+				b: 4560
+			},
+			countsWhat: "~1,000 impacted",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1030,
+			low: 1006,
+			high: 1098,
+			basis: "new_adult",
+			fy2023Annual: 10166
+		},
+		stateMedicaidSpendingM: 1377,
+		stateFundsBudgetM: 12975,
+		totalBudgetM: 18508,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "NV",
+		fips: "32",
+		name: "Nevada",
+		people: {
+			estimate: 5000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 5140,
+				b: 6750
+			},
+			countsWhat: "projected ~5,000",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 618,
+			low: 604,
+			high: 659,
+			basis: "new_adult",
+			fy2023Annual: 6100
+		},
+		stateMedicaidSpendingM: 1669,
+		stateFundsBudgetM: 12189,
+		totalBudgetM: 19836,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "NH",
+		fips: "33",
+		name: "New Hampshire",
+		people: {
+			estimate: 560,
+			low: 360,
+			high: 750,
+			kind: "modeled",
+			models: {
+				a: 360,
+				b: 750
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 592,
+			low: 578,
+			high: 631,
+			basis: "new_adult",
+			fy2023Annual: 5843
+		},
+		stateMedicaidSpendingM: 1133,
+		stateFundsBudgetM: 5207,
+		totalBudgetM: 8546,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "NJ",
+		fips: "34",
+		name: "New Jersey",
+		people: {
+			estimate: 10399,
+			low: 10399,
+			high: 25000,
+			kind: "reported",
+			models: {
+				a: 16350,
+				b: 16470
+			},
+			countsWhat: "23,633 sent letters; 10,399 lost coverage Oct 1 for non-response",
+			note: "23,633 sent review letters; 10,399 ended coverage for non-response (Oct 2026).",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 734,
+			low: 718,
+			high: 783,
+			basis: "new_adult",
+			fy2023Annual: 7248
+		},
+		stateMedicaidSpendingM: 9637,
+		stateFundsBudgetM: 65820,
+		totalBudgetM: 91287,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "NM",
+		fips: "35",
+		name: "New Mexico",
+		people: {
+			estimate: 2350,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 2840,
+				b: 1630
+			},
+			countsWhat: "~2,350 affected, covered by a new state program",
+			note: "2,350 per Harrison Phelps (2026-12-01).",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 776,
+			low: 759,
+			high: 828,
+			basis: "new_adult",
+			fy2023Annual: 7663
+		},
+		stateMedicaidSpendingM: 1857,
+		stateFundsBudgetM: 15820,
+		totalBudgetM: 27690,
+		response: {
+			key: "marketplace_route",
+			label: "Marketplace route",
+			detail: "New state-funded coverage through the state marketplace",
+			horizon: "one_fiscal_year",
+			horizonLabel: "One fiscal year",
+			horizonDetail: "$40M for FY27 reported (agency request was $92.9M)",
+			reportedCountText: "~2350 projected"
+		}
+	},
+	{
+		abbr: "NY",
+		fips: "36",
+		name: "New York",
+		people: {
+			estimate: 46770,
+			low: 24010,
+			high: 69520,
+			kind: "modeled",
+			models: {
+				a: 69520,
+				b: 24010
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 799,
+			low: 781,
+			high: 852,
+			basis: "new_adult",
+			fy2023Annual: 7886
+		},
+		stateMedicaidSpendingM: 41810,
+		stateFundsBudgetM: 140350,
+		totalBudgetM: 234867,
+		response: {
+			key: "state_funded",
+			label: "State-funded coverage",
+			detail: "State-funded Medicaid or Essential Plan",
+			horizon: "standing",
+			horizonLabel: "Standing program",
+			horizonDetail: "State-paid, court-required",
+			reportedCountText: "Not published"
+		}
+	},
+	{
+		abbr: "NC",
+		fips: "37",
+		name: "North Carolina",
+		people: {
+			estimate: 29000,
+			low: 14000,
+			high: 29000,
+			kind: "reported",
+			models: {
+				a: 6700,
+				b: 7070
+			},
+			countsWhat: "~29,000, no description",
+			note: "Unresolved per the authors: 29,000 identified (KFF Health News) against ~14,000 (NC Newsline).",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 588,
+			low: 578,
+			high: 617,
+			basis: "kff_expansion",
+			fy2023Annual: 6092
+		},
+		stateMedicaidSpendingM: 8173,
+		stateFundsBudgetM: 44112,
+		totalBudgetM: 70371,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "ND",
+		fips: "38",
+		name: "North Dakota",
+		people: {
+			estimate: 560,
+			low: 340,
+			high: 770,
+			kind: "modeled",
+			models: {
+				a: 340,
+				b: 770
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1048,
+			low: 1024,
+			high: 1117,
+			basis: "new_adult",
+			fy2023Annual: 10344
+		},
+		stateMedicaidSpendingM: 590,
+		stateFundsBudgetM: 4614,
+		totalBudgetM: 7466,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "OH",
+		fips: "39",
+		name: "Ohio",
+		people: {
+			estimate: 6310,
+			low: 4890,
+			high: 7730,
+			kind: "modeled",
+			models: {
+				a: 4890,
+				b: 7730
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 842,
+			low: 823,
+			high: 898,
+			basis: "new_adult",
+			fy2023Annual: 8314
+		},
+		stateMedicaidSpendingM: 10630,
+		stateFundsBudgetM: 60564,
+		totalBudgetM: 99702,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "OK",
+		fips: "40",
+		name: "Oklahoma",
+		people: {
+			estimate: 1760,
+			low: 1390,
+			high: 2120,
+			kind: "modeled",
+			models: {
+				a: 2120,
+				b: 1390
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 759,
+			low: 742,
+			high: 810,
+			basis: "new_adult",
+			fy2023Annual: 7495
+		},
+		stateMedicaidSpendingM: 2320,
+		stateFundsBudgetM: 16901,
+		totalBudgetM: 27928,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "OR",
+		fips: "41",
+		name: "Oregon",
+		people: {
+			estimate: 7000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 5890,
+				b: 3570
+			},
+			countsWhat: "~7,000 adults moved into Healthier Oregon, not dropped",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 869,
+			low: 850,
+			high: 927,
+			basis: "new_adult",
+			fy2023Annual: 8583
+		},
+		stateMedicaidSpendingM: 5039,
+		stateFundsBudgetM: 39873,
+		totalBudgetM: 58494,
+		response: {
+			key: "state_funded",
+			label: "State-funded coverage",
+			detail: "Healthier Oregon (existing), fee-for-service from January 2027",
+			horizon: "standing",
+			horizonLabel: "Standing program",
+			horizonDetail: "Standing program",
+			reportedCountText: "~7000"
+		}
+	},
+	{
+		abbr: "PA",
+		fips: "42",
+		name: "Pennsylvania",
+		people: {
+			estimate: 8000,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 9820,
+				b: 12090
+			},
+			countsWhat: "projected ~8,000 at risk; children and pregnant keep coverage",
+			note: "~8,000 reviewed for state-only categories.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 782,
+			low: 765,
+			high: 834,
+			basis: "new_adult",
+			fy2023Annual: 7724
+		},
+		stateMedicaidSpendingM: 17591,
+		stateFundsBudgetM: 73016,
+		totalBudgetM: 119040,
+		response: {
+			key: "state_funded",
+			label: "State-funded coverage",
+			detail: "Existing state-only Medical Assistance",
+			horizon: "not_published",
+			horizonLabel: "Not published",
+			horizonDetail: "Not published",
+			reportedCountText: "~8000"
+		}
+	},
+	{
+		abbr: "RI",
+		fips: "44",
+		name: "Rhode Island",
+		people: {
+			estimate: 1700,
+			low: 1080,
+			high: 2310,
+			kind: "modeled",
+			models: {
+				a: 2310,
+				b: 1080
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 488,
+			low: 477,
+			high: 520,
+			basis: "new_adult",
+			fy2023Annual: 4815
+		},
+		stateMedicaidSpendingM: 1404,
+		stateFundsBudgetM: 7852,
+		totalBudgetM: 12778,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "SC",
+		fips: "45",
+		name: "South Carolina",
+		people: {
+			estimate: 2460,
+			low: 2020,
+			high: 2900,
+			kind: "modeled",
+			models: {
+				a: 2020,
+				b: 2900
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 493,
+			low: 482,
+			high: 525,
+			basis: "other_adult",
+			fy2023Annual: 4865
+		},
+		stateMedicaidSpendingM: 3119,
+		stateFundsBudgetM: 26798,
+		totalBudgetM: 40239,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "SD",
+		fips: "46",
+		name: "South Dakota",
+		people: {
+			estimate: 350,
+			low: 130,
+			high: 570,
+			kind: "modeled",
+			models: {
+				a: 130,
+				b: 570
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1049,
+			low: 1025,
+			high: 1119,
+			basis: "new_adult",
+			fy2023Annual: 10358
+		},
+		stateMedicaidSpendingM: 496,
+		stateFundsBudgetM: 3938,
+		totalBudgetM: 6874,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "TN",
+		fips: "47",
+		name: "Tennessee",
+		people: {
+			estimate: 8500,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 2630,
+				b: 4330
+			},
+			countsWhat: "projected ~8,500 (Jan 2026)",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 487,
+			low: 476,
+			high: 520,
+			basis: "other_adult",
+			fy2023Annual: 4810
+		},
+		stateMedicaidSpendingM: 4846,
+		stateFundsBudgetM: 33006,
+		totalBudgetM: 53078,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "TX",
+		fips: "48",
+		name: "Texas",
+		people: {
+			estimate: 49140,
+			low: 39020,
+			high: 59250,
+			kind: "modeled",
+			models: {
+				a: 39020,
+				b: 59250
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 888,
+			low: 868,
+			high: 947,
+			basis: "other_adult",
+			fy2023Annual: 8770
+		},
+		stateMedicaidSpendingM: 19494,
+		stateFundsBudgetM: 94466,
+		totalBudgetM: 144593,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "UT",
+		fips: "49",
+		name: "Utah",
+		people: {
+			estimate: 2170,
+			low: 2040,
+			high: 2300,
+			kind: "modeled",
+			models: {
+				a: 2040,
+				b: 2300
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 902,
+			low: 882,
+			high: 962,
+			basis: "new_adult",
+			fy2023Annual: 8905
+		},
+		stateMedicaidSpendingM: 1421,
+		stateFundsBudgetM: 18790,
+		totalBudgetM: 25901,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "VT",
+		fips: "50",
+		name: "Vermont",
+		people: {
+			estimate: 550,
+			low: 500,
+			high: 600,
+			kind: "reported",
+			models: {
+				a: 70,
+				b: 480
+			},
+			countsWhat: "projected 500-600 (2025); reported actual ~235 (Oct 2026)",
+			note: "Needs a dated source per the authors; 500 to 600 from undated press.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 661,
+			low: 649,
+			high: 693,
+			basis: "kff_expansion",
+			fy2023Annual: 6848
+		},
+		stateMedicaidSpendingM: 887,
+		stateFundsBudgetM: 5341,
+		totalBudgetM: 8348,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "VA",
+		fips: "51",
+		name: "Virginia",
+		people: {
+			estimate: 5800,
+			low: null,
+			high: null,
+			kind: "reported",
+			models: {
+				a: 7800,
+				b: 6030
+			},
+			countsWhat: "~5,800 will lose (adults; DMAS says not all may)",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 989,
+			low: 966,
+			high: 1054,
+			basis: "new_adult",
+			fy2023Annual: 9762
+		},
+		stateMedicaidSpendingM: 8015,
+		stateFundsBudgetM: 60557,
+		totalBudgetM: 83987,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "WA",
+		fips: "53",
+		name: "Washington",
+		people: {
+			estimate: 11000,
+			low: 10000,
+			high: 14000,
+			kind: "reported",
+			models: {
+				a: 10610,
+				b: 16070
+			},
+			countsWhat: "~11,000 (unspecified); OPB ~14,000 expected; ~3,000 kept coverage",
+			note: "~11,000 per Fig. 6.",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 1342,
+			low: 1312,
+			high: 1431,
+			basis: "new_adult",
+			fy2023Annual: 13249
+		},
+		stateMedicaidSpendingM: 8043,
+		stateFundsBudgetM: 54489,
+		totalBudgetM: 74676,
+		response: {
+			key: "partial_help",
+			label: "Partial help",
+			detail: "Emergency Medicaid, marketplace; long-term care for a small group (~800 SSI recipients under a court order)",
+			horizon: "partial",
+			horizonLabel: "Limited funding",
+			horizonDetail: "~$20M for long-term care",
+			reportedCountText: "~11000"
+		}
+	},
+	{
+		abbr: "WV",
+		fips: "54",
+		name: "West Virginia",
+		people: {
+			estimate: 190,
+			low: 140,
+			high: 230,
+			kind: "modeled",
+			models: {
+				a: 230,
+				b: 140
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 676,
+			low: 661,
+			high: 721,
+			basis: "new_adult",
+			fy2023Annual: 6675
+		},
+		stateMedicaidSpendingM: 1146,
+		stateFundsBudgetM: 20144,
+		totalBudgetM: 25816,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "WI",
+		fips: "55",
+		name: "Wisconsin",
+		people: {
+			estimate: 2790,
+			low: 2740,
+			high: 2840,
+			kind: "modeled",
+			models: {
+				a: 2740,
+				b: 2840
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 506,
+			low: 494,
+			high: 539,
+			basis: "other_adult",
+			fy2023Annual: 4991
+		},
+		stateMedicaidSpendingM: 4967,
+		stateFundsBudgetM: 48706,
+		totalBudgetM: 66256,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	},
+	{
+		abbr: "WY",
+		fips: "56",
+		name: "Wyoming",
+		people: {
+			estimate: 30,
+			low: 0,
+			high: 60,
+			kind: "modeled",
+			models: {
+				a: 60,
+				b: 0
+			},
+			countsWhat: "midpoint of two 17A proxy models",
+			note: "",
+			source: "17A companion workbook, State counts tab (2026-11-13)"
+		},
+		pmpm: {
+			mid: 619,
+			low: 605,
+			high: 660,
+			basis: "other_adult",
+			fy2023Annual: 6110
+		},
+		stateMedicaidSpendingM: 360,
+		stateFundsBudgetM: 4582,
+		totalBudgetM: 5587,
+		response: {
+			key: "nothing_found",
+			label: "Nothing found",
+			detail: "",
+			horizon: "none",
+			horizonLabel: "No coverage funding",
+			horizonDetail: "",
+			reportedCountText: ""
+		}
+	}
+];
+const statesFile = {
+	states: states$1
+};
+
+const band = [
+	{
+		premium: 0,
+		low: 1,
+		mid: 1,
+		high: 1
+	},
+	{
+		premium: 10,
+		low: 0.8,
+		mid: 0.86,
+		high: 0.92
+	},
+	{
+		premium: 25,
+		low: 0.6,
+		mid: 0.725,
+		high: 0.85
+	},
+	{
+		premium: 50,
+		low: 0.45,
+		mid: 0.585,
+		high: 0.72
+	},
+	{
+		premium: 100,
+		low: 0.2,
+		mid: 0.35,
+		high: 0.5
+	}
+];
+const curveFile = {
+	band: band};
+
+const IHC_PAPER_URL = "/assets/immigrant-hr1-coverage/covering-refugees-and-asylees-after-hr1.pdf";
+const IHC = {
+  // Share of people who lost coverage who end up enrolled.
+  takeupReapply: 0.56,
+  // New Jersey: 44% of people sent a records-review letter did not respond (WIP paper p. 7)
+  takeupAuto: 1,
+  // Authors' cost calculator (Harrison Phelps, Dec 2026): "Automatic enrollment keeps this close to 100%."
+  // Administrative cost as a share of benefit cost. The paper does not estimate it. Default 3%, the low end of the 3% to 4%
+  // Sarah Esty asked for on 2026-12-09 ("0% is unrealistic"); the authors' own calculator had left it at 0. The state
+  // replaces it with its own figure (systems, notices, a helpline, navigation help).
+  adminShare: 0.03,
+  // Years of funding the calculator offers; the paper recommends at least two.
+  yearsMax: 5,
+  // Annual medical cost trend for years two and three (WIP paper p. 9; CBO and CMS Actuary projections).
+  trendMid: 0.05,
+  trendLow: 0.044,
+  trendHigh: 0.067,
+  // California's estimate runs about 23% below its expansion-adult benchmark ($544 vs. the benchmark; p. 9).
+  lowerCostFactor: 0.77,
+  premiumExample: 30,
+  // the paper: "Confidence is low for premiums above $50"
+  // People who leave over a premium cost this share of an average enrollee 1 = no adverse selection.
+  leaverCostRatioDefault: 1,
+  // Enrollee income for the premium calculator, as a share of the poverty guideline (authors' charge calculator default).
+  incomeFplDefault: 100};
+const POVERTY_2026 = {
+  "48": { first: 15960, added: 5680, label: "48 states and DC" },
+  AK: { first: 19950, added: 7100, label: "Alaska" },
+  HI: { first: 18360, added: 6530, label: "Hawaii" }
+};
+function monthlyIncome(fplPct, householdSize, region = "48") {
+  const g = POVERTY_2026[region];
+  const n = Math.max(1, Math.round(householdSize));
+  return (g.first + (n - 1) * g.added) * Math.max(0, fplPct) / 100 / 12;
+}
+const MA_CURVE = {
+  prices: [0, 39, 77, 116],
+  enrolled: [0.94, 0.7, 0.5, 0.36],
+  monthlyIncome2011: 10890 * 1.5 / 12
+};
+const MA_SHARES = MA_CURVE.prices.map((p) => p / MA_CURVE.monthlyIncome2011);
+MA_SHARES[MA_SHARES.length - 1];
+function maRetentionAtShare(share) {
+  const x = Math.max(0, share);
+  const e = MA_CURVE.enrolled;
+  let j = 1;
+  while (j < MA_SHARES.length - 1 && x > MA_SHARES[j]) j++;
+  const t = (x - MA_SHARES[j - 1]) / (MA_SHARES[j] - MA_SHARES[j - 1]);
+  const v = e[j - 1] + t * (e[j] - e[j - 1]);
+  return clamp(v / e[0], 0, 1);
+}
+function maRetention(premium, income) {
+  return income > 0 ? maRetentionAtShare(premium / income) : 0 ;
+}
+function takeupFor(enrollment, override) {
+  if (override != null) return clamp(override, 0, 1);
+  return enrollment === "auto" ? IHC.takeupAuto : IHC.takeupReapply;
+}
+function scenario(i, people, pmpm, trend) {
+  const takeup = takeupFor(i.enrollment, i.takeupOverride);
+  const admin = i.adminShare ?? IHC.adminShare;
+  const rate = i.providerRate ?? 1;
+  const adj = i.lowerCost ? IHC.lowerCostFactor : 1;
+  const leave = clamp(i.leavePerYear ?? 0, 0, 1);
+  const retroMonths = Math.max(0, i.retroMonths ?? 0);
+  const enrollees = Math.max(0, people) * takeup;
+  const monthly = Math.max(0, pmpm) * rate * adj;
+  const years = [];
+  for (let k = 0; k < i.years; k++) {
+    const e = enrollees * (1 - leave) ** k;
+    const m = monthly * (1 + trend) ** k;
+    const benefit = e * m * 12;
+    const retro = k === 0 ? e * m * retroMonths : 0;
+    const adminCost = (benefit + retro) * admin;
+    years.push({ year: k + 1, enrollees: e, monthly: m, benefit, admin: adminCost, retro, total: benefit + retro + adminCost });
+  }
+  const annual = years[0]?.total ?? 0;
+  return {
+    takeup,
+    enrollees,
+    leftOut: Math.max(0, people) - enrollees,
+    monthly,
+    years,
+    annual,
+    total: years.reduce((a, y) => a + y.total, 0),
+    per1000: enrollees > 0 ? annual / enrollees * 1e3 : 0
+  };
+}
+function computeCoverageNeeds(i) {
+  const pLo = i.peopleLow ?? i.people;
+  const pHi = i.peopleHigh ?? i.people;
+  return {
+    mid: scenario(i, i.people, i.pmpm, i.trend ?? IHC.trendMid),
+    low: scenario(i, Math.min(pLo, i.people), i.pmpmLow ?? i.pmpm, IHC.trendLow),
+    high: scenario(i, Math.max(pHi, i.people), i.pmpmHigh ?? i.pmpm, IHC.trendHigh)
+  };
+}
+function retentionAt(band, premium, edge = "mid") {
+  const pts = [...band].sort((a, b) => a.premium - b.premium);
+  if (!pts.length) return 1;
+  const p = Math.max(0, premium);
+  if (p <= pts[0].premium) return pts[0][edge];
+  for (let j = 1; j < pts.length; j++) {
+    const a = pts[j - 1];
+    const b = pts[j];
+    if (p <= b.premium) {
+      const t = (p - a.premium) / (b.premium - a.premium);
+      return a[edge] + t * (b[edge] - a[edge]);
+    }
+  }
+  return pts[pts.length - 1][edge];
+}
+function computePremiumScenario(band, i) {
+  const retention = i.retention != null ? clamp(i.retention, 0, 1) : retentionAt(band, i.premium, i.edge ?? "mid");
+  const enrollees = Math.max(0, i.enrollees);
+  const stay = enrollees * retention;
+  const leave = enrollees - stay;
+  const ratio = i.leaverCostRatio ?? IHC.leaverCostRatioDefault;
+  const premiumsCollected = stay * i.premium * 12;
+  const costAvoided = leave * i.monthly * ratio * 12;
+  const collectionCost = stay * (i.collectionCostPerMember ?? 0) * 12 ;
+  const gross = premiumsCollected + costAvoided;
+  return {
+    retention,
+    stay,
+    leave,
+    premiumsCollected,
+    costAvoided,
+    collectionCost,
+    savings: gross - collectionCost,
+    baselineCost: enrollees * i.monthly * 12,
+    shareFromLeaving: gross > 0 ? costAvoided / gross : 0,
+    premiumShareOfCost: i.premium / i.monthly 
+  };
+}
+function clamp(v, lo, hi) {
+  return Math.min(hi, Math.max(lo, v));
+}
+function fmtMoney(v) {
+  const a = Math.abs(v);
+  const s = v < 0 ? "-" : "";
+  if (a >= 1e9) return `${s}$${(a / 1e9).toFixed(a >= 1e10 ? 0 : 1)}B`;
+  if (a >= 1e6) return `${s}$${(a / 1e6).toFixed(a >= 1e8 ? 0 : 1).replace(/\.0$/, "")}M`;
+  if (a >= 1e3) return `${s}$${Math.round(a / 1e3)}K`;
+  return `${s}$${Math.round(a)}`;
+}
+function fmtPeople(v) {
+  const n = Math.max(0, v);
+  if (n >= 1e3) {
+    const mag = 10 ** (Math.floor(Math.log10(n)) - (n >= 1e5 ? 2 : 1));
+    return (Math.round(n / mag) * mag).toLocaleString("en-US");
+  }
+  if (n >= 100) return (Math.round(n / 10) * 10).toLocaleString("en-US");
+  return String(Math.round(n));
+}
+function fmtPct(v, digits = 0) {
+  return `${(v * 100).toFixed(digits)}%`;
+}
+function fmtDollars(v) {
+  return `$${Math.round(v).toLocaleString("en-US")}`;
+}
+
+const IHC_DEFAULTS = {
+  state: "",
+  people: null,
+  enrollment: "auto",
+  enrollPct: null,
+  pmpm: null,
+  years: 2,
+  growthPct: 5,
+  adminPct: null,
+  ratePct: 100,
+  lowerCost: false,
+  retroMonths: 0,
+  leavePct: 0,
+  premium: 0,
+  edge: "curve",
+  incomeFpl: IHC.incomeFplDefault,
+  hhSize: 1,
+  adverse: false,
+  collect: 0
+};
+const KEYS = {
+  state: "state",
+  people: "people",
+  enrollment: "enroll",
+  enrollPct: "share",
+  pmpm: "cost",
+  years: "years",
+  growthPct: "growth",
+  adminPct: "admin",
+  ratePct: "rate",
+  lowerCost: "lower",
+  retroMonths: "retro",
+  leavePct: "leave",
+  premium: "premium",
+  edge: "edge",
+  incomeFpl: "fpl",
+  hhSize: "hh",
+  adverse: "adverse",
+  collect: "collect"
+};
+function parse(search) {
+  const q = new URLSearchParams(search);
+  const s = { ...IHC_DEFAULTS };
+  const n = (k) => {
+    const v = q.get(k);
+    if (v == null || v === "") return null;
+    const x = Number(v);
+    return Number.isFinite(x) ? x : null;
+  };
+  const st = q.get(KEYS.state);
+  if (st && /^[A-Za-z]{2}$/.test(st)) s.state = st.toUpperCase();
+  s.people = n(KEYS.people);
+  if (q.get(KEYS.enrollment) === "reapply") s.enrollment = "reapply";
+  const sh = n(KEYS.enrollPct);
+  if (sh != null && sh >= 0 && sh <= 100) s.enrollPct = sh;
+  s.pmpm = n(KEYS.pmpm);
+  const y = n(KEYS.years);
+  if (y != null && Number.isInteger(y) && y >= 1 && y <= IHC.yearsMax) s.years = y;
+  const g = n(KEYS.growthPct);
+  if (g === 4.4 || g === 5 || g === 6.7) s.growthPct = g;
+  s.adminPct = n(KEYS.adminPct);
+  s.ratePct = n(KEYS.ratePct) ?? s.ratePct;
+  s.lowerCost = q.get(KEYS.lowerCost) === "1";
+  s.retroMonths = n(KEYS.retroMonths) ?? 0;
+  s.leavePct = n(KEYS.leavePct) ?? 0;
+  s.premium = n(KEYS.premium) ?? 0;
+  const e = q.get(KEYS.edge);
+  if (e === "low" || e === "high") s.edge = e;
+  const f = n(KEYS.incomeFpl);
+  if (f != null && f >= 25 && f <= 300) s.incomeFpl = f;
+  const h = n(KEYS.hhSize);
+  if (h != null && Number.isInteger(h) && h >= 1 && h <= 8) s.hhSize = h;
+  s.adverse = q.get(KEYS.adverse) === "1";
+  s.collect = n(KEYS.collect) ?? 0;
+  return s;
+}
+function serialize(s) {
+  const q = typeof window === "undefined" ? new URLSearchParams() : new URLSearchParams(window.location.search);
+  Object.keys(KEYS).forEach((k) => {
+    const v = s[k];
+    const d = IHC_DEFAULTS[k];
+    if (v === d || v === null) q.delete(KEYS[k]);
+    else q.set(KEYS[k], typeof v === "boolean" ? v ? "1" : "0" : String(v));
+  });
+  return q;
+}
+let current = null;
+const listeners = /* @__PURE__ */ new Set();
+function get() {
+  if (current) return current;
+  current = typeof window === "undefined" ? IHC_DEFAULTS : parse(window.location.search);
+  return current;
+}
+function setIhc(patch) {
+  current = { ...get(), ...patch };
+  if (typeof window !== "undefined") {
+    const q = serialize(current).toString();
+    const url = `${window.location.pathname}${q ? `?${q}` : ""}${window.location.hash}`;
+    try {
+      window.history.replaceState(window.history.state, "", url);
+    } catch {
+    }
+  }
+  listeners.forEach((l) => l());
+}
+const anchored = /* @__PURE__ */ new Set();
+function useIhcAnchor(id, ready) {
+  reactExports.useEffect(() => {
+    if (typeof window === "undefined" || anchored.has(id)) return;
+    if (decodeURIComponent(window.location.hash.slice(1)) !== id) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    anchored.add(id);
+    const go = () => el.scrollIntoView({ block: "start" });
+    go();
+    const events = ["wheel", "touchstart", "keydown", "mousedown"];
+    let done = false;
+    const stop = () => {
+      if (done) return;
+      done = true;
+      ro?.disconnect();
+      clearTimeout(timer);
+      events.forEach((e) => window.removeEventListener(e, stop));
+    };
+    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(() => !done && go());
+    ro?.observe(document.body);
+    const timer = setTimeout(stop, 3e3);
+    events.forEach((e) => window.addEventListener(e, stop, { passive: true }));
+    return () => {
+      if (!done) anchored.delete(id);
+      stop();
+    };
+  }, [id, ready]);
+}
+function ihcTry(anchor, patch = {}) {
+  setIhc(patch);
+  if (typeof document === "undefined") return;
+  document.getElementById(anchor)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+const CHOICES = [
+  {
+    title: "Move people over automatically",
+    body: "California, Oregon and New York moved people without asking them to reapply. In New Jersey, 44% of people sent a records-review letter did not respond and lost coverage. Automatic enrollment also reaches people kept away by immigration fears. Recent federal rules on benefit use mostly do not apply to refugees and asylees, yet in 2018, 13.7% of adults in immigrant families said they or a family member avoided a benefit over such concerns. Pair it with advance notice, an easy way to opt out and a helpline that refers people to immigration legal help.",
+    cta: "See reapplying in the calculator",
+    anchor: "coverage-needs",
+    patch: { enrollment: "reapply" }
+  },
+  {
+    title: "Keep premiums at or near zero",
+    body: "These enrollees earn under about $1,835 a month. Even small premiums lead people to drop coverage, and most of what a premium saves the state comes from those people going uninsured.",
+    cta: "Try a $30 premium",
+    anchor: "affordability",
+    patch: { premium: IHC.premiumExample }
+  },
+  {
+    title: "Pay providers enough to stay in the network",
+    body: "Rates below Medicaid's make it hard to find a doctor, especially a specialist. Higher rates can help where networks are already thin.",
+    cta: "Try rates at 115% of Medicaid",
+    anchor: "coverage-needs",
+    patch: { ratePct: 115 }
+  },
+  {
+    title: "Fund it for more than one budget year",
+    body: "Most temporary funding runs out by mid-2027, and a federal reversal before 2029 is unlikely. A strong offering covers at least two years.",
+    cta: "See three years of funding",
+    anchor: "coverage-needs",
+    patch: { years: 3 }
+  }
+];
+function IhcChoices() {
+  useIhcAnchor("choices", true);
+  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { id: "choices", className: "not-prose my-8 grid scroll-mt-24 gap-3 sm:grid-cols-2", children: CHOICES.map((c, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col rounded-xl border border-slate-200 bg-white p-4", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "font-sans text-[11px] font-semibold uppercase tracking-[0.09em] text-steel", children: [
+      "Choice ",
+      i + 1
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-1 font-serif text-[18px] font-bold leading-snug text-cobalt", children: c.title }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "mt-1.5 flex-1 font-sans text-[13.5px] leading-snug text-charcoal/90", children: c.body }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+      "button",
+      {
+        type: "button",
+        onClick: () => ihcTry(c.anchor, c.patch),
+        className: "mt-3 self-start rounded-full border border-cobalt/30 bg-white px-3 py-1 font-sans text-[12.5px] font-semibold text-cobalt hover:bg-cobalt hover:text-white",
+        children: [
+          c.cta,
+          " ↓"
+        ]
+      }
+    )
+  ] }, c.title)) });
+}
+function IhcPaperLink() {
+  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "not-prose my-4", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+    "a",
+    {
+      href: IHC_PAPER_URL,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      className: "inline-flex items-center rounded-md bg-cobalt px-4 py-2 font-sans text-[13px] font-semibold text-white hover:bg-cobalt/90",
+      children: "Read the full paper"
+    }
+  ) });
+}
+
+const file = statesFile;
+const curve = curveFile;
+function Fig({ id, anchor, caption, children }) {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("figure", { id: anchor, "data-static-embed": id, className: "my-6", children: [
+    children,
+    /* @__PURE__ */ jsxRuntimeExports.jsx("figcaption", { className: "mt-2 text-sm text-steel", children: caption })
+  ] });
+}
+function StaticMap() {
+  const rows = [...file.states].sort((a, b) => b.people.estimate - a.people.estimate);
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "ihc-map", anchor: "map", caption: "People who lost federal Medicaid by state: a reported count where the state published one, otherwise the midpoint of two 17A models.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("thead", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "State" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "People" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "Source" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "What the state has done" })
+    ] }) }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("tbody", { children: rows.map((s) => /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.name }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPeople(s.people.estimate) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.people.kind === "reported" ? "Reported" : "17A estimate" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.response.label })
+    ] }, s.abbr)) })
+  ] }) });
+}
+function StaticStateResponses() {
+  const total = file.states.reduce((a, s) => a + s.people.estimate, 0);
+  const by = /* @__PURE__ */ new Map();
+  for (const s of file.states) by.set(s.response.label, (by.get(s.response.label) ?? 0) + s.people.estimate);
+  const acted = file.states.filter((s) => s.response.key !== "nothing_found").sort((a, b) => b.people.estimate - a.people.estimate);
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(Fig, { id: "ihc-state-responses", anchor: "state-responses", caption: "People who lost federal Medicaid, by what their state had done as of November 13, 2026.", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { children: [...by.entries()].sort((a, b) => b[1] - a[1]).map(([label, n]) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { children: [
+      label,
+      ": ",
+      fmtPct(n / total)
+    ] }, label)) }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("table", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("thead", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "State" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "People" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "What it did" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("th", { children: "How long the money lasts" })
+      ] }) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("tbody", { children: acted.map((s) => /* @__PURE__ */ jsxRuntimeExports.jsxs("tr", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.name }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: fmtPeople(s.people.estimate) }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("td", { children: [
+          s.response.label,
+          ": ",
+          s.response.detail
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("td", { children: s.response.horizonDetail })
+      ] }, s.abbr)) })
+    ] })
+  ] });
+}
+function StaticCoverage() {
+  const r = computeCoverageNeeds({ people: 5e3, enrollment: "auto", pmpm: 800, years: 2 }).mid;
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "ihc-coverage-calc", anchor: "coverage-needs", caption: "Coverage needs calculator. Interactive on the live page; choose a state to load its figures.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
+    "Example from the paper: if ",
+    fmtPeople(r.enrollees),
+    " of 5,000 people enroll at ",
+    fmtDollars(r.monthly),
+    " a month, coverage costs about ",
+    fmtMoney(r.annual),
+    " in the first year and ",
+    fmtMoney(r.total),
+    " over two years, including ",
+    fmtPct(IHC.adminShare),
+    " for administration."
+  ] }) });
+}
+function StaticPremium() {
+  const retention = maRetention(IHC.premiumExample, monthlyIncome(IHC.incomeFplDefault, 1));
+  const r = computePremiumScenario(curve.band, { enrollees: 1e3, monthly: 800, premium: IHC.premiumExample, retention });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Fig, { id: "ihc-premium-calc", anchor: "affordability", caption: "Affordability calculator. Interactive on the live page.", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
+    "For every 1,000 enrollees at $800 a month with incomes at the poverty line, a $",
+    IHC.premiumExample,
+    " premium would cut the state's cost by about ",
+    fmtMoney(r.savings),
+    " a year compared with free coverage. Enrollees would pay ",
+    fmtMoney(r.premiumsCollected),
+    " of that in premiums; the rest is coverage the state stops paying for because about ",
+    fmtPeople(r.leave),
+    " people drop out."
+  ] }) });
+}
+const ihcEmbedsStatic = {
+  "ihc-map": StaticMap,
+  "ihc-state-responses": StaticStateResponses,
+  "ihc-coverage-calc": StaticCoverage,
+  "ihc-premium-calc": StaticPremium,
+  "ihc-choices": IhcChoices,
+  "ihc-paper-link": IhcPaperLink
 };
 
 const KFF_TRACKER_URL = "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/";
@@ -189781,7 +192271,8 @@ const gizmoEmbeds = {
   "grocery-dial": GroceryDial,
   ...hoytEmbedsStatic,
   ...cbEmbedsStatic,
-  ...sbsEmbedsStatic
+  ...sbsEmbedsStatic,
+  ...ihcEmbedsStatic
 };
 
 const TOKEN_RE = /\{([a-zA-Z0-9_.]+)(?::([a-zA-Z0-9%_]+))?\}/g;

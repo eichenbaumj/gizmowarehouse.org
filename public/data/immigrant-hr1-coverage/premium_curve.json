@@ -1,0 +1,58 @@
+{
+ "version": 1,
+ "band": [
+  {
+   "premium": 0.0,
+   "low": 1.0,
+   "mid": 1.0,
+   "high": 1.0
+  },
+  {
+   "premium": 10.0,
+   "low": 0.8,
+   "mid": 0.86,
+   "high": 0.92
+  },
+  {
+   "premium": 25.0,
+   "low": 0.6,
+   "mid": 0.725,
+   "high": 0.85
+  },
+  {
+   "premium": 50.0,
+   "low": 0.45,
+   "mid": 0.585,
+   "high": 0.72
+  },
+  {
+   "premium": 100.0,
+   "low": 0.2,
+   "mid": 0.35,
+   "high": 0.5
+  }
+ ],
+ "studies": [
+  {
+   "premium": 10.0,
+   "retention": 0.88,
+   "label": "Wisconsin: a $10 premium cut the chance a new enrollee stayed a full year by 12 percentage points (Dague 2014)",
+   "source": "Dague, Journal of Health Economics 37:1-12 (2014): new BadgerCare Plus enrollees 2008-09; -0.118 (SE 0.023) at the 150% FPL cutoff. Plotted as 88% assuming full retention at $0; actual $0 baseline is below 100%",
+   "verified": true
+  },
+  {
+   "premium": 5.0,
+   "retention": 0.86,
+   "label": "Massachusetts: going from $0 to $1\u2013$9 cut enrollment 14% over the next year (McIntyre, Shepard and Layton 2024)",
+   "source": "McIntyre, Shepard and Layton, Health Affairs 43(1) 2024: existing ConnectorCare enrollees 100-150% FPL, Jan 2017; drop attributable to terminations for nonpayment",
+   "verified": true
+  },
+  {
+   "premium": 39.0,
+   "retention": 0.745,
+   "label": "Massachusetts, 150% of poverty: 94% enrolled at $0, 70% at $39 (Finkelstein, Hendren and Shepard 2019)",
+   "source": "Finkelstein, Hendren and Shepard, AER 109(4) 2019 (checked against NBER WP 23668): CommCare take-up, not 12-month retention; ~25% relative drop per $40",
+   "verified": true
+  }
+ ]
+}

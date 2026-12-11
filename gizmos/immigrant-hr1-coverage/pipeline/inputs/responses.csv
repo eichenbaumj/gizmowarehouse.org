@@ -1,0 +1,11 @@
+state,reported_count_text,response,response_detail,horizon,horizon_detail,source,as_of
+CA,~148000,state_funded,"Existing state-only Medi-Cal, fee-for-service from January 2027",through_mid_2027,"$365M reported, through June 30, 2027; state law then limits this group to emergency and pregnancy coverage",WIP paper Fig. 6,2026-11-13
+NY,Not published,state_funded,State-funded Medicaid or Essential Plan,standing,"State-paid, court-required",WIP paper Fig. 6,2026-11-13
+OR,~7000,state_funded,"Healthier Oregon (existing), fee-for-service from January 2027",standing,Standing program,WIP paper Fig. 6,2026-11-13
+PA,~8000,state_funded,Existing state-only Medical Assistance,not_published,Not published,WIP paper Fig. 6,2026-11-13
+MN,5000+,bhp_route,"MinnesotaCare (Basic Health Program), premiums apply",not_published,Not published,WIP paper Fig. 6,2026-11-13
+NM,~2350 projected,marketplace_route,New state-funded coverage through the state marketplace,one_fiscal_year,"$40M for FY27 reported (agency request was $92.9M)",WIP paper Fig. 6,2026-11-13
+IL,~9300,marketplace_route,"Marketplace special enrollment, retroactive to October 1, with federal tax credits through December 2026",none,No state coverage funding,WIP paper Fig. 6,2026-11-13
+WA,~11000,partial_help,"Emergency Medicaid, marketplace; long-term care for a small group (~800 SSI recipients under a court order)",partial,~$20M for long-term care,WIP paper Fig. 6,2026-11-13
+MA,~2500 to ~7300,partial_help,"MassHealth Limited, Health Safety Net",none,No new appropriation found,WIP paper Fig. 6,2026-11-13
+MD,~4500,partial_help,Grants to clinics (uncompensated care),partial,$25M,WIP paper Fig. 6,2026-11-13

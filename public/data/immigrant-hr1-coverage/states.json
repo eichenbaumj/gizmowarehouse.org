@@ -1,0 +1,1920 @@
+{
+ "version": 1,
+ "asOf": {
+  "counts": "2026-11",
+  "responses": "2026-11-13",
+  "costs": "MACPAC FY 2023, trended to 2027",
+  "budgets": "NASBO State Expenditure Report 2025, actual SFY 2024 (via KFF)"
+ },
+ "national": {
+  "figure2Total": 628521,
+  "reportedTotal": 484331,
+  "reportedStates": 24,
+  "modeledLow": 521000,
+  "modeledHigh": 559000
+ },
+ "responseLabels": {
+  "state_funded": "State-funded coverage",
+  "bhp_route": "Basic Health Program",
+  "marketplace_route": "Marketplace route",
+  "partial_help": "Partial help",
+  "nothing_found": "Nothing found"
+ },
+ "horizonLabels": {
+  "standing": "Standing program",
+  "through_mid_2027": "Through mid-2027",
+  "one_fiscal_year": "One fiscal year",
+  "not_published": "Not published",
+  "partial": "Limited funding",
+  "none": "No coverage funding"
+ },
+ "states": [
+  {
+   "abbr": "AL",
+   "fips": "01",
+   "name": "Alabama",
+   "people": {
+    "estimate": 810,
+    "low": 550,
+    "high": 1070,
+    "kind": "modeled",
+    "models": {
+     "a": 1070,
+     "b": 550
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 477,
+    "low": 466,
+    "high": 509,
+    "basis": "other_adult",
+    "fy2023Annual": 4712
+   },
+   "stateMedicaidSpendingM": 2252,
+   "stateFundsBudgetM": 22820,
+   "totalBudgetM": 38110,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "AK",
+   "fips": "02",
+   "name": "Alaska",
+   "people": {
+    "estimate": 775,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 430,
+     "b": 600
+    },
+    "countsWhat": "lost access (775, incl. >400 children)",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 885,
+    "low": 865,
+    "high": 944,
+    "basis": "new_adult",
+    "fy2023Annual": 8737
+   },
+   "stateMedicaidSpendingM": 721,
+   "stateFundsBudgetM": 8238,
+   "totalBudgetM": 14336,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "AZ",
+   "fips": "04",
+   "name": "Arizona",
+   "people": {
+    "estimate": 29000,
+    "low": 28000,
+    "high": 29000,
+    "kind": "reported",
+    "models": {
+     "a": 10930,
+     "b": 8740
+    },
+    "countsWhat": "sources range 22,700 (disenrolled or moved to emergency-only) to 29,000 (cut); includes children",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1135,
+    "low": 1109,
+    "high": 1210,
+    "basis": "new_adult",
+    "fy2023Annual": 11206
+   },
+   "stateMedicaidSpendingM": 4998,
+   "stateFundsBudgetM": 71089,
+   "totalBudgetM": 96440,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "AR",
+   "fips": "05",
+   "name": "Arkansas",
+   "people": {
+    "estimate": 610,
+    "low": 350,
+    "high": 870,
+    "kind": "modeled",
+    "models": {
+     "a": 870,
+     "b": 350
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 859,
+    "low": 839,
+    "high": 916,
+    "basis": "new_adult",
+    "fy2023Annual": 8477
+   },
+   "stateMedicaidSpendingM": 1943,
+   "stateFundsBudgetM": 22797,
+   "totalBudgetM": 33515,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "CA",
+   "fips": "06",
+   "name": "California",
+   "people": {
+    "estimate": 148000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 176410,
+     "b": 31290
+    },
+    "countsWhat": "~148,000 losing federal funds; state continues comprehensive coverage through June 2027",
+    "note": "About 148,000 adults losing federal full-scope Medi-Cal.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 709,
+    "low": 693,
+    "high": 756,
+    "basis": "new_adult",
+    "fy2023Annual": 7000
+   },
+   "stateMedicaidSpendingM": 60043,
+   "stateFundsBudgetM": 303246,
+   "totalBudgetM": 452729,
+   "response": {
+    "key": "state_funded",
+    "label": "State-funded coverage",
+    "detail": "Existing state-only Medi-Cal, fee-for-service from January 2027",
+    "horizon": "through_mid_2027",
+    "horizonLabel": "Through mid-2027",
+    "horizonDetail": "$365M reported, through June 30, 2027; state law then limits this group to emergency and pregnancy coverage",
+    "reportedCountText": "~148000"
+   }
+  },
+  {
+   "abbr": "CO",
+   "fips": "08",
+   "name": "Colorado",
+   "people": {
+    "estimate": 5900,
+    "low": 5900,
+    "high": 7000,
+    "kind": "reported",
+    "models": {
+     "a": 5510,
+     "b": 6480
+    },
+    "countsWhat": "~5,900 losing coverage (earlier estimate ~7,000)",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 568,
+    "low": 555,
+    "high": 605,
+    "basis": "new_adult",
+    "fy2023Annual": 5603
+   },
+   "stateMedicaidSpendingM": 6060,
+   "stateFundsBudgetM": 30137,
+   "totalBudgetM": 42553,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "CT",
+   "fips": "09",
+   "name": "Connecticut",
+   "people": {
+    "estimate": 3200,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 5130,
+     "b": 3050
+    },
+    "countsWhat": "~3,200 projected; 'more than 3,000' lost (Nov 10)",
+    "note": "3,200 per the state and the authors; a ~4,000 figure was not located.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 716,
+    "low": 700,
+    "high": 764,
+    "basis": "new_adult",
+    "fy2023Annual": 7073
+   },
+   "stateMedicaidSpendingM": 4573,
+   "stateFundsBudgetM": 32206,
+   "totalBudgetM": 42771,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "DE",
+   "fips": "10",
+   "name": "Delaware",
+   "people": {
+    "estimate": 540,
+    "low": 480,
+    "high": 600,
+    "kind": "modeled",
+    "models": {
+     "a": 600,
+     "b": 480
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 953,
+    "low": 931,
+    "high": 1016,
+    "basis": "new_adult",
+    "fy2023Annual": 9406
+   },
+   "stateMedicaidSpendingM": 1100,
+   "stateFundsBudgetM": 12062,
+   "totalBudgetM": 16092,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "DC",
+   "fips": "11",
+   "name": "District of Columbia",
+   "people": {
+    "estimate": 780,
+    "low": 450,
+    "high": 1100,
+    "kind": "modeled",
+    "models": {
+     "a": 1100,
+     "b": 450
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 809,
+    "low": 791,
+    "high": 863,
+    "basis": "new_adult",
+    "fy2023Annual": 7986
+   },
+   "stateMedicaidSpendingM": 1173,
+   "stateFundsBudgetM": 14115,
+   "totalBudgetM": 18947,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "FL",
+   "fips": "12",
+   "name": "Florida",
+   "people": {
+    "estimate": 177000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 36110,
+     "b": 229850
+    },
+    "countsWhat": "identified as potentially affected; DCF flags anyone it cannot verify electronically; read as an upper bound",
+    "note": "About 177,000 identified. Florida did not expand Medicaid and Cuban/Haitian entrants keep eligibility; what this counts is unconfirmed.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 346,
+    "low": 338,
+    "high": 369,
+    "basis": "other_adult",
+    "fy2023Annual": 3415
+   },
+   "stateMedicaidSpendingM": 15004,
+   "stateFundsBudgetM": 83583,
+   "totalBudgetM": 130553,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "GA",
+   "fips": "13",
+   "name": "Georgia",
+   "people": {
+    "estimate": 2213,
+    "low": 2213,
+    "high": 5000,
+    "kind": "reported",
+    "models": {
+     "a": 6560,
+     "b": 7850
+    },
+    "countsWhat": "at least 2,213 may lose; a DCH-linked figure runs to 5,000",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 645,
+    "low": 630,
+    "high": 688,
+    "basis": "other_adult",
+    "fy2023Annual": 6367
+   },
+   "stateMedicaidSpendingM": 5229,
+   "stateFundsBudgetM": 50744,
+   "totalBudgetM": 76399,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "HI",
+   "fips": "15",
+   "name": "Hawaii",
+   "people": {
+    "estimate": 1470,
+    "low": 130,
+    "high": 2810,
+    "kind": "modeled",
+    "models": {
+     "a": 2810,
+     "b": 130
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 562,
+    "low": 549,
+    "high": 599,
+    "basis": "new_adult",
+    "fy2023Annual": 5549
+   },
+   "stateMedicaidSpendingM": 921,
+   "stateFundsBudgetM": 15749,
+   "totalBudgetM": 20157,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "ID",
+   "fips": "16",
+   "name": "Idaho",
+   "people": {
+    "estimate": 1230,
+    "low": 760,
+    "high": 1690,
+    "kind": "modeled",
+    "models": {
+     "a": 760,
+     "b": 1690
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 649,
+    "low": 635,
+    "high": 692,
+    "basis": "new_adult",
+    "fy2023Annual": 6411
+   },
+   "stateMedicaidSpendingM": 1015,
+   "stateFundsBudgetM": 7448,
+   "totalBudgetM": 12128,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "IL",
+   "fips": "17",
+   "name": "Illinois",
+   "people": {
+    "estimate": 9300,
+    "low": 8500,
+    "high": 10000,
+    "kind": "reported",
+    "models": {
+     "a": 17810,
+     "b": 18940
+    },
+    "countsWhat": "published: ~8,500 (HFS, Jul 2026), 9,300 (Get Covered Illinois, Oct 2026), ~10,000 (Jun 2026)",
+    "note": "9,300 per Harrison Phelps (2026-12-01); published figures run 8,500 to 10,000.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 821,
+    "low": 803,
+    "high": 876,
+    "basis": "new_adult",
+    "fy2023Annual": 8107
+   },
+   "stateMedicaidSpendingM": 13067,
+   "stateFundsBudgetM": 114870,
+   "totalBudgetM": 139766,
+   "response": {
+    "key": "marketplace_route",
+    "label": "Marketplace route",
+    "detail": "Marketplace special enrollment, retroactive to October 1, with federal tax credits through December 2026",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "No state coverage funding",
+    "reportedCountText": "~9300"
+   }
+  },
+  {
+   "abbr": "IN",
+   "fips": "18",
+   "name": "Indiana",
+   "people": {
+    "estimate": 4710,
+    "low": 3230,
+    "high": 6190,
+    "kind": "modeled",
+    "models": {
+     "a": 6190,
+     "b": 3230
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 741,
+    "low": 724,
+    "high": 790,
+    "basis": "new_adult",
+    "fy2023Annual": 7316
+   },
+   "stateMedicaidSpendingM": 5966,
+   "stateFundsBudgetM": 28539,
+   "totalBudgetM": 50776,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "IA",
+   "fips": "19",
+   "name": "Iowa",
+   "people": {
+    "estimate": 2520,
+    "low": 2090,
+    "high": 2940,
+    "kind": "modeled",
+    "models": {
+     "a": 2090,
+     "b": 2940
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 708,
+    "low": 692,
+    "high": 755,
+    "basis": "new_adult",
+    "fy2023Annual": 6989
+   },
+   "stateMedicaidSpendingM": 2574,
+   "stateFundsBudgetM": 20816,
+   "totalBudgetM": 31610,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "KS",
+   "fips": "20",
+   "name": "Kansas",
+   "people": {
+    "estimate": 3344,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 1070,
+     "b": 2400
+    },
+    "countsWhat": "projected ~3,300",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 695,
+    "low": 679,
+    "high": 741,
+    "basis": "other_adult",
+    "fy2023Annual": 6859
+   },
+   "stateMedicaidSpendingM": 2091,
+   "stateFundsBudgetM": 16871,
+   "totalBudgetM": 24286,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "KY",
+   "fips": "21",
+   "name": "Kentucky",
+   "people": {
+    "estimate": 10750,
+    "low": 3260,
+    "high": 18230,
+    "kind": "modeled",
+    "models": {
+     "a": 3260,
+     "b": 18230
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 921,
+    "low": 900,
+    "high": 982,
+    "basis": "new_adult",
+    "fy2023Annual": 9094
+   },
+   "stateMedicaidSpendingM": 4008,
+   "stateFundsBudgetM": 29054,
+   "totalBudgetM": 50899,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "LA",
+   "fips": "22",
+   "name": "Louisiana",
+   "people": {
+    "estimate": 1630,
+    "low": 1170,
+    "high": 2080,
+    "kind": "modeled",
+    "models": {
+     "a": 2080,
+     "b": 1170
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 822,
+    "low": 803,
+    "high": 877,
+    "basis": "new_adult",
+    "fy2023Annual": 8116
+   },
+   "stateMedicaidSpendingM": 4104,
+   "stateFundsBudgetM": 22225,
+   "totalBudgetM": 43274,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "ME",
+   "fips": "23",
+   "name": "Maine",
+   "people": {
+    "estimate": 870,
+    "low": 840,
+    "high": 900,
+    "kind": "modeled",
+    "models": {
+     "a": 900,
+     "b": 840
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 666,
+    "low": 651,
+    "high": 710,
+    "basis": "new_adult",
+    "fy2023Annual": 6573
+   },
+   "stateMedicaidSpendingM": 1553,
+   "stateFundsBudgetM": 8278,
+   "totalBudgetM": 13110,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "MD",
+   "fips": "24",
+   "name": "Maryland",
+   "people": {
+    "estimate": 4500,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 7850,
+     "b": 6730
+    },
+    "countsWhat": "4,500 lost access Oct 1 (adults)",
+    "note": "~4,500.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 933,
+    "low": 912,
+    "high": 995,
+    "basis": "new_adult",
+    "fy2023Annual": 9211
+   },
+   "stateMedicaidSpendingM": 7439,
+   "stateFundsBudgetM": 46379,
+   "totalBudgetM": 67707,
+   "response": {
+    "key": "partial_help",
+    "label": "Partial help",
+    "detail": "Grants to clinics (uncompensated care)",
+    "horizon": "partial",
+    "horizonLabel": "Limited funding",
+    "horizonDetail": "$25M",
+    "reportedCountText": "~4500"
+   }
+  },
+  {
+   "abbr": "MA",
+   "fips": "25",
+   "name": "Massachusetts",
+   "people": {
+    "estimate": 2500,
+    "low": 2500,
+    "high": 7300,
+    "kind": "reported",
+    "models": {
+     "a": 24110,
+     "b": 12850
+    },
+    "countsWhat": "~2,500 early MassHealth estimate; letters to ~7,300",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 901,
+    "low": 880,
+    "high": 960,
+    "basis": "new_adult",
+    "fy2023Annual": 8892
+   },
+   "stateMedicaidSpendingM": 11485,
+   "stateFundsBudgetM": 58499,
+   "totalBudgetM": 83659,
+   "response": {
+    "key": "partial_help",
+    "label": "Partial help",
+    "detail": "MassHealth Limited, Health Safety Net",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "No new appropriation found",
+    "reportedCountText": "~2500 to ~7300"
+   }
+  },
+  {
+   "abbr": "MI",
+   "fips": "26",
+   "name": "Michigan",
+   "people": {
+    "estimate": 5000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 6420,
+     "b": 7630
+    },
+    "countsWhat": "projected, just over 5,000",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 623,
+    "low": 609,
+    "high": 664,
+    "basis": "new_adult",
+    "fy2023Annual": 6147
+   },
+   "stateMedicaidSpendingM": 7202,
+   "stateFundsBudgetM": 52482,
+   "totalBudgetM": 85848,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "MN",
+   "fips": "27",
+   "name": "Minnesota",
+   "people": {
+    "estimate": 5000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 3800,
+     "b": 4610
+    },
+    "countsWhat": "adults 21+, not pregnant, >5,000 (75% eligible for MinnesotaCare)",
+    "note": "5,000+ adults 21 and older, not pregnant.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1149,
+    "low": 1123,
+    "high": 1226,
+    "basis": "new_adult",
+    "fy2023Annual": 11348
+   },
+   "stateMedicaidSpendingM": 8127,
+   "stateFundsBudgetM": 45486,
+   "totalBudgetM": 63470,
+   "response": {
+    "key": "bhp_route",
+    "label": "Basic Health Program",
+    "detail": "MinnesotaCare (Basic Health Program), premiums apply",
+    "horizon": "not_published",
+    "horizonLabel": "Not published",
+    "horizonDetail": "Not published",
+    "reportedCountText": "5000+"
+   }
+  },
+  {
+   "abbr": "MS",
+   "fips": "28",
+   "name": "Mississippi",
+   "people": {
+    "estimate": 290,
+    "low": 130,
+    "high": 440,
+    "kind": "modeled",
+    "models": {
+     "a": 440,
+     "b": 130
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 576,
+    "low": 563,
+    "high": 614,
+    "basis": "other_adult",
+    "fy2023Annual": 5687
+   },
+   "stateMedicaidSpendingM": 1781,
+   "stateFundsBudgetM": 14213,
+   "totalBudgetM": 25618,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "MO",
+   "fips": "29",
+   "name": "Missouri",
+   "people": {
+    "estimate": 2960,
+    "low": 1690,
+    "high": 4230,
+    "kind": "modeled",
+    "models": {
+     "a": 1690,
+     "b": 4230
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 837,
+    "low": 818,
+    "high": 893,
+    "basis": "new_adult",
+    "fy2023Annual": 8266
+   },
+   "stateMedicaidSpendingM": 4832,
+   "stateFundsBudgetM": 24871,
+   "totalBudgetM": 41708,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "MT",
+   "fips": "30",
+   "name": "Montana",
+   "people": {
+    "estimate": 230,
+    "low": 190,
+    "high": 270,
+    "kind": "modeled",
+    "models": {
+     "a": 190,
+     "b": 270
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 752,
+    "low": 735,
+    "high": 802,
+    "basis": "new_adult",
+    "fy2023Annual": 7422
+   },
+   "stateMedicaidSpendingM": 602,
+   "stateFundsBudgetM": 5986,
+   "totalBudgetM": 10024,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "NE",
+   "fips": "31",
+   "name": "Nebraska",
+   "people": {
+    "estimate": 1000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 1470,
+     "b": 4560
+    },
+    "countsWhat": "~1,000 impacted",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1030,
+    "low": 1006,
+    "high": 1098,
+    "basis": "new_adult",
+    "fy2023Annual": 10166
+   },
+   "stateMedicaidSpendingM": 1377,
+   "stateFundsBudgetM": 12975,
+   "totalBudgetM": 18508,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "NV",
+   "fips": "32",
+   "name": "Nevada",
+   "people": {
+    "estimate": 5000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 5140,
+     "b": 6750
+    },
+    "countsWhat": "projected ~5,000",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 618,
+    "low": 604,
+    "high": 659,
+    "basis": "new_adult",
+    "fy2023Annual": 6100
+   },
+   "stateMedicaidSpendingM": 1669,
+   "stateFundsBudgetM": 12189,
+   "totalBudgetM": 19836,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "NH",
+   "fips": "33",
+   "name": "New Hampshire",
+   "people": {
+    "estimate": 560,
+    "low": 360,
+    "high": 750,
+    "kind": "modeled",
+    "models": {
+     "a": 360,
+     "b": 750
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 592,
+    "low": 578,
+    "high": 631,
+    "basis": "new_adult",
+    "fy2023Annual": 5843
+   },
+   "stateMedicaidSpendingM": 1133,
+   "stateFundsBudgetM": 5207,
+   "totalBudgetM": 8546,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "NJ",
+   "fips": "34",
+   "name": "New Jersey",
+   "people": {
+    "estimate": 10399,
+    "low": 10399,
+    "high": 25000,
+    "kind": "reported",
+    "models": {
+     "a": 16350,
+     "b": 16470
+    },
+    "countsWhat": "23,633 sent letters; 10,399 lost coverage Oct 1 for non-response",
+    "note": "23,633 sent review letters; 10,399 ended coverage for non-response (Oct 2026).",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 734,
+    "low": 718,
+    "high": 783,
+    "basis": "new_adult",
+    "fy2023Annual": 7248
+   },
+   "stateMedicaidSpendingM": 9637,
+   "stateFundsBudgetM": 65820,
+   "totalBudgetM": 91287,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "NM",
+   "fips": "35",
+   "name": "New Mexico",
+   "people": {
+    "estimate": 2350,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 2840,
+     "b": 1630
+    },
+    "countsWhat": "~2,350 affected, covered by a new state program",
+    "note": "2,350 per Harrison Phelps (2026-12-01).",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 776,
+    "low": 759,
+    "high": 828,
+    "basis": "new_adult",
+    "fy2023Annual": 7663
+   },
+   "stateMedicaidSpendingM": 1857,
+   "stateFundsBudgetM": 15820,
+   "totalBudgetM": 27690,
+   "response": {
+    "key": "marketplace_route",
+    "label": "Marketplace route",
+    "detail": "New state-funded coverage through the state marketplace",
+    "horizon": "one_fiscal_year",
+    "horizonLabel": "One fiscal year",
+    "horizonDetail": "$40M for FY27 reported (agency request was $92.9M)",
+    "reportedCountText": "~2350 projected"
+   }
+  },
+  {
+   "abbr": "NY",
+   "fips": "36",
+   "name": "New York",
+   "people": {
+    "estimate": 46770,
+    "low": 24010,
+    "high": 69520,
+    "kind": "modeled",
+    "models": {
+     "a": 69520,
+     "b": 24010
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 799,
+    "low": 781,
+    "high": 852,
+    "basis": "new_adult",
+    "fy2023Annual": 7886
+   },
+   "stateMedicaidSpendingM": 41810,
+   "stateFundsBudgetM": 140350,
+   "totalBudgetM": 234867,
+   "response": {
+    "key": "state_funded",
+    "label": "State-funded coverage",
+    "detail": "State-funded Medicaid or Essential Plan",
+    "horizon": "standing",
+    "horizonLabel": "Standing program",
+    "horizonDetail": "State-paid, court-required",
+    "reportedCountText": "Not published"
+   }
+  },
+  {
+   "abbr": "NC",
+   "fips": "37",
+   "name": "North Carolina",
+   "people": {
+    "estimate": 29000,
+    "low": 14000,
+    "high": 29000,
+    "kind": "reported",
+    "models": {
+     "a": 6700,
+     "b": 7070
+    },
+    "countsWhat": "~29,000, no description",
+    "note": "Unresolved per the authors: 29,000 identified (KFF Health News) against ~14,000 (NC Newsline).",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 588,
+    "low": 578,
+    "high": 617,
+    "basis": "kff_expansion",
+    "fy2023Annual": 6092
+   },
+   "stateMedicaidSpendingM": 8173,
+   "stateFundsBudgetM": 44112,
+   "totalBudgetM": 70371,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "ND",
+   "fips": "38",
+   "name": "North Dakota",
+   "people": {
+    "estimate": 560,
+    "low": 340,
+    "high": 770,
+    "kind": "modeled",
+    "models": {
+     "a": 340,
+     "b": 770
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1048,
+    "low": 1024,
+    "high": 1117,
+    "basis": "new_adult",
+    "fy2023Annual": 10344
+   },
+   "stateMedicaidSpendingM": 590,
+   "stateFundsBudgetM": 4614,
+   "totalBudgetM": 7466,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "OH",
+   "fips": "39",
+   "name": "Ohio",
+   "people": {
+    "estimate": 6310,
+    "low": 4890,
+    "high": 7730,
+    "kind": "modeled",
+    "models": {
+     "a": 4890,
+     "b": 7730
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 842,
+    "low": 823,
+    "high": 898,
+    "basis": "new_adult",
+    "fy2023Annual": 8314
+   },
+   "stateMedicaidSpendingM": 10630,
+   "stateFundsBudgetM": 60564,
+   "totalBudgetM": 99702,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "OK",
+   "fips": "40",
+   "name": "Oklahoma",
+   "people": {
+    "estimate": 1760,
+    "low": 1390,
+    "high": 2120,
+    "kind": "modeled",
+    "models": {
+     "a": 2120,
+     "b": 1390
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 759,
+    "low": 742,
+    "high": 810,
+    "basis": "new_adult",
+    "fy2023Annual": 7495
+   },
+   "stateMedicaidSpendingM": 2320,
+   "stateFundsBudgetM": 16901,
+   "totalBudgetM": 27928,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "OR",
+   "fips": "41",
+   "name": "Oregon",
+   "people": {
+    "estimate": 7000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 5890,
+     "b": 3570
+    },
+    "countsWhat": "~7,000 adults moved into Healthier Oregon, not dropped",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 869,
+    "low": 850,
+    "high": 927,
+    "basis": "new_adult",
+    "fy2023Annual": 8583
+   },
+   "stateMedicaidSpendingM": 5039,
+   "stateFundsBudgetM": 39873,
+   "totalBudgetM": 58494,
+   "response": {
+    "key": "state_funded",
+    "label": "State-funded coverage",
+    "detail": "Healthier Oregon (existing), fee-for-service from January 2027",
+    "horizon": "standing",
+    "horizonLabel": "Standing program",
+    "horizonDetail": "Standing program",
+    "reportedCountText": "~7000"
+   }
+  },
+  {
+   "abbr": "PA",
+   "fips": "42",
+   "name": "Pennsylvania",
+   "people": {
+    "estimate": 8000,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 9820,
+     "b": 12090
+    },
+    "countsWhat": "projected ~8,000 at risk; children and pregnant keep coverage",
+    "note": "~8,000 reviewed for state-only categories.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 782,
+    "low": 765,
+    "high": 834,
+    "basis": "new_adult",
+    "fy2023Annual": 7724
+   },
+   "stateMedicaidSpendingM": 17591,
+   "stateFundsBudgetM": 73016,
+   "totalBudgetM": 119040,
+   "response": {
+    "key": "state_funded",
+    "label": "State-funded coverage",
+    "detail": "Existing state-only Medical Assistance",
+    "horizon": "not_published",
+    "horizonLabel": "Not published",
+    "horizonDetail": "Not published",
+    "reportedCountText": "~8000"
+   }
+  },
+  {
+   "abbr": "RI",
+   "fips": "44",
+   "name": "Rhode Island",
+   "people": {
+    "estimate": 1700,
+    "low": 1080,
+    "high": 2310,
+    "kind": "modeled",
+    "models": {
+     "a": 2310,
+     "b": 1080
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 488,
+    "low": 477,
+    "high": 520,
+    "basis": "new_adult",
+    "fy2023Annual": 4815
+   },
+   "stateMedicaidSpendingM": 1404,
+   "stateFundsBudgetM": 7852,
+   "totalBudgetM": 12778,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "SC",
+   "fips": "45",
+   "name": "South Carolina",
+   "people": {
+    "estimate": 2460,
+    "low": 2020,
+    "high": 2900,
+    "kind": "modeled",
+    "models": {
+     "a": 2020,
+     "b": 2900
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 493,
+    "low": 482,
+    "high": 525,
+    "basis": "other_adult",
+    "fy2023Annual": 4865
+   },
+   "stateMedicaidSpendingM": 3119,
+   "stateFundsBudgetM": 26798,
+   "totalBudgetM": 40239,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "SD",
+   "fips": "46",
+   "name": "South Dakota",
+   "people": {
+    "estimate": 350,
+    "low": 130,
+    "high": 570,
+    "kind": "modeled",
+    "models": {
+     "a": 130,
+     "b": 570
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1049,
+    "low": 1025,
+    "high": 1119,
+    "basis": "new_adult",
+    "fy2023Annual": 10358
+   },
+   "stateMedicaidSpendingM": 496,
+   "stateFundsBudgetM": 3938,
+   "totalBudgetM": 6874,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "TN",
+   "fips": "47",
+   "name": "Tennessee",
+   "people": {
+    "estimate": 8500,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 2630,
+     "b": 4330
+    },
+    "countsWhat": "projected ~8,500 (Jan 2026)",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 487,
+    "low": 476,
+    "high": 520,
+    "basis": "other_adult",
+    "fy2023Annual": 4810
+   },
+   "stateMedicaidSpendingM": 4846,
+   "stateFundsBudgetM": 33006,
+   "totalBudgetM": 53078,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "TX",
+   "fips": "48",
+   "name": "Texas",
+   "people": {
+    "estimate": 49140,
+    "low": 39020,
+    "high": 59250,
+    "kind": "modeled",
+    "models": {
+     "a": 39020,
+     "b": 59250
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 888,
+    "low": 868,
+    "high": 947,
+    "basis": "other_adult",
+    "fy2023Annual": 8770
+   },
+   "stateMedicaidSpendingM": 19494,
+   "stateFundsBudgetM": 94466,
+   "totalBudgetM": 144593,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "UT",
+   "fips": "49",
+   "name": "Utah",
+   "people": {
+    "estimate": 2170,
+    "low": 2040,
+    "high": 2300,
+    "kind": "modeled",
+    "models": {
+     "a": 2040,
+     "b": 2300
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 902,
+    "low": 882,
+    "high": 962,
+    "basis": "new_adult",
+    "fy2023Annual": 8905
+   },
+   "stateMedicaidSpendingM": 1421,
+   "stateFundsBudgetM": 18790,
+   "totalBudgetM": 25901,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "VT",
+   "fips": "50",
+   "name": "Vermont",
+   "people": {
+    "estimate": 550,
+    "low": 500,
+    "high": 600,
+    "kind": "reported",
+    "models": {
+     "a": 70,
+     "b": 480
+    },
+    "countsWhat": "projected 500-600 (2025); reported actual ~235 (Oct 2026)",
+    "note": "Needs a dated source per the authors; 500 to 600 from undated press.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 661,
+    "low": 649,
+    "high": 693,
+    "basis": "kff_expansion",
+    "fy2023Annual": 6848
+   },
+   "stateMedicaidSpendingM": 887,
+   "stateFundsBudgetM": 5341,
+   "totalBudgetM": 8348,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "VA",
+   "fips": "51",
+   "name": "Virginia",
+   "people": {
+    "estimate": 5800,
+    "low": null,
+    "high": null,
+    "kind": "reported",
+    "models": {
+     "a": 7800,
+     "b": 6030
+    },
+    "countsWhat": "~5,800 will lose (adults; DMAS says not all may)",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 989,
+    "low": 966,
+    "high": 1054,
+    "basis": "new_adult",
+    "fy2023Annual": 9762
+   },
+   "stateMedicaidSpendingM": 8015,
+   "stateFundsBudgetM": 60557,
+   "totalBudgetM": 83987,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "WA",
+   "fips": "53",
+   "name": "Washington",
+   "people": {
+    "estimate": 11000,
+    "low": 10000,
+    "high": 14000,
+    "kind": "reported",
+    "models": {
+     "a": 10610,
+     "b": 16070
+    },
+    "countsWhat": "~11,000 (unspecified); OPB ~14,000 expected; ~3,000 kept coverage",
+    "note": "~11,000 per Fig. 6.",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 1342,
+    "low": 1312,
+    "high": 1431,
+    "basis": "new_adult",
+    "fy2023Annual": 13249
+   },
+   "stateMedicaidSpendingM": 8043,
+   "stateFundsBudgetM": 54489,
+   "totalBudgetM": 74676,
+   "response": {
+    "key": "partial_help",
+    "label": "Partial help",
+    "detail": "Emergency Medicaid, marketplace; long-term care for a small group (~800 SSI recipients under a court order)",
+    "horizon": "partial",
+    "horizonLabel": "Limited funding",
+    "horizonDetail": "~$20M for long-term care",
+    "reportedCountText": "~11000"
+   }
+  },
+  {
+   "abbr": "WV",
+   "fips": "54",
+   "name": "West Virginia",
+   "people": {
+    "estimate": 190,
+    "low": 140,
+    "high": 230,
+    "kind": "modeled",
+    "models": {
+     "a": 230,
+     "b": 140
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 676,
+    "low": 661,
+    "high": 721,
+    "basis": "new_adult",
+    "fy2023Annual": 6675
+   },
+   "stateMedicaidSpendingM": 1146,
+   "stateFundsBudgetM": 20144,
+   "totalBudgetM": 25816,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "WI",
+   "fips": "55",
+   "name": "Wisconsin",
+   "people": {
+    "estimate": 2790,
+    "low": 2740,
+    "high": 2840,
+    "kind": "modeled",
+    "models": {
+     "a": 2740,
+     "b": 2840
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 506,
+    "low": 494,
+    "high": 539,
+    "basis": "other_adult",
+    "fy2023Annual": 4991
+   },
+   "stateMedicaidSpendingM": 4967,
+   "stateFundsBudgetM": 48706,
+   "totalBudgetM": 66256,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  },
+  {
+   "abbr": "WY",
+   "fips": "56",
+   "name": "Wyoming",
+   "people": {
+    "estimate": 30,
+    "low": 0,
+    "high": 60,
+    "kind": "modeled",
+    "models": {
+     "a": 60,
+     "b": 0
+    },
+    "countsWhat": "midpoint of two 17A proxy models",
+    "note": "",
+    "source": "17A companion workbook, State counts tab (2026-11-13)"
+   },
+   "pmpm": {
+    "mid": 619,
+    "low": 605,
+    "high": 660,
+    "basis": "other_adult",
+    "fy2023Annual": 6110
+   },
+   "stateMedicaidSpendingM": 360,
+   "stateFundsBudgetM": 4582,
+   "totalBudgetM": 5587,
+   "response": {
+    "key": "nothing_found",
+    "label": "Nothing found",
+    "detail": "",
+    "horizon": "none",
+    "horizonLabel": "No coverage funding",
+    "horizonDetail": "",
+    "reportedCountText": ""
+   }
+  }
+ ]
+}
