@@ -93603,8 +93603,6 @@ Want another state added? Email me at [joe@group17a.com](mailto:joe@group17a.com
 const immigrantHr1Coverage = `
 *A gizmo version of the white paper by Sarah Esty, Zack Wortman and Harrison Phelps, 17A.*
 
-<ihc-paper-link></ihc-paper-link>
-
 On October 1, 2026, an estimated 520,000 to 560,000 lawfully present immigrants lost federally funded Medicaid. Most came to the United States as refugees, asylees, or survivors of trafficking and domestic violence, and many are on their way to citizenship. They are very low income, and few have another affordable way to get coverage. Whatever coverage they have now depends on whether their state replaces what Washington stopped paying for.
 
 ## Who lost coverage
